@@ -1,0 +1,50 @@
+# Refreshes the bookcase every morning: drops closed listings, pulls the official feeds,
+# and commits public/data/opportunities.json if anything changed.
+# API keys go in the repo's Settings > Secrets and variables > Actions (never in the code).
+name: Refresh opportunities
+
+on:
+  schedule:
+    - cron: '17 10 * * *' # 5:17 am Eastern (10:17 UTC) every day
+  workflow_dispatch: {} # also runs from the Actions tab with "Run workflow"
+
+permissions:
+  contents: write
+
+# The site's files live in the opportunity-shelf-website folder of this repo.
+defaults:
+  run:
+    working-directory: opportunity-shelf-website
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: opportunity-shelf-website/package-lock.json
+      - run: npm ci
+      - name: Build opportunities.json
+        run: npm run opportunities -- --check-links
+        env:
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          CAREERONESTOP_TOKEN: ${{ secrets.CAREERONESTOP_TOKEN }}
+          CAREERONESTOP_USER_ID: ${{ secrets.CAREERONESTOP_USER_ID }}
+          VOLUNTEERMATCH_API_KEY: ${{ secrets.VOLUNTEERMATCH_API_KEY }}
+      - name: Save if anything changed
+        run: |
+          # generatedAt and today change every run; only commit when the listings themselves changed.
+          if git diff --quiet -I'"generatedAt"' -I'"today"' -- public/data/opportunities.json; then
+            echo "No listing changes today."
+            exit 0
+          fi
+          git config user.name "opportunity-shelf-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public/data/opportunities.json
+          git commit -m "Refresh opportunities ($(date -u +%Y-%m-%d))"
+          git push
