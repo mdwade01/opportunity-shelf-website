@@ -1,0 +1,28 @@
+import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
+import fs from 'fs';
+const SEED = { prefs: { zip: '28214', radius: '15', grade: '11th grade', goal: 'resume', college: '', interests: ['Football'], availability: {} }, tracker: {} };
+const routes = ['#/', '#/about', '#/morgan', '#/map', '#/mirror', '#/shelf', '#/shelf/volunteer'];
+test.use({ reducedMotion: 'reduce' });
+test('every page passes the automated accessibility check (WCAG 2.2 AA)', async ({ page }) => {
+  test.setTimeout(400_000);
+  await page.addInitScript((s) => localStorage.setItem('open-shelf:v1', JSON.stringify(s)), SEED);
+  await page.goto('/?manual=1');
+  await page.waitForFunction(() => window.__app && window.__app.ready, null, { timeout: 90_000 });
+  const out = {};
+  for (const r of routes) {
+    await page.evaluate((h) => window.__app.go(h), r);
+    await page.evaluate(() => window.__app.step(0.3));
+    await page.waitForTimeout(500);
+    const res = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
+    out[r] = res.violations.map((v) => ({ id: v.id, impact: v.impact, help: v.help, nodes: v.nodes.slice(0, 6).map((n) => ({ t: n.target.join(' '), s: n.failureSummary.split('\n').slice(0, 3).join(' | ') })) }));
+  }
+  // the log-in panel open
+  await page.evaluate(() => window.__app.go('#/'));
+  await page.click('#account-btn'); await page.waitForTimeout(400); await page.click('#account-switch'); await page.waitForTimeout(200);
+  out['account'] = (await new AxeBuilder({ page }).include('#account-panel').include('#account-btn').analyze()).violations.map((v) => ({ id: v.id, help: v.help, nodes: v.nodes.slice(0, 6).map((n) => ({ t: n.target.join(' '), s: n.failureSummary.split('\n').slice(0, 3).join(' | ') })) }));
+  await page.goto('/legal.html');
+  out['legal.html'] = (await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze()).violations.map((v) => ({ id: v.id, help: v.help }));
+  fs.writeFileSync(test.info().outputPath('axe.json'), JSON.stringify(out, null, 1));
+  expect(Object.entries(out).filter(([, v]) => v.length).map(([r, v]) => `${r}: ${v.map((x) => x.id).join(', ')}`)).toEqual([]);
+});

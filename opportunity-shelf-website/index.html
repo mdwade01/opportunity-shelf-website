@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Opportunity Shelf: find opportunities near you</title>
+  <meta name="claude:search" content="A 3D study room where students find volunteer work, internships, camps, scholarships and certificates near them. Walk a blocky avatar between a bookcase, a US map and a mirror to set your location and preferences, then pull glowing books to browse matching opportunities. Warm lamp-lit Roblox-style room with library-card listings." />
+  <meta name="description" content="Find volunteer work, internships, camps, scholarships and certificates near you, sorted by your grade and interests." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='4' width='6' height='24' rx='1' fill='%23E2702A'/%3E%3Crect x='13' y='6' width='6' height='22' rx='1' fill='%231F78A3'/%3E%3Crect x='20' y='3' width='6' height='25' rx='1' fill='%233A9443'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div id="stage" aria-hidden="true"></div>
+
+  <header class="hud">
+    <a class="home-btn" id="home-btn" href="#/" hidden aria-label="Back to the room">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.5V20h5v-5.5h3V20h5V9.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    </a>
+    <div class="masthead" id="masthead">
+      <h1 class="site-title" id="site-title">Opportunity Shelf</h1>
+      <a class="about-link" href="#/about">About</a>
+    </div>
+    <nav class="home-legal" aria-label="Site info"><a href="legal.html#collect" target="_blank" rel="noopener">Privacy</a><a href="legal.html" target="_blank" rel="noopener">Terms</a><a class="mw-link" href="#/morgan">MW Enterprises</a></nav>
+    <button type="button" class="account-btn" id="account-btn" aria-expanded="false" aria-controls="account-panel"><span>Log in /</span> <span>Sign up</span></button>
+    <!-- After logging in or signing up: types a welcome, then slides off screen (src/account.js). -->
+    <div class="welcome-bubble" id="welcome-bubble" role="status" hidden><p id="welcome-text"></p></div>
+    <!-- Grows out of the button (src/account.js). -->
+    <section class="account-panel" id="account-panel" hidden aria-labelledby="account-title" data-mode="login">
+      <h2 class="account-title" id="account-title">Welcome back</h2>
+      <p class="account-hand" id="account-sub">Log into your Opportunity Shelf account</p>
+      <!-- Each block lists the panel modes it shows in (src/account.js). -->
+      <form class="account-form" id="account-form" novalidate>
+        <div class="acc-field" data-modes="login signup reset-request">
+          <label for="acc-email">Email</label>
+          <input id="acc-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="acc-field" data-modes="signup">
+          <label for="acc-username">Username</label>
+          <input id="acc-username" name="username" autocomplete="username" minlength="4" maxlength="24" pattern="[A-Za-z0-9_\-]{4,24}" aria-describedby="acc-username-hint">
+          <p class="acc-hint" id="acc-username-hint">4 to 24 letters, numbers, - or _. Don't use your real name.</p>
+        </div>
+        <div class="acc-field" data-modes="verify reset">
+          <label for="acc-code">Code from your email</label>
+          <input id="acc-code" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
+        </div>
+        <div class="acc-field" data-modes="login signup reset">
+          <label for="acc-pass" id="acc-pass-label">Password</label>
+          <input id="acc-pass" name="password" type="password" autocomplete="current-password" minlength="8">
+        </div>
+        <p class="account-hand account-forgot" data-modes="login">Forgot your password? <button type="button" class="account-reset" id="account-reset">Reset</button></p>
+        <!-- Sign-up only: a neutral age question (nothing pre-picked) and agreement to the terms. -->
+        <fieldset class="acc-field acc-birth" data-modes="signup">
+          <legend>Birth month and year</legend>
+          <div class="acc-birth-row">
+            <select id="acc-month" name="birthMonth" aria-label="Birth month"><option value="">Month</option></select>
+            <select id="acc-year" name="birthYear" aria-label="Birth year"><option value="">Year</option></select>
+          </div>
+        </fieldset>
+        <label class="account-agree" data-modes="signup"><input type="checkbox" id="acc-agree" name="agree"> <span>I agree to the Opportunity Shelf <a href="legal.html" target="_blank" rel="noopener">Terms and Privacy</a></span></label>
+        <div class="acc-profile" data-modes="account">
+          <div class="acc-id"><p class="acc-username" id="account-username"></p><p class="acc-useremail" id="account-email"></p></div>
+          <div class="acc-lists" role="group" aria-label="Your opportunities">
+            <button type="button" data-list="saved" aria-expanded="false" aria-controls="acc-list">Saved</button>
+            <button type="button" data-list="progress" aria-expanded="false" aria-controls="acc-list">Applied</button>
+            <button type="button" data-list="applied" aria-expanded="false" aria-controls="acc-list">Submitted</button>
+          </div>
+          <p class="account-hand acc-opps">Opportunities</p>
+          <ul class="acc-list" id="acc-list" hidden></ul>
+        </div>
+        <button type="submit" class="account-submit" id="account-submit" data-modes="login signup verify reset-request reset">Log in</button>
+        <p class="account-msg" id="account-msg" role="status"></p>
+        <p class="account-legal" data-modes="login">By logging in, you agree to our <a href="legal.html" target="_blank" rel="noopener">Terms and Privacy</a>.</p>
+        <div class="account-actions" data-modes="account">
+          <button type="button" class="account-delete" id="account-logout">Log out</button>
+          <button type="button" class="account-delete" id="account-delete">Delete my account</button>
+        </div>
+      </form>
+      <hr class="account-rule" data-modes="login signup verify reset-request reset">
+      <p class="account-hand account-pitch" id="account-pitch" data-modes="login signup verify reset-request reset">sign up to keep track of your saved opportunities and preferences</p>
+      <button type="button" class="account-switch" id="account-switch" data-modes="login signup verify reset-request reset">Sign up</button>
+    </section>
+  </header>
+
+  <!-- Real links for every 3D hotspot. Hidden until a keyboard user tabs to them; on phones they become the menu. -->
+  <nav class="hotspots" id="hotspots" aria-label="Things in the room">
+    <a href="#/shelf" data-zone="bookcase"><strong>The bookcase</strong><span>Browse opportunities</span></a>
+    <a href="#/map" data-zone="map"><strong>The map</strong><span>Set your location</span></a>
+    <a href="#/mirror" data-zone="mirror"><strong>The mirror</strong><span>Tell us about you</span></a>
+  </nav>
+
+  <div class="tip" id="tip" role="status" hidden></div>
+
+  <!-- Nudge card: the idle hint on the home page, and the "set up first" note before the bookcase. -->
+  <aside class="nudge" id="nudge" aria-live="polite" hidden>
+    <p class="nudge-title" id="nudge-title"></p>
+    <p class="nudge-body" id="nudge-body"></p>
+    <ul class="nudge-steps" id="nudge-steps"></ul>
+    <button type="button" class="nudge-close" id="nudge-close" aria-label="Close">Close</button>
+  </aside>
+
+  <!-- About: a book on the wood background. The cover opens on its own; the pages turn, and past the last page the book closes on its back cover (src/pages/about.js). -->
+  <section class="page about-page" id="page-about" hidden aria-labelledby="about-title">
+    <h2 class="sr-only" id="about-title">About Opportunity Shelf</h2>
+    <div class="book-stage">
+      <div class="book" id="about-book" data-spread="0" data-closed="front">
+        <!-- Front cover; its inside holds the first left-hand page. -->
+        <div class="leaf leaf-cover" data-leaf="0">
+          <div class="face front cover">
+            <p class="cover-title" aria-hidden="true"><span>Opportunity</span><span>Shelf</span></p>
+            <p class="cover-author">By: Morgan Wade</p>
+          </div>
+          <div class="face back board">
+            <div class="paper paper-left">
+              <p class="book-head book-head-big">A site you can study from, learn from, and overall profit from.</p>
+            </div>
+          </div>
+        </div>
+        <!-- One page that turns: the mission on its front, Morgan on its back. -->
+        <div class="leaf leaf-page" data-leaf="1">
+          <div class="face front">
+            <div class="paper paper-right" data-fit>
+              <p class="book-hand">High school and college students spend hours hunting across scattered websites for meaningful experiences—only to hit dead ends, irrelevant listings, or opportunities that do not match their real goals or eligibility. This platform gives students one organized place to discover high-impact opportunities, build skills, and study smarter so their time actually pays off for college applications, resumes, and long-term growth.</p>
+            </div>
+          </div>
+          <div class="face back">
+            <div class="paper paper-left paper-morgan">
+              <h3 class="book-head">I’m Morgan</h3>
+              <img class="book-photo" src="about/morgan.jpg" alt="Morgan Wade sitting outside by a stone wall, chin resting on her hand" width="468" height="700">
+              <p class="book-head book-aspire">I aspire to be an<br>AI engineer</p>
+            </div>
+          </div>
+        </div>
+        <!-- Morgan's own words on the front, how the site works on the back. -->
+        <div class="leaf leaf-page" data-leaf="2">
+          <div class="face front">
+            <div class="paper paper-right" data-fit>
+              <p class="book-hand">I’m a junior in high school, and Opportunity Shelf is my first website. I designed and developed this website with AI assistance.</p>
+              <p class="book-hand">I made it hoping to make a big impact on how students find experiences that fit them, and that look good on a resume or application.</p>
+              <p class="book-hand">Next, I’m building a study tool for SAT and ACT prep, school subjects, and skills like interviews and application essays.</p>
+            </div>
+          </div>
+          <div class="face back">
+            <div class="paper paper-left">
+              <h3 class="book-head">How it works</h3>
+              <ol class="book-steps">
+                <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12l12-5 12 5 12-5v29l-12 5-12-5-12 5z"/><path d="M18 7v29M30 12v29"/><path d="M36 15a4 4 0 0 1 4 4c0 3-4 7-4 7s-4-4-4-7a4 4 0 0 1 4-4z" class="fill"/></svg><div><p class="book-step">1. The map</p><p class="book-note">Type your ZIP code and how far you’ll travel, or pick virtual only.</p></div></li>
+                <li><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="19" rx="11" ry="14"/><ellipse cx="24" cy="19" rx="7" ry="10" class="thin"/><path d="M24 33v8M16 43h16"/><path d="M20 13c1-2 3-3 5-3" class="thin"/></svg><div><p class="book-step">2. The mirror</p><p class="book-note">Tell us your grade, your goals and the days you’re free.</p></div></li>
+                <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 5h34v38H7zM7 18h34M7 31h34"/><path d="M12 8v10M16 9v9M20 8v10M27 22v9M31 21v10M13 34v9M17 35v8M22 34v9M34 34l3 9"/></svg><div><p class="book-step">3. The bookcase</p><p class="book-note">Once both are done, it opens to opportunities that fit you.</p></div></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <!-- Keeping track on the front, where the opportunities come from on the back. -->
+        <div class="leaf leaf-page" data-leaf="3">
+          <div class="face front">
+            <div class="paper paper-right" data-fit>
+              <p class="book-hand">Every shelf is sorted into five kinds: volunteer work, internships, camps, scholarships and certificates.</p>
+              <p class="book-hand">Mark what you’ve saved, what you’ve applied to and what you’ve submitted, so you always know where you stand.</p>
+              <p class="book-hand">Make a free account (13 and up) and your shelf comes with you to any device. Without one, everything stays on the device you’re using.</p>
+            </div>
+          </div>
+          <div class="face back">
+            <div class="paper paper-left">
+              <h3 class="book-head book-head-big">Where our opportunities come from</h3>
+            </div>
+          </div>
+        </div>
+        <!-- Where they come from on the front, what's next on the back. -->
+        <div class="leaf leaf-page" data-leaf="4">
+          <div class="face front">
+            <div class="paper paper-right" data-fit>
+              <p class="book-hand">We look for opportunities from schools, colleges, nonprofits, companies and community groups, and we aim for ones that are open to students and free to apply for.</p>
+              <p class="book-hand">Dates and rules can change, so always check the details on the organization’s own website before you apply. And never pay money to apply for a scholarship.</p>
+            </div>
+          </div>
+          <div class="face back">
+            <div class="paper paper-left">
+              <h3 class="book-head">What’s coming next</h3>
+              <ul class="book-todo">
+                <li>A study tool for SAT and ACT prep, school subjects and interviews</li>
+                <li>New opportunities added all the time</li>
+                <li>Reminders before deadlines</li>
+                <li>Opportunities pinned on the map near you</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- The back board: the last right-hand page inside, the back cover outside. It turns last, closing the book. -->
+        <div class="leaf leaf-backcover" data-leaf="5">
+          <div class="face front board">
+            <div class="paper paper-right paper-contact">
+              <h3 class="book-head">Got one we missed?</h3>
+              <p class="book-hand book-hand-mid">Know a program, scholarship or camp that belongs on the shelf, or an idea that would make the site better? Email me:</p>
+              <a class="book-email" href="mailto:m.w.enterprises21@gmail.com">m.w.enterprises21@gmail.com</a>
+              <p class="book-note">Please don’t send personal details like your home address or phone number.</p>
+            </div>
+          </div>
+          <div class="face back cover back-cover">
+            <p class="back-tagline" aria-hidden="true">Find your next opportunity</p>
+            <p class="back-blurb">Volunteer work, internships, camps, scholarships and certificates, matched to who you are and where you live.</p>
+            <p class="back-imprint">MW Enterprises</p>
+          </div>
+        </div>
+      </div>
+      <div class="book-nav">
+        <button type="button" class="book-btn" id="book-prev" aria-label="Previous page">&larr;</button>
+        <button type="button" class="book-btn" id="book-next" aria-label="Next page">&rarr;</button>
+      </div>
+    </div>
+    <nav class="doc-links about-legal" aria-label="Policies"><a href="legal.html" target="_blank" rel="noopener">Terms and Privacy</a><a href="legal.html#credits" target="_blank" rel="noopener">Credits</a></nav>
+  </section>
+
+
+  <section class="page mw-page" id="page-morgan" hidden aria-labelledby="morgan-title">
+    <article class="doc">
+      <p class="doc-date">MW Enterprises</p>
+      <h2 class="doc-title" id="morgan-title">Morgan Wade</h2>
+      <p class="doc-lead">Creator of Opportunity Shelf.</p>
+      <p>My name is Morgan Wade, and I’m a <mark class="mw-mark">junior in high school</mark>. Opportunity Shelf is my first website. I <mark class="mw-mark">designed and developed this website with AI assistance</mark>, which fits, since I want to <mark class="mw-mark">become an AI engineer</mark> one day.</p>
+      <p>I made this platform because finding the right opportunities shouldn’t take hours of digging through scattered websites. I hope it makes a big impact on how students find <mark class="mw-mark">experiences that fit them</mark>: volunteer work, internships, camps, scholarships and certificates that match their goals and schedules, and that <mark class="mw-mark">stand out on a resume or college application</mark>.</p>
+      <p>Opportunity Shelf is just getting started. Next, I plan to add <mark class="mw-mark">a study tool</mark> for SAT and ACT prep, school subjects, and skills like interviews and application essays, so this becomes a place you can <mark class="mw-mark">study from, learn from and grow from</mark>.</p>
+      <p class="mw-contact"><span class="mw-touch">Get in touch</span> <a href="mailto:m.w.enterprises21@gmail.com">m.w.enterprises21@gmail.com</a></p>
+    </article>
+    <nav class="page-legal" aria-label="Policies"><a href="legal.html#collect" target="_blank" rel="noopener">Privacy</a><a href="legal.html" target="_blank" rel="noopener">Terms</a></nav>
+  </section>
+
+  <!-- Bookcase view -->
+  <section class="float-panel tint-amber shelf-intro" id="shelf-intro" hidden aria-labelledby="shelf-heading">
+    <h2 id="shelf-heading">Pull a book</h2>
+    <p>Each glowing book holds one kind of opportunity, filtered by your location and preferences.</p>
+    <ul class="book-list" id="book-list"></ul>
+    <p class="tracker-line" id="tracker-line-shelf"></p>
+  </section>
+
+  <!-- Category page (morphs out of the book) -->
+  <section class="page" id="page-category" hidden aria-labelledby="cat-title"></section>
+
+  <!-- Map view -->
+  <section class="map-ui" id="map-ui" hidden aria-label="Your location">
+    <form class="float-panel tint-blue zip-panel" id="zip-form" novalidate>
+      <label for="zip" class="field-label">ZIP code</label>
+      <input id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="28214" aria-describedby="zip-hint" />
+      <p class="hint" id="zip-hint">Five digits, like 28214.</p>
+      <p class="where" id="zip-where" aria-live="polite"></p>
+      <p class="device-note" data-device-note>Saved only on this device. <a href="legal.html#collect" target="_blank" rel="noopener">Privacy</a></p>
+    </form>
+    <div class="float-panel tint-green radius-panel">
+      <label for="radius" class="field-label">How far can you travel?</label>
+      <select id="radius" name="radius"></select>
+      <a class="text-btn" id="map-go" href="#/shelf">Show opportunities near me</a>
+    </div>
+  </section>
+
+  <!-- Mirror view -->
+  <section class="mirror-ui" id="mirror-ui" hidden aria-labelledby="mirror-heading">
+    <h2 class="mirror-heading" id="mirror-heading"><span>Who are you?</span></h2>
+    <p class="saved-note" id="saved-note" aria-live="polite"></p>
+    <div class="orbit">
+      <fieldset class="float-panel tint-orange orbit-item" id="field-availability">
+        <legend class="field-label">When are you free?</legend>
+        <p class="hint">Click a day once to set hours. Click again if you're busy that day.</p>
+        <ol class="days" id="days"></ol>
+      </fieldset>
+      <div class="orbit-right">
+      <div class="float-panel tint-blue orbit-item">
+        <label for="grade" class="field-label">Grade level</label>
+        <select id="grade"></select>
+      </div>
+      <div class="float-panel tint-pink orbit-item">
+        <label for="goal" class="field-label">Main goal right now</label>
+        <select id="goal"></select>
+        <div class="follow-up" id="college-wrap" hidden>
+          <label for="college" class="field-label small">Which college?</label>
+          <input id="college" autocomplete="off" placeholder="UNC Chapel Hill" />
+        </div>
+      </div>
+      <div class="float-panel tint-green orbit-item">
+        <label for="interest-input" class="field-label">Interests</label>
+        <div class="chips" id="interest-chips"></div>
+        <input id="interest-input" autocomplete="off" placeholder="Type one and press Enter" />
+      </div>
+      </div>
+    </div>
+    <a class="text-btn mirror-done" id="mirror-done" href="#/shelf">See my matches</a>
+    <p class="device-note mirror-saved" data-device-note>Your answers are saved only on this device. <a href="legal.html#collect" target="_blank" rel="noopener">Privacy</a></p>
+  </section>
+
+  <!-- Loading page: cream like About, the title on two lines, a small spinner. Dissolves into the room. -->
+  <div class="loader" id="loader" role="status" aria-label="Loading the room">
+    <p class="loader-title" id="loader-title" aria-hidden="true"><span>Open</span><span>Shelf</span></p>
+    <a class="loader-about" id="loader-about" href="#/about">About</a>
+    <svg class="loader-spin" viewBox="0 0 48 48" aria-hidden="true"><circle class="track" cx="24" cy="24" r="19"/><circle class="arc" cx="24" cy="24" r="19"/></svg>
+    <p class="loader-msg" id="loader-msg"></p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

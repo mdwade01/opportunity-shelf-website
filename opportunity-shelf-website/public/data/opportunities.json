@@ -1,0 +1,1686 @@
+{
+ "generatedAt": "2026-12-16T17:21:15.162Z",
+ "today": "2026-12-16",
+ "unitsPerMile": 0.30124466761861396,
+ "sources": [
+  {
+   "id": "curated",
+   "name": "Checked by Opportunity Shelf",
+   "url": null,
+   "count": 14
+  },
+  {
+   "id": "usajobs",
+   "name": "USAJOBS",
+   "url": "https://www.usajobs.gov/",
+   "count": 19
+  }
+ ],
+ "warnings": [],
+ "listings": [
+  {
+   "id": "usajobs-cedc-26-13118342-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/893569200",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Johnston, Iowa",
+     "x": 560.4,
+     "y": 232.2
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-18",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cedc-26-13118129-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/893570000",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Knoxville, Iowa",
+     "x": 570.2,
+     "y": 239.3
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-18",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cedc-26-13118283-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/893570400",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Iowa City, Iowa",
+     "x": 594.4,
+     "y": 231.2
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-18",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cahq-27-13120585-de-jmb",
+   "category": "internship",
+   "title": "Student Trainee (Laborer-Trails)",
+   "org": "National Park Service",
+   "summary": "This is a temporary seasonal appointment, under the Pathways Intern Program, with National Park Service, limited to 1,039 hours.",
+   "url": "https://www.usajobs.gov:443/job/895315900",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Empire, Michigan",
+     "x": 672.5,
+     "y": 158.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-21",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "miscellaneous general services and support work"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-char-27-13131754-pi",
+   "category": "internship",
+   "title": "Student Trainee (Engineering & Architecture)",
+   "org": "US Army Civilian Human Resources Agency",
+   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
+   "url": "https://www.usajobs.gov:443/job/895103600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Fort Polk, Louisiana",
+     "x": 574.6,
+     "y": 456.9
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-char-27-13110975-pi",
+   "category": "internship",
+   "title": "Student Trainee (Engineering & Architecture)",
+   "org": "US Army Civilian Human Resources Agency",
+   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
+   "url": "https://www.usajobs.gov:443/job/895110600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Fort Jackson, South Carolina",
+     "x": 785.8,
+     "y": 373.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-char-27-13130636-pi",
+   "category": "internship",
+   "title": "Student Trainee (Engineering & Architecture)",
+   "org": "US Army Civilian Human Resources Agency",
+   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
+   "url": "https://www.usajobs.gov:443/job/895119100",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "West Point, New York",
+     "x": 866.5,
+     "y": 198.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-char-27-13130949-pi",
+   "category": "internship",
+   "title": "Student Trainee (Engineering & Architecture)",
+   "org": "US Army Civilian Human Resources Agency",
+   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
+   "url": "https://www.usajobs.gov:443/job/895122000",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Texarkana, Texas",
+     "x": 558.8,
+     "y": 407.1
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-char-27-13131108-pi",
+   "category": "internship",
+   "title": "Student Trainee (Geography)",
+   "org": "US Army Civilian Human Resources Agency",
+   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
+   "url": "https://www.usajobs.gov:443/job/895152600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Fort Jackson, South Carolina",
+     "x": 785.8,
+     "y": 373.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "social science student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cbup-27-13135916-de-jmb",
+   "category": "internship",
+   "title": "Student Trainee (Realty)",
+   "org": "Bureau of Land Management",
+   "summary": "This Pathways Internship with the Bureau of Land Management offers paid training and potential for permanent employment.",
+   "url": "https://www.usajobs.gov:443/job/896498100",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Salt Lake City, Utah",
+     "x": 275.1,
+     "y": 231
+    },
+    {
+     "label": "Seattle, Washington",
+     "x": 153.9,
+     "y": 56
+    },
+    {
+     "label": "Phoenix, Arizona",
+     "x": 246.1,
+     "y": 383.4
+    },
+    {
+     "label": "Los Angeles, California",
+     "x": 143.8,
+     "y": 349.4
+    },
+    {
+     "label": "San Francisco, California",
+     "x": 95.7,
+     "y": 255.2
+    },
+    {
+     "label": "Denver, Colorado",
+     "x": 381,
+     "y": 266.7
+    },
+    {
+     "label": "Washington, District of Columbia",
+     "x": 830.1,
+     "y": 261
+    },
+    {
+     "label": "Miami, Florida",
+     "x": 824.8,
+     "y": 544.2
+    },
+    {
+     "label": "Atlanta, Georgia",
+     "x": 725.7,
+     "y": 388.3
+    },
+    {
+     "label": "Chicago, Illinois",
+     "x": 654.6,
+     "y": 222.4
+    },
+    {
+     "label": "Indianapolis, Indiana",
+     "x": 682.1,
+     "y": 264.8
+    },
+    {
+     "label": "New Orleans, Louisiana",
+     "x": 632.4,
+     "y": 477.4
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-28",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Approximately 30 hours per week",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "business and industry student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-char-27-13137269-pi",
+   "category": "internship",
+   "title": "Student Trainee (Public Affairs)",
+   "org": "US Army Civilian Human Resources Agency",
+   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
+   "url": "https://www.usajobs.gov:443/job/896373600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Fort Shafter, Hawaii",
+     "x": 310.1,
+     "y": 520.9
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-30",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "information and arts student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-char-27-13138251-pi",
+   "category": "internship",
+   "title": "Student Trainee (Public Affairs)",
+   "org": "US Army Civilian Human Resources Agency",
+   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
+   "url": "https://www.usajobs.gov:443/job/896380200",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Sacramento, California",
+     "x": 114.9,
+     "y": 242.9
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-30",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "information and arts student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "scholarship-courage-to-grow",
+   "category": "scholarship",
+   "title": "Courage to Grow Scholarship",
+   "org": "Courage to Grow",
+   "summary": "A short essay about why you should get the award. It runs every month, so if you miss one deadline there is another at the end of the next month.",
+   "url": "https://www.couragetogrowscholarship.com/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11,
+    12,
+    13
+   ],
+   "eligibility": "High school juniors and seniors and college students. U.S. citizens with at least a 2.5 GPA.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$1,000",
+   "deadline": "2026-12-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": "monthly",
+   "ongoing": false,
+   "runs": "Deadline is the last day of each month",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "essay",
+    "writing",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-hco-26-de-12865764",
+   "category": "internship",
+   "title": "Student Volunteer",
+   "org": "Government Accountability Office",
+   "summary": "The U.S. Government Accountability Office (GAO) is an independent, nonpartisan agency that works for Congress.",
+   "url": "https://www.usajobs.gov:443/job/855084200",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Washington, District of Columbia",
+     "x": 830.1,
+     "y": 261
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "See posting",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-27-sdca-13129663-pp",
+   "category": "internship",
+   "title": "Student Trainee (Clerical)",
+   "org": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "summary": "For more information on the Department of Justice and the United States Attorneys' Offices, visit http://www.justice.gov/usao As needed, additional positions may be filled using this announcement.",
+   "url": "https://www.usajobs.gov:443/job/895237200",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "San Diego, California",
+     "x": 155.8,
+     "y": 381.2
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-04",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "20 Hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "administration and office support student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "scholarship-scholastic-art-writing-2027",
+   "category": "scholarship",
+   "title": "Scholastic Art & Writing Awards",
+   "org": "Alliance for Young Artists & Writers",
+   "summary": "Enter your art or writing in categories from poetry and journalism to photography, comics and video games. Regional winners move on to national judging, where some awards include scholarships.",
+   "url": "https://www.artandwriting.org/awards/how-to-enter/calendar",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Grades 7 to 12, age 13 or older, living in the U.S., U.S. territories or military bases, or Canada (not Quebec).",
+   "cost": "Small entry fee (fee waivers available)",
+   "free": false,
+   "award": "Regional and national awards, some with scholarships",
+   "deadline": "2027-01-06",
+   "deadlineConfirmed": false,
+   "deadlineNote": "Deadlines depend on your region, from Dec 1, 2026 to early Jan 2027. Find yours with the Region Locator.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Regional results Jan 27, 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "art",
+    "writing",
+    "poetry",
+    "photography",
+    "painting",
+    "drawing",
+    "design",
+    "film",
+    "video games",
+    "journalism",
+    "creative"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "scholarship-jfk-profile-in-courage-2027",
+   "category": "scholarship",
+   "title": "Profile in Courage Essay Contest",
+   "org": "John F. Kennedy Library Foundation",
+   "summary": "Write an original essay about an act of political courage by a U.S. elected official. The top essays win cash awards.",
+   "url": "https://www.jfklibrary.org/learn/education/profile-in-courage-essay-contest/getting-started",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "U.S. high school students in grades 9 to 12 (public, private, parochial or home school), plus U.S. citizens at schools overseas.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "1st place $10,000, 2nd $3,000, three finalists $1,000 each",
+   "deadline": "2027-01-11",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Winners told by April 30, 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "writing",
+    "essay",
+    "history",
+    "government",
+    "politics",
+    "civics"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cede-27-13144244-pi",
+   "category": "internship",
+   "title": "Student Trainee (Environmental Protection)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/896620600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Boise, Idaho",
+     "x": 221.1,
+     "y": 159.3
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-11",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cedc-26-13127128-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/894510500",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Dubuque, Iowa",
+     "x": 606.9,
+     "y": 212.8
+    },
+    {
+     "label": "Muscatine, Iowa",
+     "x": 602.2,
+     "y": 235.9
+    },
+    {
+     "label": "Pleasant Valley, Iowa",
+     "x": 611.7,
+     "y": 232.2
+    },
+    {
+     "label": "Thomson, Illinois",
+     "x": 616.3,
+     "y": 223.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-20",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "internship-nih-sip-2027",
+   "category": "internship",
+   "title": "NIH Summer Internship Program",
+   "org": "National Institutes of Health",
+   "summary": "A summer of biomedical research in an NIH lab, working with a scientist you choose with the program.",
+   "url": "https://www.training.nih.gov/",
+   "format": "in-person",
+   "reach": "national",
+   "where": "NIH campuses (mostly Bethesda, MD)",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "U.S. citizens or permanent residents. You must be 18 by Sept 30, 2027; graduating seniors who are 17 must live within 40 miles of an NIH campus.",
+   "cost": "Stipend (see the NIH site)",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-26",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Between May 10 and Aug 31, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "stem",
+    "science",
+    "biology",
+    "medicine",
+    "health",
+    "research",
+    "chemistry"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "camp-mites-summer-2027",
+   "category": "camp",
+   "title": "MITES Summer",
+   "org": "MIT",
+   "summary": "Six weeks living on MIT's campus taking college-level STEM courses, plus humanities. Program costs are covered; you pay only to get there.",
+   "url": "https://mites.mit.edu/discover-mites/mites-summer",
+   "format": "in-person",
+   "reach": "national",
+   "where": "MIT, Cambridge, MA (live on campus)",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11
+   ],
+   "eligibility": "11th graders who are U.S. citizens or permanent residents. Public, private and homeschooled students can apply.",
+   "cost": "Free (travel not covered)",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-01",
+   "deadlineConfirmed": false,
+   "deadlineNote": "Usually Feb 1 at 11:59 pm Pacific, with recommendations due Feb 15. Confirm on the MITES site.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Six weeks, summer 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "stem",
+    "science",
+    "engineering",
+    "math",
+    "coding",
+    "technology",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "internship-nist-ship-2027",
+   "category": "internship",
+   "title": "Summer High School Intern Program (SHIP)",
+   "org": "National Institute of Standards and Technology (NIST)",
+   "summary": "A seven-week research internship in NIST labs in Maryland or Colorado. You apply through USAJOBS.",
+   "url": "https://www.nist.gov/ship",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Gaithersburg, MD",
+     "x": 826,
+     "y": 256.4
+    },
+    {
+     "label": "Boulder, CO",
+     "x": 377.3,
+     "y": 261.3
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    11,
+    12
+   ],
+   "eligibility": "U.S. citizens in 11th or 12th grade with an unweighted GPA of 3.0 or higher, living within 50 miles of the campus.",
+   "cost": "Unpaid; you arrange your own housing and travel",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-09",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 21 to Aug 6, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "stem",
+    "science",
+    "research",
+    "engineering",
+    "physics",
+    "chemistry",
+    "technology",
+    "math"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "scholarship-davidson-fellows-2027",
+   "category": "scholarship",
+   "title": "Davidson Fellows Scholarship",
+   "org": "Davidson Institute",
+   "summary": "For young people who have already finished a significant project or body of work, such as research, writing or music. Judges pick the Fellows and the award size.",
+   "url": "https://www.davidsongifted.org/fellows-scholarship/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "18 or younger on the deadline. Check the Davidson site for citizenship rules and the project categories.",
+   "cost": "No fee listed",
+   "free": true,
+   "award": "$25,000, $50,000 or $100,000",
+   "deadline": "2027-02-17",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Results by mid-July 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "research",
+    "science",
+    "stem",
+    "math",
+    "technology",
+    "engineering",
+    "writing",
+    "literature",
+    "music",
+    "philosophy",
+    "project"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "internship-nasa-ostem-summer-2027",
+   "category": "internship",
+   "title": "NASA OSTEM Internship, Summer 2027",
+   "org": "NASA Office of STEM Engagement",
+   "summary": "Paid, hands-on projects with NASA mentors at NASA centers. Graduating seniors can apply for the summer right after high school.",
+   "url": "https://www.nasa.gov/learning-resources/internship-programs/",
+   "format": "in-person",
+   "reach": "national",
+   "where": "NASA centers around the U.S.",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "U.S. citizens, 18 or older by the start date, with at least a 3.0 GPA. High school seniors may apply for the summer after they graduate.",
+   "cost": "Paid stipend",
+   "free": true,
+   "award": "",
+   "deadline": "2027-03-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Summer 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "stem",
+    "space",
+    "science",
+    "engineering",
+    "technology",
+    "aerospace",
+    "research",
+    "coding",
+    "math"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "camp-mit-bwsi-2027",
+   "category": "camp",
+   "title": "Beaver Works Summer Institute",
+   "org": "MIT Lincoln Laboratory and MIT School of Engineering",
+   "summary": "Four weeks of team engineering projects like autonomous racecars, drones, AI and cybersecurity. Start with a free online prerequisite course, which you need before you can apply.",
+   "url": "https://bwsi.mit.edu/",
+   "format": "hybrid",
+   "reach": "national",
+   "where": "Online, or in person at MIT, Cambridge, MA",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    10,
+    11
+   ],
+   "eligibility": "10th and 11th graders who live and attend high school in the U.S.",
+   "cost": "Free if household income and assets are under $200,000; otherwise $3,000",
+   "free": true,
+   "award": "",
+   "deadline": "2027-03-31",
+   "deadlineConfirmed": false,
+   "deadlineNote": "The summer application is emailed in March to students in the online course. The exact date is printed on the application.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "July 6 to Aug 1, 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "stem",
+    "engineering",
+    "robotics",
+    "coding",
+    "ai",
+    "artificial intelligence",
+    "cybersecurity",
+    "technology",
+    "drones"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cedc-26-13129451-pi-s",
+   "category": "internship",
+   "title": "Student Trainee (Administrative and Office Support)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program, you will serve as a Student Trainee in the Engineering and Construction Division of the Rock Island District.",
+   "url": "https://www.usajobs.gov:443/job/895496400",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cedar Rapids, Iowa",
+     "x": 591.8,
+     "y": 224.6
+    },
+    {
+     "label": "Johnston, Iowa",
+     "x": 560.4,
+     "y": 232.2
+    },
+    {
+     "label": "Knoxville, Iowa",
+     "x": 570.2,
+     "y": 239.3
+    },
+    {
+     "label": "Joliet, Illinois",
+     "x": 648.2,
+     "y": 230.6
+    },
+    {
+     "label": "Peoria, Illinois",
+     "x": 626,
+     "y": 249.9
+    },
+    {
+     "label": "Rock Island, Illinois",
+     "x": 609.4,
+     "y": 233.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-06-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Full Time Summer Part time School Year",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "administration and office support student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cedc-26-13128360-pi-s",
+   "category": "internship",
+   "title": "Student Trainee (Engineering and Architecture)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/895494100",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cedar Rapids, Iowa",
+     "x": 591.8,
+     "y": 224.6
+    },
+    {
+     "label": "Johnston, Iowa",
+     "x": 560.4,
+     "y": 232.2
+    },
+    {
+     "label": "Knoxville, Iowa",
+     "x": 570.2,
+     "y": 239.3
+    },
+    {
+     "label": "Joliet, Illinois",
+     "x": 648.2,
+     "y": 230.6
+    },
+    {
+     "label": "Peoria, Illinois",
+     "x": 626,
+     "y": 249.9
+    },
+    {
+     "label": "Rock Island, Illinois",
+     "x": 609.4,
+     "y": 233.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-06-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Full time-Summer Part time school year",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "usajobs-cedc-26-1310254-pi-s",
+   "category": "internship",
+   "title": "Student Trainee (Physical Science)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/895497600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cedar Rapids, Iowa",
+     "x": 591.8,
+     "y": 224.6
+    },
+    {
+     "label": "Johnston, Iowa",
+     "x": 560.4,
+     "y": 232.2
+    },
+    {
+     "label": "Knoxville, Iowa",
+     "x": 570.2,
+     "y": 239.3
+    },
+    {
+     "label": "Joliet, Illinois",
+     "x": 648.2,
+     "y": 230.6
+    },
+    {
+     "label": "Peoria, Illinois",
+     "x": 626,
+     "y": 249.9
+    },
+    {
+     "label": "Rock Island, Illinois",
+     "x": 609.4,
+     "y": 233.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-06-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Full time-Summer Part time school year",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "physical science student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "certificate-cisco-netacad",
+   "category": "certificate",
+   "title": "Cisco Networking Academy courses",
+   "org": "Cisco",
+   "summary": "Free self-paced courses like Intro to Cybersecurity and Networking Basics. Most finish with a free digital badge you can share.",
+   "url": "https://www.netacad.com/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check Cisco's sign-up page for age rules.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "cybersecurity",
+    "networking",
+    "technology",
+    "computer science",
+    "coding",
+    "it"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "certificate-cs50",
+   "category": "certificate",
+   "title": "CS50: Introduction to Computer Science",
+   "org": "Harvard University",
+   "summary": "Harvard's famous intro computer science course, free online. Score at least 70% on each problem set and the final project to get a free CS50 Certificate.",
+   "url": "https://cs50.harvard.edu/x/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Anyone can take it. You need an edX account; younger students may need a parent's help to sign up.",
+   "cost": "Free (a paid edX certificate is optional)",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "technology",
+    "python",
+    "ai"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "volunteer-dosomething",
+   "category": "volunteer",
+   "title": "DoSomething campaigns",
+   "org": "DoSomething.org",
+   "summary": "Pick a campaign for a cause you care about and complete the action online or in your community. Finished actions can earn a signed certificate for service hours, and some campaigns enter you for scholarships.",
+   "url": "https://www.dosomething.org/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Ages 13 to 25.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Anytime; most actions take minutes to a few hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "community",
+    "service",
+    "environment",
+    "mental health",
+    "social change",
+    "activism",
+    "civics"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "certificate-freecodecamp",
+   "category": "certificate",
+   "title": "freeCodeCamp certifications",
+   "org": "freeCodeCamp",
+   "summary": "Self-paced coding courses in web design, JavaScript, Python and more. Pass the projects or exam to earn a free verified certification you can add to a resume.",
+   "url": "https://www.freecodecamp.org/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Accounts are for ages 13 and up.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "web design",
+    "computer science",
+    "technology",
+    "python",
+    "javascript"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "volunteer-smithsonian-transcription",
+   "category": "volunteer",
+   "title": "Smithsonian Digital Volunteer",
+   "org": "Smithsonian Transcription Center",
+   "summary": "Type up handwritten diaries, field notes and specimen labels from Smithsonian collections so anyone can search them. Do as little or as much as you like.",
+   "url": "https://transcription.si.edu/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the Smithsonian's age rules before you sign up (volunteer directories list 14 and up). Ask your school first if you need the hours verified.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Anytime, from home",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "history",
+    "science",
+    "museum",
+    "reading",
+    "writing",
+    "research",
+    "nature"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  }
+ ]
+}

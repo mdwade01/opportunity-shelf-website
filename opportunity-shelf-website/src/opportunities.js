@@ -1,0 +1,151 @@
+// The opportunity list (public/data/opportunities.json, rebuilt every morning by
+// scripts/refresh-opportunities.mjs) and the matching that sorts it for each visitor.
+// Matching runs here in the browser: a visitor's ZIP, grade, goals and interests never leave their device.
+
+import { asset } from './config.js';
+
+let dataP = null;
+let zipsP = null;
+
+export function loadOpportunities() {
+  dataP ??= fetch(asset('data/opportunities.json'))
+    .then((r) => { if (!r.ok) throw new Error(`opportunities.json ${r.status}`); return r.json(); })
+    .catch((err) => { dataP = null; throw err; });
+  return dataP;
+}
+
+// The map page loads the same file, so the browser usually has it already.
+function loadZips() {
+  zipsP ??= fetch(asset('data/zips.json')).then((r) => r.json()).catch(() => { zipsP = null; return {}; });
+  return zipsP;
+}
+
+// '11th grade' -> 11, 'Not in school' -> 13 (13 stands for "out of high school" in the data).
+export function gradeNumber(label) {
+  if (!label) return null;
+  if (/not in school/i.test(label)) return 13;
+  const n = parseInt(label, 10);
+  return Number.isFinite(n) ? n : null;
+}
+
+// Sorts one shelf for this visitor. Returns the listings that fit, best first, and the rest with the reason they don't.
+export async function shelfFor(category, prefs) {
+  const [data, zips] = await Promise.all([loadOpportunities(), prefs.zip ? loadZips() : {}]);
+  const home = prefs.zip && zips[prefs.zip] ? { x: zips[prefs.zip][0], y: zips[prefs.zip][1] } : null;
+  const today = todayET();
+  const fits = [];
+  const others = [];
+  for (const raw of data.listings) {
+    if (raw.category !== category) continue;
+    // The file is rebuilt every morning, but in case a day was missed: hide closed listings, roll monthly ones on.
+    const l = raw.recurring === 'monthly' ? { ...raw, deadline: lastDayOfMonth(today) } : raw;
+    if (l.deadline && l.deadline < today) continue;
+    const m = matchOne(l, prefs, home, data.unitsPerMile);
+    (m.fits ? fits : others).push(m);
+  }
+  fits.sort((a, b) => b.score - a.score || byDeadline(a.listing, b.listing));
+  others.sort((a, b) => byDeadline(a.listing, b.listing));
+  return { data, today, fits, others };
+}
+
+// Deadlines are U.S. Eastern dates, so "today" is too.
+export const todayET = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+const lastDayOfMonth = (iso) => { const [y, m] = iso.split('-').map(Number); return new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10); };
+
+export function matchOne(l, prefs, home, unitsPerMile) {
+  const why = [];
+  let score = 0;
+  let distance = null;
+  let place = null;
+
+  // Grade
+  const grade = gradeNumber(prefs.grade);
+  if (grade && !l.grades.includes(grade)) return { listing: l, fits: false, reason: `For ${gradesLabel(l.grades).toLowerCase()}` };
+
+  // Where: online always fits; "Virtual only" rules out in-person listings; local listings need to be near you.
+  const radius = prefs.radius && prefs.radius !== 'virtual' ? Number(prefs.radius) : null;
+  if (prefs.radius === 'virtual' && l.format === 'in-person') return { listing: l, fits: false, reason: 'In person only' };
+  if (l.reach === 'local' && l.format !== 'remote') {
+    if (!home) return { listing: l, fits: false, reason: `Only for students near ${placesLabel(l)}. Add your ZIP on the map to check.` };
+    for (const p of l.places) {
+      const miles = Math.hypot(p.x - home.x, p.y - home.y) / unitsPerMile;
+      if (distance === null || miles < distance) { distance = miles; place = p; }
+    }
+    const limit = Math.min(radius ?? Infinity, l.localMiles ?? Infinity, radius || l.localMiles ? Infinity : 25);
+    if (distance > limit) return { listing: l, fits: false, reason: `Only for students near ${placesLabel(l)}`, distance, place };
+    score += 1;
+    why.push(`${Math.max(1, Math.round(distance))} miles from you`);
+  }
+
+  // Days: only matters when a listing names its days and the visitor has crossed all of them out.
+  const avail = prefs.availability ?? {};
+  if (Array.isArray(l.days) && l.days.length && l.days.every((d) => avail[d]?.state === 'off')) {
+    return { listing: l, fits: false, reason: 'Meets on days you marked busy' };
+  }
+
+  // Goals and interests only change the order.
+  if (prefs.goal && l.goals.includes(prefs.goal)) { score += 3; why.push(GOAL_WHY[prefs.goal]); }
+  const hay = `${l.title} ${l.summary} ${l.tags.join(' ')}`.toLowerCase();
+  for (const interest of prefs.interests ?? []) {
+    const word = interest.trim().toLowerCase();
+    if (word.length < 2) continue;
+    const hit = l.tags.some((t) => t === word || t.includes(word) || (t.length > 3 && word.includes(t))) || hay.includes(word);
+    if (hit) { score += 2; why.push(`Matches “${interest.trim()}”`); }
+  }
+  return { listing: l, fits: true, score, why, distance, place };
+}
+
+const GOAL_WHY = { 'dream-college': 'Helps college applications', resume: 'Builds your resume', scores: 'Helps with grades and scores' };
+
+function byDeadline(a, b) {
+  return (a.deadline ?? '9999').localeCompare(b.deadline ?? '9999') || a.title.localeCompare(b.title);
+}
+
+// ---- words for the cards ----
+
+const ORD = (n) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`;
+
+export function gradesLabel(grades) {
+  const hs = grades.filter((g) => g <= 12);
+  const out = grades.includes(13);
+  let text = '';
+  if (hs.length === 1) text = `${ORD(hs[0])} grade`;
+  else if (hs.length === 2 && hs[1] === hs[0] + 1) text = `${ORD(hs[0])} and ${ORD(hs[1])} grade`;
+  else if (hs.length > 1) {
+    const run = hs.every((g, i) => i === 0 || g === hs[i - 1] + 1);
+    text = run ? `Grades ${hs[0]} to ${hs.at(-1)}` : `Grades ${hs.join(', ')}`;
+  }
+  if (out) text = text ? `${text} and students out of high school` : 'Students out of high school';
+  return text;
+}
+
+export function placesLabel(l) {
+  const names = l.places.map((p) => p.label);
+  return names.length <= 2 ? names.join(' or ') : `${names.slice(0, 2).join(', ')} and ${names.length - 2} more`;
+}
+
+export function formatLabel(l) {
+  if (l.format === 'remote') return 'Online';
+  if (l.format === 'hybrid') return 'Online or in person';
+  return l.reach === 'national' ? 'Travel program' : 'In person';
+}
+
+export function whereLabel(l, m) {
+  if (l.format === 'remote') return 'Online, from anywhere';
+  if (m.place) return `${m.place.label}, ${Math.max(1, Math.round(m.distance))} mi`;
+  if (l.reach === 'local') return placesLabel(l);
+  return l.where || 'See the official site';
+}
+
+const DATE = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const SHORT = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+export const longDate = (iso) => DATE.format(new Date(`${iso}T00:00:00Z`));
+
+// The red "Apply by" stamp.
+export function stamp(l, today) {
+  if (l.recurring === 'monthly') return { small: 'Monthly, by', big: SHORT.format(new Date(`${l.deadline}T00:00:00Z`)), label: `Deadline: every month, next one ${longDate(l.deadline)}` };
+  if (!l.deadline) return { small: 'Apply', big: 'Anytime', label: 'No deadline: apply anytime' };
+  const days = Math.round((Date.parse(l.deadline) - Date.parse(today)) / 86_400_000);
+  const small = l.deadlineConfirmed ? 'Apply by' : 'Usually by';
+  return { small, big: SHORT.format(new Date(`${l.deadline}T00:00:00Z`)), soon: days >= 0 && days <= 14 ? (days === 0 ? 'Closes today' : `Closes in ${days} day${days === 1 ? '' : 's'}`) : '', label: `Deadline: ${l.deadlineConfirmed ? '' : 'usually '}${longDate(l.deadline)}` };
+}

@@ -1,0 +1,280 @@
+{
+ "generatedAt": "2026-12-16T10:17:00Z",
+ "today": "2026-12-16",
+ "unitsPerMile": 0.30124466761861396,
+ "sources": [
+  {
+   "id": "curated",
+   "name": "Checked by Opportunity Shelf",
+   "url": null,
+   "count": 7
+  }
+ ],
+ "warnings": [],
+ "listings": [
+  {
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "eligibility": "Test rule.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Anytime",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [],
+   "source": "curated",
+   "lastVerified": "2026-12-16",
+   "id": "test-volunteer-online",
+   "category": "volunteer",
+   "title": "Online test volunteering",
+   "org": "Test Org A",
+   "summary": "A remote listing anyone in high school can do.",
+   "url": "https://example.org/a",
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  {
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Charlotte, NC",
+     "x": 781.7,
+     "y": 348.7
+    }
+   ],
+   "localMiles": 30,
+   "eligibility": "Test rule.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Anytime",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [],
+   "source": "curated",
+   "lastVerified": "2026-12-16",
+   "id": "test-volunteer-near",
+   "category": "volunteer",
+   "title": "Nearby test volunteering",
+   "org": "Test Org B",
+   "summary": "An in-person listing in Charlotte.",
+   "url": "https://example.org/b",
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Boulder, CO",
+     "x": 377.3,
+     "y": 261.3
+    }
+   ],
+   "localMiles": 50,
+   "eligibility": "Test rule.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Anytime",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [],
+   "source": "curated",
+   "lastVerified": "2026-12-16",
+   "id": "test-volunteer-far",
+   "category": "volunteer",
+   "title": "Faraway test volunteering",
+   "org": "Test Org C",
+   "summary": "An in-person listing in Colorado.",
+   "url": "https://example.org/c",
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "eligibility": "Test rule.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Anytime",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [],
+   "source": "curated",
+   "lastVerified": "2026-12-16",
+   "id": "test-volunteer-young",
+   "category": "volunteer",
+   "title": "Middle school test volunteering",
+   "org": "Test Org D",
+   "summary": "Only for 6th and 7th graders.",
+   "url": "https://example.org/d",
+   "grades": [
+    6,
+    7
+   ]
+  },
+  {
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "eligibility": "Test rule.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2020-01-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Anytime",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [],
+   "source": "curated",
+   "lastVerified": "2026-12-16",
+   "id": "test-volunteer-closed",
+   "category": "volunteer",
+   "title": "Closed test volunteering",
+   "org": "Test Org E",
+   "summary": "Its deadline has passed.",
+   "url": "https://example.org/e",
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "eligibility": "Test rule.",
+   "cost": "Free",
+   "free": true,
+   "award": "$1,000",
+   "deadline": "2099-03-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Anytime",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "football",
+    "sports"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16",
+   "id": "test-scholarship",
+   "category": "scholarship",
+   "title": "Test Football Scholarship",
+   "org": "Test Fund",
+   "summary": "For students who love football.",
+   "url": "https://example.org/f",
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "format": "in-person",
+   "reach": "national",
+   "where": "Somewhere, USA",
+   "places": [],
+   "localMiles": null,
+   "eligibility": "Test rule.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2099-02-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Anytime",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [],
+   "source": "curated",
+   "lastVerified": "2026-12-16",
+   "id": "test-camp",
+   "category": "camp",
+   "title": "Test Summer Camp",
+   "org": "Test Camp Co",
+   "summary": "A travel program.",
+   "url": "https://example.org/g",
+   "grades": [
+    10,
+    11
+   ]
+  }
+ ]
+}
