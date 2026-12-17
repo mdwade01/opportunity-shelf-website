@@ -4292,6 +4292,548 @@
         "openlearn-promoting-the-effective-management-childrens-pain---part-2"
       ],
       "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-intro-to-programming",
+      "category": "certificate",
+      "title": "Intro to Programming",
+      "org": "Kaggle (Google)",
+      "summary": "A first coding course for people who have never programmed. You learn Python basics like variables, functions, data types, if-statements and lists, with practice after every lesson. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/intro-to-programming",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 5 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "coding",
+        "python",
+        "programming",
+        "computer science",
+        "technology"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-python",
+      "category": "certificate",
+      "title": "Python",
+      "org": "Kaggle (Google)",
+      "summary": "Build real Python skills for data science: functions, loops, lists, strings, dictionaries and using outside libraries. Best after Intro to Programming or some coding experience. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/python",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 5 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "coding",
+        "python",
+        "programming",
+        "data science",
+        "computer science"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-intro-to-machine-learning",
+      "category": "certificate",
+      "title": "Intro to Machine Learning",
+      "org": "Kaggle (Google)",
+      "summary": "Learn how machine learning models make predictions, then build and test your own models with real data. Needs some Python first. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 3 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "ai",
+        "machine learning",
+        "data science",
+        "coding",
+        "python"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-pandas",
+      "category": "certificate",
+      "title": "Pandas",
+      "org": "Kaggle (Google)",
+      "summary": "Practice organizing, filtering and summarizing data tables with pandas, the main Python tool for working with data. Needs some Python first. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/pandas",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "data science",
+        "python",
+        "coding",
+        "data",
+        "math"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-intermediate-machine-learning",
+      "category": "certificate",
+      "title": "Intermediate Machine Learning",
+      "org": "Kaggle (Google)",
+      "summary": "Go past the basics of machine learning: deal with missing or text data, avoid common mistakes like data leakage, and use stronger models. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "ai",
+        "machine learning",
+        "data science",
+        "coding",
+        "python"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-data-visualization",
+      "category": "certificate",
+      "title": "Data Visualization",
+      "org": "Kaggle (Google)",
+      "summary": "Turn numbers into clear charts and graphs with Python, then use the skills on a project of your own. A friendly way to see what code can do. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/data-visualization",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "data science",
+        "python",
+        "coding",
+        "art",
+        "design",
+        "math"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-feature-engineering",
+      "category": "certificate",
+      "title": "Feature Engineering",
+      "org": "Kaggle (Google)",
+      "summary": "Learn ways to reshape and add to your data so machine learning models predict better. Builds on Intermediate Machine Learning. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/feature-engineering",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 5 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "ai",
+        "machine learning",
+        "data science",
+        "coding",
+        "python"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-intro-to-sql",
+      "category": "certificate",
+      "title": "Intro to SQL",
+      "org": "Kaggle (Google)",
+      "summary": "Learn SQL, the language used to ask questions of databases, by practicing on large public datasets with Google BigQuery. Needs some Python first. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/intro-to-sql",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 3 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "coding",
+        "sql",
+        "databases",
+        "data science",
+        "computer science"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-advanced-sql",
+      "category": "certificate",
+      "title": "Advanced SQL",
+      "org": "Kaggle (Google)",
+      "summary": "Take SQL further with joins, analytic functions and faster, cleaner queries. Builds on Intro to SQL. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/advanced-sql",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "coding",
+        "sql",
+        "databases",
+        "data science",
+        "computer science"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-time-series",
+      "category": "certificate",
+      "title": "Time Series",
+      "org": "Kaggle (Google)",
+      "summary": "Use machine learning to forecast things that change over time, like sales or weather. Builds on Intermediate Machine Learning. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/time-series",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 5 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "ai",
+        "machine learning",
+        "data science",
+        "math",
+        "business"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-data-cleaning",
+      "category": "certificate",
+      "title": "Data Cleaning",
+      "org": "Kaggle (Google)",
+      "summary": "Learn to fix messy real-world data: missing values, odd dates, mixed-up text and character encodings. Builds on Pandas. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/data-cleaning",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "data science",
+        "python",
+        "coding",
+        "data"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-intro-to-ai-ethics",
+      "category": "certificate",
+      "title": "Intro to AI Ethics",
+      "org": "Kaggle (Google)",
+      "summary": "Look at how AI systems can be unfair or cause harm, and practice tools for designing AI more responsibly. Good for anyone curious about AI and society. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "ai",
+        "ethics",
+        "technology",
+        "social justice",
+        "computer science"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-geospatial-analysis",
+      "category": "certificate",
+      "title": "Geospatial Analysis",
+      "org": "Kaggle (Google)",
+      "summary": "Make interactive maps with Python and find patterns in location data. Builds on Pandas. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/geospatial-analysis",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "data science",
+        "geography",
+        "maps",
+        "python",
+        "coding",
+        "environment"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-machine-learning-explainability",
+      "category": "certificate",
+      "title": "Machine Learning Explainability",
+      "org": "Kaggle (Google)",
+      "summary": "Learn ways to see why a machine learning model makes the predictions it does, so people can trust and check it. Builds on Intro to Machine Learning. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/machine-learning-explainability",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "ai",
+        "machine learning",
+        "data science",
+        "ethics",
+        "python"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-kaggle-intro-to-game-ai-and-reinforcement-learning",
+      "category": "certificate",
+      "title": "Intro to Game AI and Reinforcement Learning",
+      "org": "Kaggle (Google)",
+      "summary": "Code bots that play a simple game, starting with classic game-playing methods and moving on to reinforcement learning. Needs some Python first. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+      "url": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+      "cost": "Free",
+      "free": true,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 4 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "online course",
+        "kaggle",
+        "ai",
+        "gaming",
+        "video games",
+        "coding",
+        "python",
+        "computer science"
+      ],
+      "lastVerified": "2026-12-17"
     }
   ]
 }
