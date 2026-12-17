@@ -1,12 +1,17 @@
-// Preferences and the application tracker live in localStorage only.
-// Nothing leaves the browser (privacy-first onboarding from the brief).
+// Preferences and the application tracker, saved in this browser's localStorage.
+// Signed out, nothing leaves the browser. Signed in, src/account.js also keeps a copy with the
+// account (Clerk unsafeMetadata.openShelf), so the same answers show up on other devices.
+// public/legal.html's "Clear my saved info" button removes this key too.
 
 const KEY = 'open-shelf:v1';
 
 const empty = () => ({
   prefs: { zip: '', radius: '', grade: '', goal: '', college: '', interests: [], availability: {} },
-  tracker: {}, // listingId -> 'saved' | 'progress' | 'applied'
+  tracker: {}, // listingId -> 'saved' | 'progress' | 'applied' (shown as Saved / Applied / Submitted)
 });
+
+// How far along each tracker status is: when two copies disagree, the further one wins.
+const RANK = { saved: 1, progress: 2, applied: 3 };
 
 function read() {
   try {
@@ -27,6 +32,13 @@ function realOnly(tracker) {
 
 let state = read();
 const listeners = new Set();
+
+// Another tab changed the saved answers: pick them up here, so this tab never sends an older copy.
+addEventListener('storage', (e) => {
+  if (e.key !== KEY && e.key !== null) return;
+  state = read();
+  listeners.forEach((fn) => fn(state));
+});
 
 function write() {
   try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { /* private mode: keep in memory */ }
@@ -51,6 +63,25 @@ export const store = {
     const base = empty();
     state = { prefs: { ...base.prefs, ...(data?.prefs || {}) }, tracker: realOnly(data?.tracker) };
     write();
+  },
+  // Combines a signed-in account's copy with what's on this device. Each answer the account has wins;
+  // answers only this device has are kept; each opportunity keeps its further-along status.
+  // Returns true when the result differs from the account's copy (so it should be sent back).
+  merge(data) {
+    const base = empty();
+    const theirs = { prefs: { ...base.prefs, ...(data?.prefs || {}) }, tracker: realOnly(data?.tracker) };
+    const prefs = { ...theirs.prefs };
+    for (const [k, v] of Object.entries(state.prefs)) {
+      const unset = (x) => x === '' || x == null || (Array.isArray(x) && !x.length) || (typeof x === 'object' && !Array.isArray(x) && !Object.keys(x).length);
+      if (unset(prefs[k]) && !unset(v)) prefs[k] = v;
+    }
+    const tracker = { ...theirs.tracker };
+    for (const [id, status] of Object.entries(state.tracker)) {
+      if ((RANK[status] ?? 0) > (RANK[tracker[id]] ?? 0)) tracker[id] = status;
+    }
+    state = { prefs, tracker };
+    write();
+    return JSON.stringify(state) !== JSON.stringify(theirs);
   },
   // True when nothing has been filled in or saved yet.
   isEmpty() {

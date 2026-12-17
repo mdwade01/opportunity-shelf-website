@@ -48,7 +48,7 @@
 <main>
   <p class="brand">Opportunity Shelf</p>
   <h1>Terms and Privacy</h1>
-  <p class="date">Effective December 15, 2026</p>
+  <p class="date">Effective December 17, 2026</p>
   <div class="tools no-print">
     <a href="opportunity-shelf-terms-and-privacy.pdf" download>Download PDF</a>
     <button type="button" onclick="window.print()">Print</button>
@@ -96,7 +96,7 @@
 
   <h2 id="ages">2. Who can use Opportunity Shelf</h2>
   <p>Opportunity Shelf is for students in 6th grade and above. Everyone can browse, set up the map and the mirror, and save opportunities without an account.</p>
-  <p>Accounts are for people 13 and older. When you sign up, we ask for your birth month and year only to check this. We don't keep your birth date. If you tell us you're under 13, we don't create an account, and the sign-up form stays closed on that device.</p>
+  <p>Accounts are for people 13 and older. When you sign up, we ask for your birth month and year only to check this. We don't keep your birth date. We ask this before every way of making an account, including Continue with Google. If you tell us you're under 13, we don't create an account, nothing is sent to our account provider, and the account forms stay closed on that device for 30 days.</p>
 
   <h2 id="collect">3. What we collect</h2>
   <h3>If you don't have an account</h3>
@@ -105,7 +105,7 @@
   <ul>
     <li>Your email address and password. Passwords are stored encrypted by our account provider, and we never see them.</li>
     <li>A note that you confirmed you're 13 or older, and the date you agreed to these terms.</li>
-    <li>The answers you give the map and the mirror, and the opportunities you save or mark as in progress or applied.</li>
+    <li>The answers you give the map and the mirror (ZIP code, travel distance, grade, goal, colleges you're considering, interests and the days you're free), and the opportunities you save or mark as applied or submitted. When you sign in on a device that already has answers saved, we combine them with the answers saved with your account.</li>
     <li>Basic sign-in details our account provider keeps to protect your account, such as when you last signed in and the device and browser you used.</li>
   </ul>
   <p>We don't ask for your name, address, phone number, school or photos.</p>
@@ -123,13 +123,13 @@
   <p>We would share information beyond this only if the law required it, or to protect someone's safety.</p>
 
   <h2 id="cookies">6. Cookies and storage</h2>
-  <p>Opportunity Shelf has no advertising or analytics cookies, and no tracking tools. If you sign in, our account provider uses cookies that keep you signed in; the site can't work without them. Answers saved without an account use your browser's local storage, which stays on your device.</p>
+  <p>Opportunity Shelf has no advertising or analytics cookies, and no tracking tools. Our account provider's code and cookies load only when you open Log in / Sign up, or when you're already signed in on that device. They keep you signed in, and accounts can't work without them. If you never open Log in / Sign up, our account provider isn't contacted. Answers saved without an account use your browser's local storage, which stays on your device.</p>
 
   <h2 id="choices">7. Your choices</h2>
   <ul>
     <li><strong>See and change your answers</strong> at any time in the map and the mirror.</li>
     <li><strong>Delete your account</strong> from the account panel (click your account at the top right). This removes your email, answers and saved opportunities from our account provider.</li>
-    <li><strong>Clear this device</strong> to remove answers saved in this browser<span class="no-print">:</span> <button type="button" id="clear-device">Clear my saved info on this device</button><span class="cleared" id="clear-msg" role="status"></span></li>
+    <li><strong>Clear this device</strong> to remove the answers and settings Opportunity Shelf saved in this browser. If you have an account, your answers stay saved with it until you delete the account<span class="no-print">:</span> <button type="button" id="clear-device">Clear my saved info on this device</button><span class="cleared" id="clear-msg" role="status"></span></li>
     <li><strong>Ask us</strong> for a copy of your information, to correct it, or to delete it, by emailing <a href="mailto:m.w.enterprises21@gmail.com">m.w.enterprises21@gmail.com</a>. We'll reply within 30 days.</li>
   </ul>
 
@@ -182,10 +182,15 @@
   <p>Morgan Wade, MW Enterprises, North Carolina<br><a href="mailto:m.w.enterprises21@gmail.com">m.w.enterprises21@gmail.com</a></p>
 </main>
 <script>
-  // Same browser storage key the site uses for answers saved without an account.
+  // Removes every open-shelf:* key the site keeps in this browser (answers, sound and warning settings).
+  // The under-13 note (open-shelf:age-block) stays, so this button can't reopen the account forms early.
   document.getElementById('clear-device').addEventListener('click', function () {
-    try { localStorage.removeItem('open-shelf:v1'); } catch (e) { /* storage unavailable */ }
-    document.getElementById('clear-msg').textContent = 'Done. Everything Opportunity Shelf saved in this browser is gone.';
+    [window.localStorage, window.sessionStorage].forEach(function (area) {
+      try {
+        Object.keys(area).forEach(function (k) { if (k.indexOf('open-shelf:') === 0 && k !== 'open-shelf:age-block') area.removeItem(k); });
+      } catch (e) { /* storage unavailable */ }
+    });
+    document.getElementById('clear-msg').textContent = 'Done. Your answers and settings are cleared from this browser. If you have an account, your answers are still saved with it.';
   });
 </script>
 </body>

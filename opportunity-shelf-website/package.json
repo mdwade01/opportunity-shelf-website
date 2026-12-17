@@ -6,10 +6,12 @@
     "build": "vite build",
     "preview": "vite preview --port 4173",
     "data": "node scripts/build-data.mjs",
-    "test": "playwright test",
+    "test": "node --test scripts/tests/ && playwright test",
+    "test:scripts": "node --test scripts/tests/",
     "test:ui": "playwright test --ui",
     "legal-pdf": "node scripts/legal-pdf.mjs",
-    "opportunities": "node scripts/refresh-opportunities.mjs"
+    "opportunities": "node scripts/refresh-opportunities.mjs",
+    "validate": "node scripts/validate-opportunities.mjs"
   },
   "dependencies": {
     "@clerk/clerk-js": "^6.50.5",

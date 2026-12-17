@@ -12,12 +12,19 @@
 //      tops up any category that ran short from data/standby.json (so a closed listing is replaced),
 //      and with --tidy moves closed hand-checked listings into data/expired.json,
 //   4. places every location on the same map as the ZIP codes, so distances are in miles,
-//   5. writes the result with the date and where each listing came from.
-// Visitors' preferences never leave their browser: matching happens on their device (src/opportunities.js).
+//   5. writes the result with the date and where each listing came from. A listing that hasn't changed keeps
+//      its lastVerified date, so a quiet day writes an identical file and nothing is committed; a feed that
+//      worked before but fails today keeps yesterday's listings. Warnings go to the log and the run's summary.
+//
+// Needs public/data/zips.json and states.json (from `npm run data`; the workflow uses the committed copies),
+// and reads the categories from src/config.js. Keys come from the environment, or from a local env file
+// (see readEnvFile below) when it's run on your own computer.
+// This script never sees visitors' answers: matching happens on their device (src/opportunities.js).
 
 import { readFileSync, writeFileSync, existsSync, appendFileSync } from 'node:fs';
 import { CATEGORIES } from '../src/config.js';
 import { usProjection } from './lib/us-projection.mjs';
+import { makeNormalizer, keepVerifiedDates, carryForward, eachLimit, isClosed as closedOn } from './lib/listings.mjs';
 import usajobs from './sources/usajobs.mjs';
 import microsoftLearn from './sources/microsoft-learn.mjs';
 import openLearn from './sources/openlearn.mjs';
@@ -26,8 +33,6 @@ import codeforces from './sources/codeforces.mjs';
 import { careerOneStop, volunteerMatch } from './sources/pending.mjs';
 
 const FEEDS = [usajobs, careerOneStop, volunteerMatch, microsoftLearn, openLearn, greenhouse, codeforces];
-const FORMATS = new Set(['remote', 'in-person', 'hybrid']);
-const REACH = new Set(['national', 'local']);
 const root = (p) => new URL(`../${p}`, import.meta.url);
 
 const args = Object.fromEntries(process.argv.slice(2).map((a) => a.replace(/^--/, '').split('=')).map(([k, v]) => [k, v ?? true]));
@@ -39,6 +44,10 @@ const zips = JSON.parse(readFileSync(root('public/data/zips.json')));
 const { unitsPerMile } = JSON.parse(readFileSync(root('public/data/states.json')));
 const project = usProjection();
 const warnings = [];
+const normalize = makeNormalizer({ zips, project, today, warnings });
+const isClosed = (l) => closedOn(l, today);
+let previous = { listings: [], sources: [] };
+try { previous = JSON.parse(readFileSync(root('public/data/opportunities.json'))); } catch { /* first run */ }
 
 // ---- 1. hand-checked listings ----
 const curated = JSON.parse(readFileSync(root('data/curated.json'))).listings.map((l) => ({ ...l, source: 'curated' }));
@@ -58,15 +67,20 @@ for (const feed of FEEDS) {
     sources.push({ id: feed.id, name: feed.name, url: feed.url, count: 0 });
     console.log(`- ${feed.name}: ${got.length} listings`);
   } catch (err) {
-    // One broken feed never empties the shelf: its listings are just left out of today's file.
-    warnings.push(`${feed.name}: ${err.message}`);
+    // One broken feed never empties the shelf: yesterday's listings from it stay (step 3 drops closed ones).
+    const kept = carryForward([feed.id], previous.listings ?? [], today);
+    if (kept.length) {
+      fromFeeds.push(...kept);
+      sources.push(previous.sources?.find((x) => x.id === feed.id) ?? { id: feed.id, name: feed.name, url: feed.url, count: 0 });
+    }
+    warnings.push(`${feed.name}: ${err.message}${kept.length ? ` (kept ${kept.length} listings from the last run)` : ''}`);
     console.warn(`! ${feed.name}: ${err.message}`);
   }
 }
 
 // ---- 3 + 4. tidy, drop expired, place on the map ----
 const seen = new Set(curated.flatMap((l) => l.feedIds ?? [])); // feed copies of hand-checked listings
-const listings = [];
+let listings = [];
 for (const raw of [...curated, ...fromFeeds]) {
   const l = normalize(raw);
   if (!l || seen.has(l.id)) continue;
@@ -118,61 +132,18 @@ if (args.tidy) {
 
 listings.sort((a, b) => (a.deadline ?? '9999') .localeCompare(b.deadline ?? '9999') || a.title.localeCompare(b.title));
 for (const s of sources) s.count = listings.filter((l) => l.source === s.id).length;
+listings = keepVerifiedDates(listings, previous.listings ?? []);
 
 // ---- 5. write ----
-let previous = [];
-try { previous = JSON.parse(readFileSync(root('public/data/opportunities.json'))).listings ?? []; } catch { /* first run */ }
-const out = { generatedAt: new Date().toISOString(), today, unitsPerMile, sources, warnings, listings };
+// Warnings aren't saved in the file (their wording changes day to day); they're in the log and the run summary.
+const out = { generatedAt: new Date().toISOString(), today, unitsPerMile, sources, listings };
 writeFileSync(root('public/data/opportunities.json'), JSON.stringify(out, null, 1) + '\n');
 const byCat = Object.fromEntries(CATEGORIES.map((c) => [c.id, listings.filter((l) => l.category === c.id).length]));
 console.log(`Wrote ${listings.length} listings for ${today}:`, byCat);
 if (warnings.length) console.log(`${warnings.length} warning(s):\n  ${warnings.join('\n  ')}`);
-report(previous, listings);
+report(previous.listings ?? [], listings);
 
 // ---------------------------------------------------------------------------
-
-function normalize(l) {
-  const where = `${l.source}/${l.id ?? '?'}`;
-  const problems = [];
-  if (!l.id || !/^[a-z0-9-]+$/.test(l.id)) problems.push('id must be lowercase letters, numbers and dashes');
-  if (!CATEGORIES.some((c) => c.id === l.category)) problems.push(`unknown category "${l.category}"`);
-  for (const k of ['title', 'org', 'summary', 'url']) if (!l[k]) problems.push(`missing ${k}`);
-  if (l.url && !/^https:\/\//.test(l.url)) problems.push('url must start with https://');
-  if (!FORMATS.has(l.format)) problems.push(`format must be ${[...FORMATS].join(', ')}`);
-  if (!REACH.has(l.reach)) problems.push('reach must be national or local');
-  if (!Array.isArray(l.grades) || !l.grades.length) problems.push('grades must list at least one grade (6-12, 13 = out of high school)');
-  if (problems.length) { warnings.push(`${where} skipped: ${problems.join('; ')}`); return null; }
-
-  let deadline = l.deadline ?? null;
-  if (l.recurring === 'monthly') deadline = lastDayOfMonth(today);
-  if (deadline && !/^\d{4}-\d{2}-\d{2}$/.test(deadline)) { warnings.push(`${where} skipped: deadline must be YYYY-MM-DD`); return null; }
-  if (deadline && deadline < today) return null; // closed: it disappears from the shelf on its own
-
-  const places = (l.places ?? []).map((p) => {
-    let xy = null;
-    if (p.zip && zips[p.zip]) xy = zips[p.zip].slice(0, 2);
-    else if (Number.isFinite(p.lat) && Number.isFinite(p.lng)) xy = project([p.lng, p.lat])?.map((v) => Math.round(v * 10) / 10) ?? null;
-    if (!xy) warnings.push(`${where}: couldn't place "${p.label}" on the map`);
-    return xy ? { label: p.label, x: xy[0], y: xy[1] } : null;
-  }).filter(Boolean);
-  if (l.reach === 'local' && !places.length) { warnings.push(`${where} skipped: a local listing needs at least one place`); return null; }
-
-  return {
-    id: l.id, category: l.category, title: l.title.trim(), org: l.org.trim(), summary: l.summary.trim(), url: l.url,
-    format: l.format, reach: l.reach, where: l.where ?? '', places, localMiles: l.localMiles ?? null,
-    grades: [...new Set(l.grades.map(Number))].sort((a, b) => a - b),
-    eligibility: l.eligibility ?? '', cost: l.cost ?? '', free: l.free !== false, award: l.award ?? '',
-    deadline, deadlineConfirmed: l.deadlineConfirmed !== false, deadlineNote: l.deadlineNote ?? '',
-    recurring: l.recurring ?? null, ongoing: Boolean(l.ongoing) || (!deadline && !l.recurring),
-    runs: l.runs ?? '', days: l.days ?? null, goals: l.goals ?? [], tags: (l.tags ?? []).map((t) => String(t).toLowerCase()),
-    source: l.source, lastVerified: l.lastVerified ?? today,
-  };
-}
-
-// A dated, non-monthly listing whose deadline has passed.
-function isClosed(l) {
-  return !l.recurring && /^\d{4}-\d{2}-\d{2}$/.test(l.deadline ?? '') && l.deadline < today;
-}
 
 // Says what changed since the last file: in the log, and on the GitHub run's summary page.
 function report(before, after) {
@@ -194,26 +165,28 @@ function report(before, after) {
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Opportunity Shelf, ${today}\n\n${text}\n`);
 }
 
-function lastDayOfMonth(iso) {
-  const [y, m] = iso.split('-').map(Number);
-  return new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10);
-}
-
 // A listing whose page is gone (404/410) is dropped if it came from a feed; hand-checked ones stay
 // but get a warning so they can be fixed in data/curated.json.
+// Eight at a time, so a long list doesn't open hundreds of connections at once.
 async function checkLinks(list) {
-  await Promise.all(list.map(async (l) => {
+  const gone = new Set();
+  await eachLimit([...list], 8, async (l) => {
     try {
       let res = await fetch(l.url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(15_000) });
-      if (res.status === 405 || res.status === 403) res = await fetch(l.url, { redirect: 'follow', signal: AbortSignal.timeout(15_000) });
+      if (res.status === 405 || res.status === 403) {
+        await res.body?.cancel();
+        res = await fetch(l.url, { redirect: 'follow', signal: AbortSignal.timeout(15_000) });
+      }
+      await res.body?.cancel();
       if (res.status === 404 || res.status === 410) {
         warnings.push(`${l.source}/${l.id}: link is gone (${res.status}) ${l.url}`);
-        if (l.source !== 'curated') list.splice(list.indexOf(l), 1);
+        if (l.source !== 'curated') gone.add(l);
       }
     } catch (err) {
       warnings.push(`${l.source}/${l.id}: couldn't open ${l.url} (${err.name})`);
     }
-  }));
+  });
+  for (let i = list.length - 1; i >= 0; i--) if (gone.has(list[i])) list.splice(i, 1);
 }
 
 // Keys can live in .env.local on your computer (never uploaded) or in GitHub's encrypted secrets.

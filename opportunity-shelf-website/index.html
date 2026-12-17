@@ -60,8 +60,8 @@
           <input id="acc-pass" name="password" type="password" autocomplete="current-password" minlength="8">
         </div>
         <p class="account-hand account-forgot" data-modes="login">Forgot your password? <button type="button" class="account-reset" id="account-reset">Reset</button></p>
-        <!-- Sign-up only: a neutral age question (nothing pre-picked) and agreement to the terms. -->
-        <fieldset class="acc-field acc-birth" data-modes="signup google">
+        <!-- Sign-up (and Google, before it opens): a neutral age question (nothing pre-picked), and agreement to the terms. -->
+        <fieldset class="acc-field acc-birth" data-modes="signup google google-age">
           <legend>Birth month and year</legend>
           <div class="acc-birth-row">
             <select id="acc-month" name="birthMonth" aria-label="Birth month"><option value="">Month</option></select>
@@ -79,7 +79,7 @@
           <p class="account-hand acc-opps">Opportunities</p>
           <ul class="acc-list" id="acc-list" hidden></ul>
         </div>
-        <button type="submit" class="account-submit" id="account-submit" data-modes="login signup verify reset-request reset google">Log in</button>
+        <button type="submit" class="account-submit" id="account-submit" data-modes="login signup verify reset-request reset google google-age">Log in</button>
         <p class="account-msg" id="account-msg" role="status"></p>
         <p class="account-legal" data-modes="login">By logging in, you agree to our <a href="legal.html" target="_blank" rel="noopener">Terms and Privacy</a>.</p>
         <div class="account-actions" data-modes="account">
@@ -87,9 +87,9 @@
           <button type="button" class="account-delete" id="account-delete">Delete my account</button>
         </div>
       </form>
-      <hr class="account-rule" data-modes="login signup verify reset-request reset google">
-      <p class="account-hand account-pitch" id="account-pitch" data-modes="login signup verify reset-request reset google">sign up to keep track of your saved opportunities and preferences</p>
-      <button type="button" class="account-switch" id="account-switch" data-modes="login signup verify reset-request reset google">Sign up</button>
+      <hr class="account-rule" data-modes="login signup verify reset-request reset google google-age">
+      <p class="account-hand account-pitch" id="account-pitch" data-modes="login signup verify reset-request reset google google-age">sign up to keep track of your saved opportunities and preferences</p>
+      <button type="button" class="account-switch" id="account-switch" data-modes="login signup verify reset-request reset google google-age">Sign up</button>
     </section>
   </header>
 

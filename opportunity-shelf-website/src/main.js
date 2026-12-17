@@ -9,7 +9,7 @@ import { createShelf } from './pages/shelf.js';
 import { createMap } from './pages/map.js';
 import { createMirror } from './pages/mirror.js';
 import { createAbout } from './pages/about.js';
-import { createLegal } from './pages/legal.js';
+import { createMorgan } from './pages/morgan.js';
 import { bookcaseOpen } from './progress.js';
 import { revealRoom } from './loader.js';
 import { setupAccount } from './account.js';
@@ -18,9 +18,19 @@ import { ROOM, SITE_NAME } from './config.js';
 
 // ?manual=1 stops the animation loop so tests can step time with window.__app.step(seconds).
 const manual = new URLSearchParams(location.search).has('manual');
+let account = null; // set up once, after the room (or by the error path below)
+
+// The room needs WebGL. Some school laptops block it; they get a plain message instead of a spinner forever.
+function hasWebGL() {
+  try {
+    const c = document.createElement('canvas');
+    return Boolean(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  } catch { return false; }
+}
 
 async function boot() {
   document.getElementById('site-title').textContent = SITE_NAME;
+  if (!hasWebGL()) throw Object.assign(new Error('WebGL is not available'), { noWebGL: true });
   const [first, ...rest] = SITE_NAME.split(' ');
   document.getElementById('loader-title').innerHTML = `<span>${first}</span><span>${rest.join(' ')}</span>`;
   await Promise.all([document.fonts.load('800 32px "Archivo"'), document.fonts.load('64px "Bebas Neue"'), document.fonts.load('64px "Bungee"')]).catch(() => {});
@@ -35,7 +45,7 @@ async function boot() {
 
   const ctx = { stage, world, rig, cam };
   const pages = { home: createHome(ctx), shelf: createShelf(ctx), map: createMap(ctx), mirror: createMirror(ctx), about: createAbout(),
-    morgan: createLegal('morgan') };
+    morgan: createMorgan() };
 
   // ---------- routing ----------
   let current = null;
@@ -113,7 +123,7 @@ async function boot() {
   };
 
   if (manual) { await app.go(location.hash || '#/'); frame(0); } else { requestAnimationFrame(tick); await route(); }
-  const account = setupAccount();
+  account = setupAccount();
   // Signed-out visitors get a heads-up that their answers stay on this device; its buttons open the log-in panel on the home page.
   setupSaveWarning({ accountReady: account.ready, openAccount: async (mode) => { if (current !== 'home') await app.go('#/'); account.open(mode); } });
   await revealRoom(document.body.dataset.page === 'home');
@@ -123,5 +133,12 @@ async function boot() {
 boot().catch((err) => {
   console.error(err);
   document.querySelector('.loader-spin')?.remove();
-  document.getElementById('loader-msg').textContent = 'The room did not load. Refresh the page to try again.';
+  const msg = document.getElementById('loader-msg');
+  // Without the room, still offer the About page's facts, the Terms and Privacy, and a way to reach us.
+  const links = '<a href="legal.html" target="_blank" rel="noopener">Terms and Privacy</a> · <a href="mailto:m.w.enterprises21@gmail.com">Email us</a>';
+  msg.innerHTML = err?.noWebGL || !hasWebGL()
+    ? `This browser can’t show the 3D room because WebGL (3D graphics) is turned off or blocked. Try another browser or device, or ask whoever manages this computer to allow WebGL. ${links}`
+    : `The room did not load. Refresh the page to try again. ${links}`;
+  // Someone coming back from Google still gets signed in, even if the room can't draw.
+  if (!account) try { account = setupAccount(); } catch (e) { console.warn(e); }
 });

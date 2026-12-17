@@ -1,11 +1,14 @@
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import fs from 'fs';
+// The same fixed listings as the other tests (tests/fixtures/opportunities.json), so the check doesn't depend on the day's real list.
+const FIXTURE = fs.readFileSync(new URL('./fixtures/opportunities.json', import.meta.url), 'utf8');
 const SEED = { prefs: { zip: '28214', radius: '15', grade: '11th grade', goal: 'resume', college: '', interests: ['Football'], availability: {} }, tracker: {} };
 const routes = ['#/', '#/about', '#/morgan', '#/map', '#/mirror', '#/shelf', '#/shelf/volunteer'];
 test.use({ reducedMotion: 'reduce' });
 test('every page passes the automated accessibility check (WCAG 2.2 AA)', async ({ page }) => {
   test.setTimeout(400_000);
+  await page.route('**/data/opportunities.json', (route) => route.fulfill({ contentType: 'application/json', body: FIXTURE }));
   await page.addInitScript((s) => {
     localStorage.setItem('open-shelf:v1', JSON.stringify(s));
     localStorage.setItem('open-shelf:save-warning', '1'); // the warning has its own check in save-warning.spec.js

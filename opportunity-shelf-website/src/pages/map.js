@@ -5,6 +5,7 @@ import { RADII, asset } from '../config.js';
 import { fitMap } from '../room.js';
 import { store } from '../store.js';
 import { setupStatus } from '../progress.js';
+import { loadZips } from '../opportunities.js';
 import { screenRect, growFrom, shrinkInto } from '../morph.js';
 
 const RED = '#D62828';
@@ -50,11 +51,25 @@ export function createMap(ctx) {
   stage.scene.add(ring);
   const circle = { r: 0, draw: 0, drawing: false }; // draw: 0..1 of the way around
 
+  // Rejects when the ZIP list or the state outlines can't be loaded; enter() then says so.
   async function loadData() {
     if (data) return data;
-    const [zips, states] = await Promise.all([fetch(asset('data/zips.json')).then((r) => r.json()), fetch(asset('data/states.json')).then((r) => r.json())]);
-    data = { zips, fit: fitMap(world.stateMeshes, states) };
+    const states = fetch(asset('data/states.json')).then((r) => { if (!r.ok) throw new Error(`states.json ${r.status}`); return r.json(); });
+    const [zips, st] = await Promise.all([loadZips(), states]);
+    data = { zips, fit: fitMap(world.stateMeshes, st) };
     return data;
+  }
+  const LOAD_FAILED = 'The map couldn’t load. Check your connection, then refresh the page to try again.';
+  function showError(text) {
+    where.classList.add('error');
+    where.textContent = text;
+  }
+
+  // A ZIP that's rejected or erased no longer counts as "set up", so the bookcase locks again.
+  function forgetZip() {
+    current = null; ring.visible = false; rig.pointAt(null);
+    stage.outline.selectedObjects = [];
+    if (store.get().prefs.zip) store.setPrefs({ zip: '' });
   }
 
   function radiusUnits() {
@@ -131,11 +146,11 @@ export function createMap(ctx) {
 
   async function applyZip(zip) {
     const id = ++seq;
-    await loadData();
+    try { await loadData(); } catch { showError(LOAD_FAILED); return; }
+    if (id !== seq) return;
     const hit = data.zips[zip];
     if (!hit) {
-      current = null; ring.visible = false; rig.pointAt(null);
-      stage.outline.selectedObjects = [];
+      forgetZip();
       zipInput.setAttribute('aria-invalid', 'true');
       where.classList.add('error');
       where.textContent = `We couldn't find ${zip}. Check the number and try again.`;
@@ -158,7 +173,11 @@ export function createMap(ctx) {
   zipInput.addEventListener('input', () => {
     zipInput.value = zipInput.value.replace(/\D/g, '').slice(0, 5);
     if (zipInput.value.length === 5) applyZip(zipInput.value);
-    else { zipInput.removeAttribute('aria-invalid'); where.classList.remove('error'); where.textContent = ''; }
+    else {
+      seq += 1; // a ZIP still loading no longer applies
+      if (current || store.get().prefs.zip) forgetZip();
+      zipInput.removeAttribute('aria-invalid'); where.classList.remove('error'); where.textContent = '';
+    }
   });
   form.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -181,13 +200,14 @@ export function createMap(ctx) {
       const p = store.get().prefs;
       zipInput.value = p.zip; radius.value = p.radius;
       const v = VIEWS.map;
-      const loading = loadData();
+      const loading = loadData().then(() => true, (err) => { console.warn(err); return false; });
       await Promise.all([cam.fly(v.pos, v.target), rig.walkTo(v.rig.x, v.rig.z, facing(v.rig.x, v.rig.z, ...v.rig.face))]);
-      await loading;
+      const loaded = await loading;
       ui.hidden = false;
       updateNext();
       const mapMeshes = world.zones.map;
       await growFrom(panels, screenRect(mapMeshes, stage.camera, stage.renderer.domElement), { stagger: 120 });
+      if (!loaded) { showError(LOAD_FAILED); return; }
       if (p.zip) await applyZip(p.zip);
       else zipInput.focus({ preventScroll: true });
     },

@@ -1,6 +1,7 @@
 // The opportunity list (public/data/opportunities.json, rebuilt every morning by
 // scripts/refresh-opportunities.mjs) and the matching that sorts it for each visitor.
-// Matching runs here in the browser: a visitor's ZIP, grade, goals and interests never leave their device.
+// Matching runs here in the browser; it sends nothing anywhere. (Signed-in visitors' answers are also
+// saved with their account by src/account.js; see public/legal.html.)
 
 import { asset } from './config.js';
 
@@ -14,10 +15,21 @@ export function loadOpportunities() {
   return dataP;
 }
 
-// The map page loads the same file, so the browser usually has it already.
-function loadZips() {
-  zipsP ??= fetch(asset('data/zips.json')).then((r) => r.json()).catch(() => { zipsP = null; return {}; });
+// ZIP code -> [mapX, mapY, state, city, lat, lng]. The map page loads it through here too, so it's
+// fetched and parsed once. Rejects when the file can't be loaded (callers say so instead of "add your ZIP").
+export function loadZips() {
+  zipsP ??= fetch(asset('data/zips.json'))
+    .then((r) => { if (!r.ok) throw new Error(`zips.json ${r.status}`); return r.json(); })
+    .catch((err) => { zipsP = null; throw err; });
   return zipsP;
+}
+
+// Miles between two points on the globe (lat/lng in degrees).
+export function milesBetween(a, b) {
+  const rad = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * rad, dLng = (b.lng - a.lng) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * 3958.8 * Math.asin(Math.min(1, Math.sqrt(h)));
 }
 
 // '11th grade' -> 11; 'College' and 'Not in school' -> 13 (13 stands for "out of high school" in the data,
@@ -31,8 +43,10 @@ export function gradeNumber(label) {
 
 // Sorts one shelf for this visitor. Returns the listings that fit, best first, and the rest with the reason they don't.
 export async function shelfFor(category, prefs) {
-  const [data, zips] = await Promise.all([loadOpportunities(), prefs.zip ? loadZips() : {}]);
-  const home = prefs.zip && zips[prefs.zip] ? { x: zips[prefs.zip][0], y: zips[prefs.zip][1] } : null;
+  const [data, zips] = await Promise.all([loadOpportunities(), prefs.zip ? loadZips().catch(() => null) : {}]);
+  const z = prefs.zip && zips ? zips[prefs.zip] : null;
+  const home = z ? { x: z[0], y: z[1], lat: z[4], lng: z[5] } : null;
+  const zipsFailed = Boolean(prefs.zip) && !zips;
   const today = todayET();
   const fits = [];
   const others = [];
@@ -41,7 +55,7 @@ export async function shelfFor(category, prefs) {
     // The file is rebuilt every morning, but in case a day was missed: hide closed listings, roll monthly ones on.
     const l = raw.recurring === 'monthly' ? { ...raw, deadline: lastDayOfMonth(today) } : raw;
     if (l.deadline && l.deadline < today) continue;
-    const m = matchOne(l, prefs, home, data.unitsPerMile);
+    const m = matchOne(l, prefs, home, data.unitsPerMile, { zipsFailed });
     (m.fits ? fits : others).push(m);
   }
   fits.sort((a, b) => b.score - a.score || byDeadline(a.listing, b.listing));
@@ -53,7 +67,7 @@ export async function shelfFor(category, prefs) {
 export const todayET = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
 const lastDayOfMonth = (iso) => { const [y, m] = iso.split('-').map(Number); return new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10); };
 
-export function matchOne(l, prefs, home, unitsPerMile) {
+export function matchOne(l, prefs, home, unitsPerMile, { zipsFailed = false } = {}) {
   const why = [];
   let score = 0;
   let distance = null;
@@ -67,9 +81,16 @@ export function matchOne(l, prefs, home, unitsPerMile) {
   const radius = prefs.radius && prefs.radius !== 'virtual' ? Number(prefs.radius) : null;
   if (prefs.radius === 'virtual' && l.format === 'in-person') return { listing: l, fits: false, reason: 'In person only' };
   if (l.reach === 'local' && l.format !== 'remote') {
-    if (!home) return { listing: l, fits: false, reason: `Only for students near ${placesLabel(l)}. Add your ZIP on the map to check.` };
+    if (!home) {
+      const check = zipsFailed ? 'Distances couldn’t load right now. Refresh the page to check.' : 'Add your ZIP on the map to check.';
+      return { listing: l, fits: false, reason: `Only for students near ${placesLabel(l)}. ${check}` };
+    }
     for (const p of l.places) {
-      const miles = Math.hypot(p.x - home.x, p.y - home.y) / unitsPerMile;
+      // Real distance on the globe when both points have lat/lng; otherwise the map's own scale
+      // (good in the lower 48, but Alaska and Hawaii are resized insets on the map).
+      const miles = Number.isFinite(home.lat) && Number.isFinite(p.lat)
+        ? milesBetween(home, p)
+        : Math.hypot(p.x - home.x, p.y - home.y) / unitsPerMile;
       if (distance === null || miles < distance) { distance = miles; place = p; }
     }
     const limit = Math.min(radius ?? Infinity, l.localMiles ?? Infinity, radius || l.localMiles ? Infinity : 25);

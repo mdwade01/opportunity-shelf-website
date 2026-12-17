@@ -1,27 +1,38 @@
 # Refreshes the bookcase every morning: drops closed listings, fills gaps from data/standby.json,
 # pulls the official feeds, moves closed hand-checked listings to data/expired.json,
-# and commits the changed files. The run's summary page lists what was removed and added.
+# checks the result, and commits the changed files. The run's summary page lists what was removed
+# and added, plus any warnings.
 # API keys go in the repo's Settings > Secrets and variables > Actions (never in the code).
 name: Refresh opportunities
 
 on:
   schedule:
-    - cron: '17 10 * * *' # 5:17 am Eastern (10:17 UTC) every day
+    - cron: '17 10 * * *' # 10:17 UTC every day: 5:17 am Eastern in winter, 6:17 am in summer
   workflow_dispatch: {} # also runs from the Actions tab with "Run workflow"
 
+# A manual run and the morning run never push at the same time.
+concurrency:
+  group: refresh-opportunities
+  cancel-in-progress: false
+
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    permissions:
+      contents: write # only the last step uses it, to push the refreshed files
     defaults:
       run:
         working-directory: opportunity-shelf-website # the site lives in this subfolder of the repo
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # Actions are pinned to exact commits (the v4.4.0 releases), so a changed tag can't change what runs here.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false # the push token isn't left in git config while npm installs packages
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 24
           cache: npm
@@ -32,12 +43,15 @@ jobs:
         env:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
-          CAREERONESTOP_TOKEN: ${{ secrets.CAREERONESTOP_TOKEN }}
-          CAREERONESTOP_USER_ID: ${{ secrets.CAREERONESTOP_USER_ID }}
-          VOLUNTEERMATCH_API_KEY: ${{ secrets.VOLUNTEERMATCH_API_KEY }}
+          # Add a feed's secrets here only once its code exists in scripts/sources/ (see docs/data-sources.md).
+      - name: Check the file before saving it
+        run: npm run validate
       - name: Save if anything changed
+        env:
+          PUSH_TOKEN: ${{ github.token }}
         run: |
-          # generatedAt and today change every run; only commit when the listings themselves changed.
+          # generatedAt and today change every run. Unchanged listings keep their lastVerified date,
+          # so a day with no real changes has nothing to commit.
           if git diff --quiet -I'"generatedAt"' -I'"today"' -- public/data/opportunities.json data/; then
             echo "No listing changes today."
             exit 0
@@ -47,5 +61,6 @@ jobs:
           git config user.email "291584674+mdwade01@users.noreply.github.com"
           git add public/data/opportunities.json data/curated.json data/standby.json data/expired.json
           git commit -m "Refresh opportunities ($(date -u +%Y-%m-%d))"
+          git remote set-url origin "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git pull --rebase
           git push
