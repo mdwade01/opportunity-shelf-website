@@ -35,6 +35,7 @@ That rebuilds `public/data/opportunities.json`, the file the bookcase reads. It 
 | `cost`, `free` | What it costs the student; `free: false` if there is any fee | `"Free (travel not covered)"` |
 | `award` | Scholarships: how much | `$1,000` |
 | `deadline` | `YYYY-MM-DD`, or `null` for anytime | `2027-02-01` |
+| `datesVary` | `true` when there is no single deadline because each local or state contest sets its own. Leave `deadline` as `null` and explain in `deadlineNote`. The card says "Deadline varies" | `true` |
 | `recurring` | `"monthly"` if the deadline is the last day of every month | |
 | `ongoing` | `true` for things you can start anytime | |
 | `runs` | When it happens | `July 6 to Aug 1, 2027` |

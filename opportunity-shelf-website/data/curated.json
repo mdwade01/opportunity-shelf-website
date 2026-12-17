@@ -4834,6 +4834,443 @@
         "computer science"
       ],
       "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-cspan-studentcam-2027",
+      "category": "competition",
+      "title": "C-SPAN StudentCam Documentary Competition",
+      "org": "C-SPAN",
+      "summary": "Make a 5 to 6 minute documentary on this year's theme, \"Mr. Speaker, I Rise To...\", about an issue you'd want Congress to act on. Work alone or with up to 2 teammates.",
+      "url": "https://www.studentcam.org/rules",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students in grades 6 to 12. Enter alone or as a team of up to 3.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "High school prizes from $750 to $3,000 per team, plus a $5,000 grand prize; $100,000 in prizes in all",
+      "deadline": "2027-01-20",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due by 11:59 PM Pacific time.",
+      "runs": "Winners announced March 17, 2027",
+      "goals": [
+        "dream-college",
+        "resume"
+      ],
+      "tags": [
+        "film",
+        "video",
+        "filmmaking",
+        "documentary",
+        "history",
+        "government",
+        "politics",
+        "civics",
+        "journalism"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-diamond-challenge-2027",
+      "category": "competition",
+      "title": "Diamond Challenge",
+      "org": "University of Delaware, Horn Entrepreneurship",
+      "summary": "Teams of high schoolers pitch a business idea or a social innovation that solves a real problem. Top teams pitch at a summit in Delaware.",
+      "url": "https://diamondchallenge.org/",
+      "format": "hybrid",
+      "reach": "national",
+      "where": "Online, then the Limitless World Summit in Delaware",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Teams of 2 to 4 high school students aged 14 to 18, plus one adult advisor aged 21 or older. One team and one idea per student.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "$100,000 prize pool; top prizes in each track are $12,000, $8,000 and $4,500",
+      "deadline": "2027-01-14",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due by 5 PM Eastern time.",
+      "runs": "Pitches Feb 2027; summit April 29 to 30, 2027",
+      "goals": [
+        "dream-college",
+        "resume"
+      ],
+      "tags": [
+        "business",
+        "entrepreneurship",
+        "startup",
+        "social impact",
+        "leadership",
+        "pitch",
+        "marketing"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-world-of-8-billion-2027",
+      "category": "competition",
+      "title": "World of 8 Billion Student Video Contest",
+      "org": "Population Connection",
+      "summary": "Make a video of 60 seconds or less about how population growth connects to this year's topics: city planning, fresh water use or extreme weather, and show a solution.",
+      "url": "https://www.worldof8billion.org/video-contest/rules-and-guidelines/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students in grades 6 to 12. Enter alone or as a group (2 to 4 is suggested). Under 13 needs a parent consent form.",
+      "cost": "Free to enter",
+      "free": true,
+      "award": "High school winners in each topic: $1,200 first, $600 second, $300 honorable mentions",
+      "deadline": "2027-03-03",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due by 11:59 PM Eastern time.",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "film",
+        "video",
+        "filmmaking",
+        "environment",
+        "climate",
+        "weather",
+        "water",
+        "geography",
+        "animation"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-exploravision-2027",
+      "category": "competition",
+      "title": "Toshiba/NSTA ExploraVision",
+      "org": "Toshiba and the National Science Teaching Association",
+      "summary": "As a team, pick a technology that exists today and imagine what it could do 10 or more years from now. Write up your idea and show how it would work.",
+      "url": "https://www.exploravision.org/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Teams of 2 to 4 students in the U.S. or Canada. Grades 7 to 9 and 10 to 12 are judged in separate groups. Check the rules page for team and coach details.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "National 1st place: each member picks a $10,000 savings bond (at maturity) or $5,000; 2nd place half that, plus a trip to Washington, D.C.",
+      "deadline": "2027-01-27",
+      "deadlineConfirmed": true,
+      "runs": "National winners go to Washington, D.C. in June 2027",
+      "goals": [
+        "dream-college",
+        "resume"
+      ],
+      "tags": [
+        "science",
+        "engineering",
+        "technology",
+        "invention",
+        "innovation",
+        "research",
+        "medicine",
+        "space"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-poetry-out-loud-2027",
+      "category": "competition",
+      "title": "Poetry Out Loud",
+      "org": "National Endowment for the Arts and the Poetry Foundation",
+      "summary": "Memorize poems and recite them on stage. Winners move up from school to state contests, and state champions compete at the National Finals in Washington, D.C.",
+      "url": "https://poetryoutloud.org/",
+      "format": "in-person",
+      "reach": "national",
+      "where": "Your school or local group, then state and national finals",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "High school students at any kind of school, including homeschool. Clubs, libraries and nonprofits can run a contest too.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "$20,000 to the national champion; about $50,000 in prizes in all",
+      "deadline": null,
+      "datesVary": true,
+      "deadlineNote": "Sign up through your state arts agency or state Poetry Out Loud coordinator, who sets the dates. National Finals are April 27 to 28, 2027.",
+      "goals": [
+        "dream-college",
+        "resume"
+      ],
+      "tags": [
+        "poetry",
+        "writing",
+        "english",
+        "literature",
+        "public speaking",
+        "acting",
+        "theater",
+        "performance"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-junior-duck-stamp-2027",
+      "category": "competition",
+      "title": "Federal Junior Duck Stamp Contest",
+      "org": "U.S. Fish and Wildlife Service",
+      "summary": "Draw or paint a native duck, swan or goose in its natural home on a 9 x 12 inch sheet. State winners go on to the national contest, and the national winner's art becomes a stamp.",
+      "url": "https://www.fws.gov/program/junior-duck-stamp",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "K to 12 students in the U.S. and its territories, at any kind of school or homeschool. Judged by grade group (7 to 9, 10 to 12). Grades 7 to 12 send a reference form.",
+      "cost": "Free to enter (mailing your art is on you)",
+      "free": true,
+      "award": "National 1st place $1,000, 2nd $500, 3rd $200",
+      "deadline": null,
+      "datesVary": true,
+      "deadlineNote": "Mail your art to your state's contest by its deadline (for example, Vermont's is March 15, 2027). Find your state coordinator on the official page.",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "art",
+        "drawing",
+        "painting",
+        "animals",
+        "birds",
+        "wildlife",
+        "nature",
+        "conservation",
+        "environment"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-congressional-art-2027",
+      "category": "competition",
+      "title": "Congressional Art Competition",
+      "org": "U.S. House of Representatives",
+      "summary": "Enter a painting, drawing, print, collage, digital art or photo in your congressional district's contest. Each district's winner hangs in the U.S. Capitol for a year.",
+      "url": "https://www.house.gov/educators-and-students/congressional-art-competition",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "High school students. Each House member runs the contest for their own district, so ask your Representative's office if your district takes part.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "Your art is shown at the U.S. Capitol for a year, with an awards event in Washington, D.C.",
+      "deadline": null,
+      "datesVary": true,
+      "deadlineNote": "Held every spring. Each Representative's office sets its own deadline, and the 2027 rules aren't posted yet.",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "art",
+        "drawing",
+        "painting",
+        "photography",
+        "digital art",
+        "printmaking",
+        "design"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-musical-theater-songwriting-2027",
+      "category": "competition",
+      "title": "Musical Theater Songwriting Challenge",
+      "org": "National Endowment for the Arts and the National Alliance for Musical Theatre",
+      "summary": "Write a song that could be part of a musical. Everyone who sends a first draft gets personal feedback, then can revise it for the final judging.",
+      "url": "https://www.arts.gov/news/press-releases/2026/submissions-open-2026-2027-musical-theater-songwriting-challenge",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "High school students in all 50 states, Washington, D.C. and U.S. territories.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "Winners go to New York City in summer 2027 to work with mentors before a concert of their songs",
+      "deadline": "2027-01-25",
+      "deadlineConfirmed": true,
+      "deadlineNote": "This is the first-draft deadline.",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "music",
+        "songwriting",
+        "singing",
+        "theater",
+        "musical theater",
+        "composing",
+        "writing"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-nss-space-settlement-2027",
+      "category": "competition",
+      "title": "Gerard K. O'Neill Space Settlement Contest",
+      "org": "National Space Society",
+      "summary": "Design a place where people could live and work in space, then write it up. Individuals and teams of different sizes are judged separately.",
+      "url": "https://isdc.nss.org/nss-space-settlement-contest/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students up to 12th grade, ages 11 to 18, from anywhere in the world. Enter alone or in a team of 2 to 5 or 6 to 12.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "Cash prizes, including the $5,000 Herman Rubin Memorial Scholarship",
+      "deadline": "2027-02-15",
+      "deadlineConfirmed": false,
+      "deadlineNote": "The contest closes February 15 each year; check the official page for the 2027 details.",
+      "runs": "Winners invited to the space conference, May 27 to 30, 2027",
+      "goals": [
+        "dream-college",
+        "resume"
+      ],
+      "tags": [
+        "space",
+        "aerospace",
+        "astronomy",
+        "engineering",
+        "design",
+        "science",
+        "architecture"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-national-history-day-2027",
+      "category": "competition",
+      "title": "National History Day Contest",
+      "org": "National History Day",
+      "summary": "Research a topic on this year's theme, \"Innovation in History: Impact, Influence, Change,\" and present it as a paper, exhibit, documentary, performance or website. Top projects move up to the national contest.",
+      "url": "https://www.nhd.org/",
+      "format": "hybrid",
+      "reach": "national",
+      "where": "Local and state contests, then nationals at the University of Maryland",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students in grades 6 to 12. Junior and senior divisions are judged separately. Start with your local or state contest.",
+      "cost": "Any fees are set by your local or state contest",
+      "free": true,
+      "award": "Top national projects win awards at the June ceremony",
+      "deadline": null,
+      "datesVary": true,
+      "deadlineNote": "Each local and state contest sets its own dates, usually in winter and spring. Nationals are June 13 to 17, 2027.",
+      "goals": [
+        "dream-college",
+        "resume"
+      ],
+      "tags": [
+        "history",
+        "research",
+        "writing",
+        "documentary",
+        "film",
+        "website",
+        "performance",
+        "exhibit"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "competition-gama-aviation-design-challenge-2027",
+      "category": "competition",
+      "title": "GAMA Aviation Design Challenge",
+      "org": "General Aviation Manufacturers Association",
+      "summary": "A high school class or club learns aircraft design with free flight-simulator lessons, then changes a plane's design and flies it in the simulator to compete.",
+      "url": "https://gama.aero/?p=131",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "U.S. high schools, one team per school, at least 3 students. The first 150 schools to register get in, so ask a teacher to sign up.",
+      "cost": "Free curriculum and simulator for registered schools",
+      "free": true,
+      "award": "1st place: a trip for 4 students and a teacher to see aircraft being built; other prizes include a STEM lab day",
+      "deadline": "2026-12-18",
+      "deadlineConfirmed": true,
+      "deadlineNote": "This is the school registration deadline. Designs are due in April 2027.",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "aviation",
+        "planes",
+        "airplanes",
+        "pilot",
+        "flying",
+        "flight",
+        "engineering",
+        "aerospace",
+        "design"
+      ],
+      "lastVerified": "2026-12-17"
     }
   ]
 }
