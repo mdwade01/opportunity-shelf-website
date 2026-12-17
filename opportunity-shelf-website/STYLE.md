@@ -28,7 +28,7 @@ The panels floating over it are frosted glass (about 72% opaque, blurred behind)
 - Main buttons are solid blue `#2557D6` with white text, like Indeed's "Schedule an interview".
 - Ink `#2B1A10` is for body text.
 - WHO ARE YOU? is yellow `#F2C230` with a light orange outline `#FFB26B` and a barely visible shadow.
-- Category colors match the book spines: Volunteer `#E2702A`, Internship `#1F78A3`, Camp `#EDBE2B`, Scholarship `#3A9443`, Certificate `#C3352D`. Category tags use them as a tint.
+- Category colors match the book spines: Volunteer `#E2702A`, Internship `#1F78A3`, Camp `#EDBE2B`, Scholarship `#3A9443`, Certificate `#C3352D`, Competition `#FD3DB5` (magenta: dark letters on the page, cream letters with a dark outline on the 3D spine). Category tags use them as a tint.
 - Red `#D62828` is used only for the ZIP radius circle.
 
 ## Type
