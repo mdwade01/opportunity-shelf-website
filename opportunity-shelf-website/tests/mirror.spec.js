@@ -47,3 +47,20 @@ test('the mirror sends you to the map first when no location is set', async ({ p
   await expect(page.locator('#mirror-done')).toHaveText('Next: set your location');
   await expect(page.locator('#mirror-done')).toHaveAttribute('href', '#/map');
 });
+
+test('college students can pick College and only see listings open past high school', async ({ page }) => {
+  await openRoom(page, '/#/mirror', { ...READY, grade: '' });
+  await page.getByLabel('Grade level').selectOption('College');
+  await expect(page.locator('#mirror-done')).toHaveText('See my matches');
+  await page.goto('/#/shelf/volunteer');
+  const cat = page.locator('#page-category');
+  // The online listing takes students out of high school; the high-school-only ones are set aside with a reason.
+  await expect(cat.locator('.lib-card')).toHaveCount(1);
+  await expect(cat.locator('.lib-card[data-id="test-volunteer-online"]')).toBeVisible();
+  await expect(cat.locator('.matched')).toContainText('College');
+  await cat.getByRole('button', { name: /Show \d+ more that don't fit my answers/ }).click();
+  await expect(cat.locator('.lib-card[data-id="test-volunteer-near"] .card-unfit')).toContainText('For grades 9 to 12');
+  // Old saved answers keep working.
+  const old = await page.evaluate(async () => (await import('/src/opportunities.js')).gradeNumber('Not in school'));
+  expect(old).toBe(13);
+});
