@@ -41,4 +41,13 @@ That rebuilds `public/data/opportunities.json`, the file the bookcase reads. It 
 | `tags` | Words that match students' interests | `["coding", "robotics"]` |
 | `lastVerified` | The day you checked the official page | `2026-12-16` |
 
-Listings past their deadline disappear on their own the next morning. Delete them from this file when you next tidy up.
+## When a listing closes
+
+Every morning at 5:17 am Eastern, the GitHub Action checks every listing:
+
+1. **Anything past its deadline comes off the site.** (The site also hides it in visitors' browsers the moment the date passes.)
+2. **The closed hand-checked listing is moved** from `curated.json` (or `standby.json`) into `expired.json`, with the day it was removed. Use that file to look up next year's dates and add the new edition back.
+3. **A different listing takes its place.** `standby.json` holds spare listings, checked by hand the same way. `keepAtLeast` in that file sets how many open listings each category should have. When a category falls short, the script brings in standby listings, soonest deadline first.
+4. **The run's summary page** (GitHub, Actions tab, the latest "Refresh opportunities" run) lists what was taken off, what was added, and any category that ran out of standby listings.
+
+To keep replacements coming, add a few spare listings to `standby.json` for each category. They use exactly the same fields as `curated.json`.
