@@ -6,7 +6,7 @@ import { bookcaseOpen, showNudge, hideNudge } from '../progress.js';
 const IDLE_MS = 25000; // the help card waits ~25 s of no hovering before it shows
 
 const ZONES = {
-  bookcase: { route: '#/shelf', title: 'The bookcase', text: 'Pull a book to browse volunteer work, internships, camps, scholarships and certificates.' },
+  bookcase: { route: '#/shelf', title: 'The bookcase', text: 'Pull a book to browse volunteer work, internships, camps, scholarships, certificates and competitions.' },
   map: { route: '#/map', title: 'The map', text: 'Add your ZIP code so listings are sorted by how close they are to you.' },
   mirror: { route: '#/mirror', title: 'The mirror', text: 'Tell us your grade, schedule, goals and interests so matches fit you.' },
 };

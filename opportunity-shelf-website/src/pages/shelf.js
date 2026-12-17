@@ -269,7 +269,7 @@ function card(m, c, i, tracker, today) {
   </article>`;
 }
 
-const SOURCE_NAMES = { usajobs: 'USAJOBS', careeronestop: 'CareerOneStop', volunteermatch: 'VolunteerMatch (Powered by VolunteerMatch)', 'microsoft-learn': 'Microsoft Learn' };
+const SOURCE_NAMES = { usajobs: 'USAJOBS', careeronestop: 'CareerOneStop', volunteermatch: 'VolunteerMatch (Powered by VolunteerMatch)', 'microsoft-learn': 'Microsoft Learn', openlearn: 'OpenLearn, The Open University', greenhouse: "the employer's job board", codeforces: 'Codeforces' };
 const sourceList = (sources) => sources.filter((s) => s.count).map((s) => s.url
   ? `<a href="${s.url}" target="_blank" rel="noopener">${escapeHtml(s.name)}</a>`
   : escapeHtml(s.name)).join(', ') || 'our own checks';
