@@ -1,14 +1,14 @@
 import { test, expect } from '@playwright/test';
 import { openRoom, expectRoute, READY } from './helpers.js';
 
-test('bookcase lists five books and a book opens its category page', async ({ page }) => {
+test('bookcase lists six books and a book opens its category page', async ({ page }) => {
   await openRoom(page, '/', READY);
   await page.getByRole('navigation', { name: 'Things in the room' }).getByRole('link', { name: /The bookcase/ }).focus();
   await page.keyboard.press('Enter');
   await expectRoute(page, '#/shelf');
   const intro = page.locator('#shelf-intro');
   await expect(intro.getByRole('heading', { name: 'Pull a book' })).toBeVisible();
-  await expect(intro.getByRole('link')).toHaveCount(5);
+  await expect(intro.getByRole('link')).toHaveCount(6);
 
   await intro.getByRole('link', { name: 'Volunteer opportunities' }).click();
   await expectRoute(page, '#/shelf/volunteer');
@@ -55,4 +55,18 @@ test('spines on the category page switch categories', async ({ page }) => {
   await page.locator('#page-category .spine[data-cat="certificate"]').click();
   await expectRoute(page, '#/shelf/certificate');
   await expect(page.locator('#page-category .cat-about h3')).toHaveText('Certificate');
+});
+
+test('the pink competitions book opens its shelf and credits Codeforces', async ({ page }) => {
+  await openRoom(page, '/#/shelf/competition', READY);
+  const cat = page.locator('#page-category');
+  await expect(cat.locator('.cat-about h3')).toHaveText('Competition');
+  await expect(cat.locator('.lib-card[data-id="test-competition"]')).toBeVisible();
+  await expect(cat.locator('.lib-card[data-id="test-competition"] .verified')).toContainText('From Codeforces');
+  await expect(cat.locator('.shelf-note a', { hasText: 'Codeforces' })).toHaveAttribute('href', 'https://codeforces.com/');
+  const book = await page.evaluate(() => {
+    const b = window.__app.ctx.world.books.competition;
+    return { color: '#' + b.material[0].color.getHexString(), pulled: b.position.z < b.userData.home.z - 1 };
+  });
+  expect(book).toEqual({ color: '#fd3db5', pulled: true });
 });
