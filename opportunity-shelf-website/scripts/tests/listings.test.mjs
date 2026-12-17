@@ -37,6 +37,13 @@ test('normalize skips broken listings with a warning, and drops closed ones quie
   assert.equal(norm({ ...base, recurring: 'monthly', deadline: '2020-01-01' }).deadline, '2026-12-31');
 });
 
+test('a contest whose deadline is set locally is not shown as open anytime', () => {
+  const l = norm({ ...base, reach: 'national', places: [], datesVary: true, deadline: null, deadlineNote: 'Your state sets it.' });
+  assert.equal(l.datesVary, true);
+  assert.equal(l.ongoing, false);
+  assert.equal(norm({ ...base, reach: 'national', places: [] }).datesVary, undefined);
+});
+
 test('an unchanged listing keeps its lastVerified date, a changed one gets today', () => {
   const old = { ...norm(base), lastVerified: '2026-12-01' };
   const same = norm(base);
