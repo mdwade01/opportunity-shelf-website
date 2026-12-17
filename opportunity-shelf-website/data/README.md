@@ -20,7 +20,7 @@ That rebuilds `public/data/opportunities.json`, the file the bookcase reads. It 
 | Field | What to put | Example |
 | --- | --- | --- |
 | `id` | Unique, lowercase, dashes, starts with the category | `camp-mites-summer-2027` |
-| `category` | `volunteer`, `internship`, `camp`, `scholarship` or `certificate` | `camp` |
+| `category` | `volunteer`, `internship`, `camp`, `scholarship`, `certificate` or `competition` | `camp` |
 | `title`, `org` | The program's name and who runs it | `MITES Summer`, `MIT` |
 | `summary` | One or two sentences in your own words | |
 | `url` | The official page (must start with `https://`) | |
