@@ -571,6 +571,13 @@ body:not([data-page="home"]) .account-btn { opacity: 0; transform: translateY(-3
 }
 .account-form input:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
 .account-forgot { margin: -6px 0 0; text-align: left; }
+/* Continue with Google sits first, with an "or" line between it and the email fields. */
+.acc-google { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: clamp(42px, 3.1vw, 58px); padding: 0 16px; background: #fff; color: #1f1f1f; border: 1px solid rgba(43, 26, 16, .28); border-radius: 999px; font: 700 var(--s0, 16px)/1 var(--body); cursor: pointer; }
+.acc-google:hover { background: rgba(255, 246, 232, .92); }
+.acc-google:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+.acc-google svg { width: 20px; height: 20px; flex: none; }
+.acc-or { display: flex; align-items: center; gap: 12px; margin: 10px 0 12px; font: 400 clamp(17px, 1.2vw, 23px)/1 'Slopes', 'Covered By Your Grace', cursive; }
+.acc-or::before, .acc-or::after { content: ''; flex: 1; border-top: 3px dashed rgba(70, 40, 20, .45); }
 .account-reset { font: inherit; color: #000; background: #5BD35B; border: 0; border-radius: 999px; padding: 0 .55em; margin-left: .2em; cursor: pointer; text-transform: uppercase; }
 .account-reset:hover { background: #7BE07B; }
 .account-submit, .account-switch {
@@ -691,3 +698,42 @@ body.signed-in .mirror-heading { padding-right: calc(clamp(48px, 3.4vw, 64px) + 
 #page-morgan .doc > :last-child { margin-bottom: 0; }
 body:not([data-page="home"]) .home-legal { opacity: 0; pointer-events: none; }
 .about-legal { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); }
+
+/* ---------- New-account onboarding (src/onboarding.js) ---------- */
+/* The cursor tip: a smaller copy of the welcome bubble, tail pointing up-left at the cursor. */
+.cursor-tip {
+  pointer-events: auto; position: fixed; top: 0; left: 0; z-index: 45; box-sizing: border-box; max-width: min(280px, calc(100vw - 16px));
+  padding: 12px 34px 14px 18px; background: #fff; border: 3px solid #000; border-radius: 22px; will-change: transform;
+}
+.cursor-tip[hidden] { display: none; }
+.cursor-tip p { margin: 0; font: 400 clamp(19px, 1.35vw, 26px)/1.15 'Slopes', 'Covered By Your Grace', cursive; color: #000; }
+.cursor-tip::before, .cursor-tip::after { content: ''; position: absolute; width: 0; height: 0; border-style: solid; }
+.cursor-tip::before { left: 16px; top: -20px; border-width: 0 0 20px 20px; border-color: transparent transparent #000 transparent; }
+.cursor-tip::after { left: 20px; top: -13px; border-width: 0 0 14px 14px; border-color: transparent transparent #fff transparent; }
+.cursor-tip-close {
+  position: absolute; top: 4px; right: 6px; width: 26px; height: 26px; display: grid; place-items: center; padding: 0;
+  font: 700 20px/1 var(--body); color: #000; background: none; border: 0; border-radius: 8px; cursor: pointer;
+}
+.cursor-tip-close:hover { background: #DFF1D3; }
+.cursor-tip-close:focus-visible { outline: 3px solid #000; outline-offset: 1px; }
+/* On touch screens there is no cursor, so the tip sits above the bottom buttons. */
+.cursor-tip.is-fixed { left: 50% !important; top: auto; bottom: 90px; transform: translateX(-50%) !important; }
+.cursor-tip.is-fixed::before, .cursor-tip.is-fixed::after { display: none; }
+
+/* The welcome music's controls, bottom-left (Marcus's design): a white pill with a speaker,
+   a thin line to drag for volume, and a round green mute button. */
+.sound-control {
+  pointer-events: auto; position: fixed; left: 18px; bottom: 14px; z-index: 45; display: flex; align-items: center; gap: 10px;
+  padding: 6px 6px 6px 16px; background: #fff; border-radius: 999px;
+}
+.sound-control[hidden] { display: none; }
+.sound-icon { width: 34px; height: 34px; color: #000; flex: none; }
+.sound-control .sound-volume { -webkit-appearance: none; appearance: none; width: 120px; height: 24px; margin: 0 10px 0 0; padding: 0; background: none; border: 0; border-radius: 0; box-shadow: none; cursor: pointer; }
+.sound-volume::-webkit-slider-runnable-track { height: 3px; background: #000; border-radius: 2px; }
+.sound-volume::-moz-range-track { height: 3px; background: #000; border-radius: 2px; }
+.sound-volume::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -7.5px; background: #000; border: 0; border-radius: 50%; }
+.sound-volume::-moz-range-thumb { width: 18px; height: 18px; background: #000; border: 0; border-radius: 50%; }
+.sound-btn { width: 52px; height: 52px; flex: none; display: grid; place-items: center; padding: 0; color: #000; background: #7ED957; border: 0; border-radius: 50%; cursor: pointer; }
+.sound-btn:hover { background: #6CC845; }
+.sound-btn svg { width: 36px; height: 36px; }
+.sound-btn:focus-visible, .sound-volume:focus-visible { outline: 3px solid #000; outline-offset: 2px; }

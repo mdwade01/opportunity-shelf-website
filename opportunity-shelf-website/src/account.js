@@ -5,12 +5,14 @@
 import { store } from './store.js';
 import { CATEGORIES } from './config.js';
 import { loadOpportunities } from './opportunities.js';
+import { primeMusic, startOnboarding } from './onboarding.js';
 
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const EASE = 'cubic-bezier(.7,0,.2,1)';
 const KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY || '';
 const AGE_BLOCK = 'open-shelf:age-block'; // set on this device when someone says they're under 13
 const TERMS_VERSION = '2026-12-15';
+const GOOGLE_RETURN = 'open-shelf:google'; // sessionStorage: what to finish after Google sends the person back
 const AVATAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.6" r="4.4" fill="#FF7A1F"/><path d="M3.6 21.4c0-4.9 3.8-8.1 8.4-8.1s8.4 3.2 8.4 8.1z" fill="#FF7A1F"/></svg>';
 const LIST_EMPTY = { saved: 'Nothing saved yet.', progress: 'Nothing marked applied yet.', applied: 'Nothing submitted yet.' };
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -20,6 +22,7 @@ const COPY = {
   signup: { title: 'Make an account', sub: 'Save your opportunities and preferences', submit: 'Sign up', pitch: 'already have an account?', other: 'Log in' },
   verify: { title: 'Check your email', sub: 'We sent you a 6-digit code', submit: 'Confirm', pitch: 'wrong email?', other: 'Start over' },
   'reset-request': { title: 'Reset password', sub: 'We’ll email you a code', submit: 'Send code', pitch: 'remembered it?', other: 'Log in' },
+  google: { title: 'Almost done', sub: 'Finish your account to use Google', submit: 'Finish', pitch: 'rather use your email?', other: 'Log in' },
   reset: { title: 'New password', sub: 'Enter the code and a new password', submit: 'Save password', pitch: 'remembered it?', other: 'Log in' },
   account: { title: 'Your account', sub: '', submit: '', pitch: '', other: '' },
 };
@@ -44,6 +47,7 @@ export function setupAccount() {
   const month = $('acc-month'), year = $('acc-year'), agree = $('acc-agree'), username = $('acc-username');
   const bubble = $('welcome-bubble'), bubbleText = $('welcome-text');
   let justSignedIn = false; // set by this form, so a restored session doesn't get the welcome
+  let justSignedUp = false; // a brand-new account: also gets the welcome music and the cursor tip
   let busy = null;
   let clerk = null; // loaded lazily
   let pending = null; // the sign-up or reset in progress
@@ -78,7 +82,14 @@ export function setupAccount() {
     clerk.addListener(({ user }) => {
       if (user) linkStore(user);
       renderButton();
-      if (user && justSignedIn) { justSignedIn = false; close({ refocus: false }).then(() => welcome(displayName(user))); }
+      if (user && justSignedIn) {
+        const isNew = justSignedUp;
+        justSignedIn = justSignedUp = false;
+        close({ refocus: false }).then(() => {
+          const done = welcome(displayName(user));
+          if (isNew) startOnboarding(done);
+        });
+      }
     });
     return clerk;
   }
@@ -205,7 +216,7 @@ export function setupAccount() {
   async function open(mode = 'login') {
     if (!panel.hidden || busy) return;
     bubble.hidden = true;
-    if (clerk?.user) showAccount(); else setMode(mode === 'signup' ? 'signup' : 'login');
+    if (clerk?.user) showAccount(); else setMode(['signup', 'google'].includes(mode) ? mode : 'login');
     panel.hidden = false;
     place();
     btn.setAttribute('aria-expanded', 'true');
@@ -220,7 +231,7 @@ export function setupAccount() {
       ));
     }
     await busy; busy = null;
-    (panel.dataset.mode === 'account' ? $('account-logout') : email).focus({ preventScroll: true });
+    ({ account: $('account-logout'), google: username }[panel.dataset.mode] || email).focus({ preventScroll: true });
     getClerk().catch((err) => console.warn('Accounts unavailable', err)); // warm up while they type
   }
 
@@ -243,6 +254,72 @@ export function setupAccount() {
   // ---------- actions ----------
   const say = (text, focusEl) => { msg.textContent = text; focusEl?.focus(); };
   const notOn = () => say('Accounts aren’t switched on yet. Your saved opportunities stay on this device for now.');
+  const signupMeta = () => ({ ageConfirmed13: true, termsVersion: TERMS_VERSION, agreedAt: new Date().toISOString() });
+
+  // The sign-up questions (also asked when someone new arrives from Google). Returns false and says what to fix.
+  function signupChecksPass() {
+    if (localStorage.getItem(AGE_BLOCK)) { say('Accounts are for people 13 and older. You can still use everything on Opportunity Shelf without one.'); return false; }
+    if (!/^[A-Za-z0-9_-]{4,24}$/.test(username.value.trim())) { say('Pick a username: 4 to 24 letters, numbers, - or _.', username); return false; }
+    if (!month.value || !year.value) { say('Choose your birth month and year.', month.value ? year : month); return false; }
+    if (ageFrom(Number(month.value), Number(year.value)) < 13) {
+      // Nothing about this person is sent anywhere; the device remembers, so the form stays closed.
+      try { localStorage.setItem(AGE_BLOCK, '1'); } catch { /* storage unavailable */ }
+      form.reset();
+      say('Accounts are for people 13 and older. You can still use everything on Opportunity Shelf without one, and your answers stay saved on this device.');
+      return false;
+    }
+    if (!agree.checked) { say('Check the box to agree to the Terms and Privacy.', agree); return false; }
+    return true;
+  }
+
+  // ---------- Google ----------
+  // Log in: go straight to Google. Sign up: answer the sign-up questions first, then go to Google.
+  // Google sends the person back to this page with ?google=1, and finishGoogle() picks up from there.
+  async function startGoogle() {
+    const mode = panel.dataset.mode;
+    msg.textContent = '';
+    if (mode === 'signup' && !signupChecksPass()) return;
+    const c = await getClerk().catch(() => null);
+    if (!c) return notOn();
+    const back = `${location.origin}${location.pathname}?google=1`;
+    try {
+      sessionStorage.setItem(GOOGLE_RETURN, JSON.stringify(mode === 'signup' ? { username: username.value.trim() } : {}));
+      await c.client.signIn.authenticateWithRedirect({ strategy: 'oauth_google', redirectUrl: back, redirectUrlComplete: back });
+    } catch (err) { say(clerkError(err, 'Couldn’t reach Google. Try again in a moment.')); }
+  }
+
+  async function finishTransfer(c, name) {
+    const res = await c.client.signUp.create({ transfer: true, username: name, unsafeMetadata: signupMeta() });
+    if (res.status === 'complete') { justSignedIn = justSignedUp = true; await c.setActive({ session: res.createdSessionId }); return true; }
+    return false;
+  }
+
+  async function finishGoogle() {
+    const params = new URLSearchParams(location.search);
+    if (!params.has('google')) return;
+    let saved = null;
+    try { saved = JSON.parse(sessionStorage.getItem(GOOGLE_RETURN) || 'null'); sessionStorage.removeItem(GOOGLE_RETURN); } catch { /* storage unavailable */ }
+    params.delete('google');
+    history.replaceState(history.state, '', `${location.pathname}${params.size ? `?${params}` : ''}${location.hash}`);
+    const c = await getClerk().catch(() => null);
+    const signIn = c?.client?.signIn;
+    if (!signIn) return;
+    try {
+      if (signIn.status === 'complete') { justSignedIn = true; await c.setActive({ session: signIn.createdSessionId }); return; }
+      if (signIn.firstFactorVerification?.status === 'transferable') {
+        // No account uses this Google email yet. Someone who started from Sign up already answered the questions.
+        if (saved?.username && await finishTransfer(c, saved.username)) return;
+        await open('google');
+        say('No account uses that Google email yet. Answer these to finish making one.');
+        return;
+      }
+      const err = signIn.firstFactorVerification?.error;
+      if (err) { await open('login'); say(err.longMessage || err.message || 'Google sign-in didn’t finish. Try again.'); }
+    } catch (err) {
+      await open('google');
+      say(clerkError(err, 'Something went wrong. Try again in a moment.'));
+    }
+  }
 
   async function submit() {
     const mode = panel.dataset.mode;
@@ -250,19 +327,10 @@ export function setupAccount() {
     if (['login', 'signup', 'reset'].includes(mode) && !pass.value) return say(mode === 'reset' ? 'Enter a new password.' : 'Enter your password.', pass);
     if (['verify', 'reset'].includes(mode) && !/^\d{6}$/.test(code.value.trim())) return say('Enter the 6-digit code from your email.', code);
 
-    if (mode === 'signup') {
-      if (localStorage.getItem(AGE_BLOCK)) return say('Accounts are for people 13 and older. You can still use everything on Opportunity Shelf without one.');
-      if (!/^[A-Za-z0-9_-]{4,24}$/.test(username.value.trim())) return say('Pick a username: 4 to 24 letters, numbers, - or _.', username);
-      if (!month.value || !year.value) return say('Choose your birth month and year.', month.value ? year : month);
-      if (ageFrom(Number(month.value), Number(year.value)) < 13) {
-        // Nothing about this person is sent anywhere; the device remembers, so the form stays closed.
-        try { localStorage.setItem(AGE_BLOCK, '1'); } catch { /* storage unavailable */ }
-        form.reset();
-        return say('Accounts are for people 13 and older. You can still use everything on Opportunity Shelf without one, and your answers stay saved on this device.');
-      }
-      if (!agree.checked) return say('Check the box to agree to the Terms and Privacy.', agree);
-    }
+    if ((mode === 'signup' || mode === 'google') && !signupChecksPass()) return;
 
+    // These clicks finish a sign-up: unlock the welcome music while the click still counts.
+    if (mode === 'verify' || mode === 'google') primeMusic();
     const c = await getClerk().catch(() => null);
     if (!c) return notOn();
     const submitBtn = $('account-submit');
@@ -276,15 +344,18 @@ export function setupAccount() {
         // The birth date isn't stored: only that the person confirmed 13+ and when they agreed.
         pending = await c.client.signUp.create({
           emailAddress: email.value.trim(), password: pass.value, username: username.value.trim(),
-          unsafeMetadata: { ageConfirmed13: true, termsVersion: TERMS_VERSION, agreedAt: new Date().toISOString() },
+          unsafeMetadata: signupMeta(),
         });
         await pending.prepareEmailAddressVerification({ strategy: 'email_code' });
         pass.value = '';
         setMode('verify'); code.focus();
       } else if (mode === 'verify') {
         const res = await pending.attemptEmailAddressVerification({ code: code.value.trim() });
-        if (res.status === 'complete') { justSignedIn = true; await c.setActive({ session: res.createdSessionId }); pending = null; return; }
+        if (res.status === 'complete') { justSignedIn = justSignedUp = true; await c.setActive({ session: res.createdSessionId }); pending = null; return; }
         say('That didn’t finish. Check the code and try again.', code);
+      } else if (mode === 'google') {
+        if (await finishTransfer(c, username.value.trim())) return;
+        say('That didn’t finish. Try Continue with Google again.');
       } else if (mode === 'reset-request') {
         pending = await c.client.signIn.create({ strategy: 'reset_password_email_code', identifier: email.value.trim() });
         setMode('reset'); code.focus();
@@ -310,6 +381,7 @@ export function setupAccount() {
     setMode(mode === 'login' || mode === 'verify' ? 'signup' : 'login');
   });
   $('account-reset').addEventListener('click', () => setMode('reset-request'));
+  $('account-google').addEventListener('click', startGoogle);
   $('account-logout').addEventListener('click', async () => {
     unlink();
     store.clear(); // a logged-out device doesn't keep the account's answers (cleared first: signing out reloads the page)
@@ -345,6 +417,7 @@ export function setupAccount() {
   // Restore a signed-in session on load, so answers sync without opening the panel.
   // `ready` settles once we know whether someone is signed in (right away when accounts are off).
   const ready = KEY ? getClerk().then(renderButton).catch((err) => console.warn('Accounts unavailable', err)) : Promise.resolve();
+  if (KEY) ready.then(finishGoogle);
   return { open, close, ready };
 }
 
