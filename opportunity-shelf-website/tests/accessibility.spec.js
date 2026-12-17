@@ -24,6 +24,12 @@ test('every page passes the automated accessibility check (WCAG 2.2 AA)', async 
   await page.evaluate(() => window.__app.go('#/'));
   await page.click('#account-btn'); await page.waitForTimeout(400); await page.click('#account-switch'); await page.waitForTimeout(200);
   out['account'] = (await new AxeBuilder({ page }).include('#account-panel').include('#account-btn').analyze()).violations.map((v) => ({ id: v.id, help: v.help, nodes: v.nodes.slice(0, 6).map((n) => ({ t: n.target.join(' '), s: n.failureSummary.split('\n').slice(0, 3).join(' | ') })) }));
+  // the new-account tip and sound button
+  await page.keyboard.press('Escape');
+  await page.evaluate(() => window.__onboarding.startOnboarding());
+  await expect(page.locator('#cursor-tip')).toBeVisible();
+  await expect(page.locator('#sound-control')).toBeVisible();
+  out['onboarding'] = (await new AxeBuilder({ page }).include('#cursor-tip').include('#sound-control').withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze()).violations.map((v) => ({ id: v.id, help: v.help, nodes: v.nodes.slice(0, 6).map((n) => ({ t: n.target.join(' '), s: n.failureSummary.split('\n').slice(0, 3).join(' | ') })) }));
   await page.goto('/legal.html');
   out['legal.html'] = (await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze()).violations.map((v) => ({ id: v.id, help: v.help }));
   fs.writeFileSync(test.info().outputPath('axe.json'), JSON.stringify(out, null, 1));

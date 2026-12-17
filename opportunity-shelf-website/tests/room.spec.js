@@ -117,6 +117,23 @@ test.describe('home room', () => {
     await expect(btn).toHaveAttribute('aria-expanded', 'false');
   });
 
+  test('Continue with Google sits at the top with an "or" line, and sign-up asks its questions first', async ({ page }) => {
+    await openRoom(page);
+    await page.locator('#account-btn').click();
+    const google = page.getByRole('button', { name: 'Continue with Google' });
+    for (const mode of ['Welcome back', 'Make an account']) {
+      if (mode === 'Make an account') await page.locator('#account-switch').click();
+      await expect(page.locator('#account-title')).toHaveText(mode);
+      await expect(google).toBeVisible();
+      await expect(page.locator('.acc-or')).toHaveText('or');
+      const [g, or, first] = await Promise.all([google, page.locator('.acc-or'), page.locator('#acc-email')].map((l) => l.boundingBox()));
+      expect(g.y).toBeLessThan(or.y);
+      expect(or.y).toBeLessThan(first.y);
+    }
+    await google.click();
+    await expect(page.locator('#account-msg')).toContainText('Pick a username');
+  });
+
   test('Terms and Privacy open in a new tab; sign-up screens age and asks for agreement', async ({ page, context }) => {
     await openRoom(page, '/', READY);
     const [legal] = await Promise.all([context.waitForEvent('page'), page.locator('.home-legal a', { hasText: 'Terms' }).click()]);
@@ -208,5 +225,39 @@ test.describe('home room', () => {
     await page.locator('#home-btn').click();
     await expectRoute(page, '#/');
     await expect(page.locator('#page-about')).toBeHidden();
+  });
+
+  test('new account: welcome music with a sound button, and a tip that follows the cursor', async ({ page }) => {
+    await openRoom(page, '/', READY);
+    await page.evaluate(() => window.__onboarding.startOnboarding());
+    const tip = page.locator('#cursor-tip');
+    await expect(tip).toBeVisible();
+    await expect(page.locator('#cursor-tip-text')).toHaveText('Move your mouse to look around, then click the map or mirror to start!');
+    // The tip moves with the mouse.
+    await page.mouse.move(300, 300);
+    const a = await tip.boundingBox();
+    await page.mouse.move(700, 450);
+    const b = await tip.boundingBox();
+    expect(b.x - a.x).toBeGreaterThan(300);
+    expect(b.y - a.y).toBeGreaterThan(100);
+    // Sound button: mute is remembered on this device.
+    const sound = page.locator('#sound-control');
+    await expect(sound).toBeVisible();
+    const btn = sound.locator('.sound-btn');
+    if (await btn.getAttribute('aria-pressed') === 'false') {
+      await btn.click();
+      await expect(btn).toHaveAttribute('aria-pressed', 'true');
+    }
+    await expect(btn).toHaveAttribute('aria-label', 'Play music');
+    expect(await page.evaluate(() => localStorage.getItem('open-shelf:sound'))).toBe('off');
+    // Any click outside the tip (here, on the sound button) hides it.
+    await expect(tip).toBeHidden();
+    await page.evaluate(() => window.__onboarding.showCursorTip());
+    await expect(tip).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(tip).toBeHidden();
+    await page.evaluate(() => window.__onboarding.showCursorTip());
+    await page.locator('#cursor-tip-close').click();
+    await expect(tip).toBeHidden();
   });
 });
