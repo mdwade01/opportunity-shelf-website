@@ -20,10 +20,11 @@ function loadZips() {
   return zipsP;
 }
 
-// '11th grade' -> 11, 'Not in school' -> 13 (13 stands for "out of high school" in the data).
+// '11th grade' -> 11; 'College' and 'Not in school' -> 13 (13 stands for "out of high school" in the data,
+// so college students see listings open to them, like NASA and NIH internships, and not high-school-only ones).
 export function gradeNumber(label) {
   if (!label) return null;
-  if (/not in school/i.test(label)) return 13;
+  if (/not in school|college/i.test(label)) return 13;
   const n = parseInt(label, 10);
   return Number.isFinite(n) ? n : null;
 }

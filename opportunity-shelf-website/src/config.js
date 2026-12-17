@@ -16,7 +16,7 @@ export const CATEGORIES = [
   { id: 'certificate', label: 'Certificate', plural: 'Certificates',            color: '#C3352D', blurb: 'Credentials you can earn online or nearby and list on a resume.' },
 ];
 
-export const GRADES = ['6th grade', '7th grade', '8th grade', '9th grade', '10th grade', '11th grade', '12th grade', 'Not in school'];
+export const GRADES = ['6th grade', '7th grade', '8th grade', '9th grade', '10th grade', '11th grade', '12th grade', 'College', 'Not in school'];
 
 export const GOALS = [
   { id: 'dream-college', label: 'Get into my dream college', followUp: 'Which college?' },
