@@ -87,7 +87,11 @@ export function createHome(ctx) {
     const range = document.createRange();
     range.selectNodeContents(title); // the text's own width, not the full-width heading box
     // Up to 76% of the width: as big as it can be without reaching the Log in / Sign up button in the corner.
-    title.style.fontSize = `${Math.min(100 * (innerWidth * 0.76) / (range.getBoundingClientRect().width || 1), innerHeight * 0.19)}px`;
+    // On phones the title sits below that button (mobile.css), so it can use 90% of the width.
+    let room = innerWidth * (innerWidth <= 760 ? 0.9 : 0.76);
+    const btn = document.getElementById('account-btn')?.getBoundingClientRect();
+    if (innerWidth > 760 && btn?.width) room = Math.min(room, innerWidth - 2 * (innerWidth - btn.left + 12));
+    title.style.fontSize = `${Math.min(100 * room / (range.getBoundingClientRect().width || 1), innerHeight * 0.19)}px`;
     masthead.style.paddingTop = innerWidth <= 760 ? '' : `${Math.round(Math.max(14, innerHeight * 0.04))}px`;
   }
   addEventListener('resize', () => { if (onHome) placeMasthead(); });
