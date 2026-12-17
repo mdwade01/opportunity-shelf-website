@@ -244,7 +244,7 @@ function card(m, c, i, tracker, today) {
     ['Cost', `<span class="cost ${l.free ? 'free' : 'paid'}">${escapeHtml(l.cost || 'See site')}</span>`],
     l.award ? ['Award', escapeHtml(l.award)] : null,
     ['Where', escapeHtml(whereLabel(l, m))],
-    ['Who', escapeHtml(gradesLabel(l.grades))],
+    ['Who', escapeHtml(gradesLabel(l.grades, l.outOnly))],
     l.runs ? ['When', escapeHtml(l.runs)] : null,
   ].filter(Boolean).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('');
   const source = l.source === 'curated' ? `Hand-checked by Opportunity Shelf on ${longDate(l.lastVerified)}.` : `From ${escapeHtml(SOURCE_NAMES[l.source] ?? l.source)}, updated ${longDate(l.lastVerified)}.`;
