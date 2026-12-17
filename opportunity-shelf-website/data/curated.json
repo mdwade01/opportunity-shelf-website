@@ -535,6 +535,105 @@
         "it"
       ],
       "lastVerified": "2026-12-16"
+    },
+    {
+      "id": "certificate-google-ai-essentials",
+      "category": "certificate",
+      "title": "Google AI Essentials",
+      "org": "Google",
+      "summary": "A short self-paced course from Google on using AI tools like Gemini well: writing good prompts, checking answers and using AI responsibly. Finish it to earn a certificate.",
+      "url": "https://grow.google/ai-essentials/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "No experience needed. The course runs on Coursera, so you may need a parent to help set up the account and payment.",
+      "cost": "Paid through Coursera (the page has the current price)",
+      "free": false,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, under 5 hours",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "ai",
+        "technology",
+        "computer science",
+        "writing"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-google-career-certificates",
+      "category": "certificate",
+      "title": "Google Career Certificates",
+      "org": "Google",
+      "summary": "Job-training programs from Google in fields like cybersecurity, data analytics, IT support and UX design. No experience needed, and many people finish in three to six months.",
+      "url": "https://grow.google/certificates/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        11,
+        12,
+        13
+      ],
+      "eligibility": "No experience needed. The programs run on Coursera, so you may need a parent to help set up the account and payment.",
+      "cost": "$49 a month on Coursera after a 7-day free trial (U.S. and Canada)",
+      "free": false,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced, about 3 to 6 months",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "cybersecurity",
+        "data",
+        "it",
+        "design",
+        "technology",
+        "business",
+        "project management"
+      ],
+      "lastVerified": "2026-12-17"
+    },
+    {
+      "id": "certificate-google-skills",
+      "category": "certificate",
+      "title": "Google Skills",
+      "org": "Google",
+      "summary": "Google's learning site for AI and Google Cloud, with hands-on labs. Finish a certificate path or a set of courses to earn a shareable badge.",
+      "url": "https://www.skills.google/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Many labs run on Google Cloud, which is built for adults. If you're under 18, ask a parent to help you sign up.",
+      "cost": "Many courses free; some labs and the official certification exams cost money",
+      "free": false,
+      "deadline": null,
+      "ongoing": true,
+      "runs": "Self-paced",
+      "goals": [
+        "resume"
+      ],
+      "tags": [
+        "ai",
+        "cloud",
+        "technology",
+        "computer science",
+        "coding"
+      ],
+      "lastVerified": "2026-12-17"
     }
   ]
 }
