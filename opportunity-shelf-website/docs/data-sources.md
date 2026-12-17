@@ -8,7 +8,7 @@ The bookcase reads `public/data/opportunities.json`. `scripts/refresh-opportunit
 | USAJOBS | Internships | Feed written; switches on when the key is added | `USAJOBS_API_KEY`, `USAJOBS_EMAIL` |
 | CareerOneStop | Scholarships | Access requested; feed to be written from their documentation | `CAREERONESTOP_TOKEN`, `CAREERONESTOP_USER_ID` |
 | VolunteerMatch, powered by Idealist | Volunteer | Inquiry sent; feed to be written from their documentation | `VOLUNTEERMATCH_API_KEY` |
-| Microsoft Learn | Certificates | Later: the current API needs a Microsoft Entra app registration | `MS_LEARN_CLIENT_ID`, `MS_LEARN_CLIENT_SECRET`, `MS_LEARN_TENANT_ID` |
+| Microsoft Learn Catalog API | Certificates | On: 9 hand-picked beginner certifications (`scripts/sources/microsoft-learn.mjs`). Microsoft plans to replace this endpoint with the Learn Platform API, which needs an app registration | None |
 | Adzuna | Internships | Not planned until there is a filter for high-school-only listings | |
 
 ## Rules every feed follows
