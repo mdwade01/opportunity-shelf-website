@@ -1,0 +1,22 @@
+/* "Warning!!" popup (src/save-warning.js), after Marcus's concept: a red card with a thick black
+   edge and big round corners, yellow title, caps text with yellow highlights, two white pill buttons. */
+.save-warning {
+  width: min(620px, calc(100vw - 24px)); box-sizing: border-box; margin: auto; padding: clamp(22px, 2.4vw, 34px) clamp(20px, 3vw, 54px) clamp(24px, 2.6vw, 38px);
+  background: #FF3131; color: #000; border: clamp(6px, .6vw, 10px) solid #000; border-radius: clamp(40px, 4.5vw, 72px);
+  text-align: center; text-transform: uppercase; font-family: 'Horizon', 'Bungee', var(--title, sans-serif);
+}
+.save-warning::backdrop { background: rgba(0, 0, 0, .35); }
+.save-warning-title {
+  margin: 0 0 clamp(10px, 1vw, 16px); font: 400 clamp(40px, 3.6vw, 60px)/1 'Horizon', 'Bungee', var(--title, sans-serif);
+  color: #FFF200; -webkit-text-stroke: 1.5px #000; paint-order: stroke fill; letter-spacing: .01em;
+}
+.save-warning-body { margin: 0; font-size: clamp(17px, 1.35vw, 22px); line-height: 1.65; letter-spacing: .02em; }
+.save-warning mark { background: #FFF200; color: #000; padding: .05em .3em; border-radius: .3em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.save-warning-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(14px, 3vw, 54px); margin-top: clamp(20px, 2vw, 30px); }
+.save-warning-actions button {
+  min-width: 13ch; max-width: 15ch; min-height: 2.9em; padding: .5em 1.1em; border: 0; border-radius: 999px; cursor: pointer;
+  background: #fff; color: #000; font: 400 clamp(16px, 1.25vw, 21px)/1.2 'Horizon', 'Bungee', var(--title, sans-serif); text-transform: uppercase;
+}
+.save-warning-actions button:hover { background: #FFF200; }
+.save-warning button:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+@media (max-width: 760px) { .save-warning-actions button { flex: 1 1 40%; } }

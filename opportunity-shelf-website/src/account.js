@@ -202,10 +202,10 @@ export function setupAccount() {
   }
   const full = () => ({ transform: 'none', clipPath: `inset(0px 0px 0px 0px round ${getComputedStyle(panel).borderTopLeftRadius})` });
 
-  async function open() {
+  async function open(mode = 'login') {
     if (!panel.hidden || busy) return;
     bubble.hidden = true;
-    if (clerk?.user) showAccount(); else setMode('login');
+    if (clerk?.user) showAccount(); else setMode(mode === 'signup' ? 'signup' : 'login');
     panel.hidden = false;
     place();
     btn.setAttribute('aria-expanded', 'true');
@@ -343,8 +343,9 @@ export function setupAccount() {
 
   setMode('login');
   // Restore a signed-in session on load, so answers sync without opening the panel.
-  if (KEY) getClerk().then(renderButton).catch((err) => console.warn('Accounts unavailable', err));
-  return { open, close };
+  // `ready` settles once we know whether someone is signed in (right away when accounts are off).
+  const ready = KEY ? getClerk().then(renderButton).catch((err) => console.warn('Accounts unavailable', err)) : Promise.resolve();
+  return { open, close, ready };
 }
 
 const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));

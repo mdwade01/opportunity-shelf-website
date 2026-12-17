@@ -13,6 +13,7 @@ import { createLegal } from './pages/legal.js';
 import { bookcaseOpen } from './progress.js';
 import { revealRoom } from './loader.js';
 import { setupAccount } from './account.js';
+import { setupSaveWarning } from './save-warning.js';
 import { ROOM, SITE_NAME } from './config.js';
 
 // ?manual=1 stops the animation loop so tests can step time with window.__app.step(seconds).
@@ -112,7 +113,9 @@ async function boot() {
   };
 
   if (manual) { await app.go(location.hash || '#/'); frame(0); } else { requestAnimationFrame(tick); await route(); }
-  setupAccount();
+  const account = setupAccount();
+  // Signed-out visitors get a heads-up that their answers stay on this device; its buttons open the log-in panel on the home page.
+  setupSaveWarning({ accountReady: account.ready, openAccount: async (mode) => { if (current !== 'home') await app.go('#/'); account.open(mode); } });
   await revealRoom(document.body.dataset.page === 'home');
   app.ready = true;
 }
