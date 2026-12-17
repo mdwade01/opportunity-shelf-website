@@ -30,6 +30,10 @@ export const RADII = [
   { value: '15', label: '15 miles' },
   { value: '20', label: '20 miles' },
   { value: '25', label: '25 miles' },
+  { value: '50', label: '50 miles' },
+  { value: '75', label: '75 miles' },
+  { value: '100', label: '100 miles' },
+  { value: '150', label: '150 miles' },
   { value: 'virtual', label: 'Virtual only' },
 ];
 
