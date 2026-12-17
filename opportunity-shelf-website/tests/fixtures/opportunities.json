@@ -8,6 +8,12 @@
    "name": "Checked by Opportunity Shelf",
    "url": null,
    "count": 7
+  },
+  {
+   "id": "codeforces",
+   "name": "Codeforces",
+   "url": "https://codeforces.com/",
+   "count": 1
   }
  ],
  "warnings": [],
@@ -274,6 +280,48 @@
    "grades": [
     10,
     11
+   ]
+  },
+  {
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "eligibility": "Test rule.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2099-01-07",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Thu, Jan 7, 9:35 AM ET, 2 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "coding"
+   ],
+   "source": "codeforces",
+   "lastVerified": "2026-12-16",
+   "id": "test-competition",
+   "category": "competition",
+   "title": "Test coding contest",
+   "org": "Codeforces",
+   "summary": "A beginner-friendly online programming contest.",
+   "url": "https://codeforces.com/contests/1",
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
    ]
   }
  ]
