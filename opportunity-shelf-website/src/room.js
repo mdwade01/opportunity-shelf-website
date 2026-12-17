@@ -75,7 +75,7 @@ export async function loadRoom(scene) {
   return { room, meshes, zones, books, mirror, stateMeshes };
 }
 
-// The five category books: a bit taller than the rest, pulled forward, glowing in their colour.
+// The six category books: a bit taller than the rest, pulled forward, glowing in their colour.
 function addSpecialBooks(room, bookcaseMeshes) {
   const books = {};
   for (const cat of CATEGORIES) {
@@ -121,6 +121,10 @@ function spineTexture(cat) {
   g.fillStyle = cat.id === 'camp' ? '#2B1A10' : '#FFF7E6';
   g.font = '400 92px "Bebas Neue", sans-serif';
   g.textAlign = 'center'; g.textBaseline = 'middle';
+  if (cat.id === 'competition') { // light magenta: cream letters with a dark outline so they stay readable
+    g.strokeStyle = '#2B1A10'; g.lineWidth = 9; g.lineJoin = 'round';
+    g.strokeText(cat.label, 0, 4, c.height - 60);
+  }
   g.fillText(cat.label, 0, 4, c.height - 60);
   g.restore();
   const t = new THREE.CanvasTexture(c);

@@ -14,6 +14,7 @@ export const CATEGORIES = [
   { id: 'camp',        label: 'Camp',        plural: 'Camps',                   color: '#EDBE2B', blurb: 'Summer programs, workshops and weekend camps, academic or just for fun.' },
   { id: 'scholarship', label: 'Scholarship', plural: 'Scholarships',            color: '#3A9443', blurb: 'Money for school: merit, need-based and niche awards, plus small grants.' },
   { id: 'certificate', label: 'Certificate', plural: 'Certificates',            color: '#C3352D', blurb: 'Credentials you can earn online or nearby and list on a resume.' },
+  { id: 'competition', label: 'Competition', plural: 'Competitions',            color: '#FD3DB5', blurb: 'Contests where you test your skills against other students, like coding, math and science competitions.' },
 ];
 
 export const GRADES = ['6th grade', '7th grade', '8th grade', '9th grade', '10th grade', '11th grade', '12th grade', 'College', 'Not in school'];
@@ -59,7 +60,7 @@ export const ROOM = {
   },
 };
 
-// Where the five glowing books go (shelf top y, centre x), matching the annotated sketch.
+// Where the six glowing books go (shelf top y, centre x), matching the annotated sketch.
 // The bookcase faces the room, so screen-left is +x: the left unit spans x -4.6..0, the middle -9.6..-5.
 export const BOOK_SLOTS = {
   scholarship: { x: -1.7, shelfY: 6.6 },  // left unit, middle shelf, beside the plant
@@ -67,4 +68,5 @@ export const BOOK_SLOTS = {
   internship:  { x: -6.5, shelfY: 8.9 },  // middle unit, top shelf
   volunteer:   { x: -8.5, shelfY: 6.6 },  // middle unit, middle shelf
   camp:        { x: -6.2, shelfY: 4.3 },  // middle unit, bottom shelf
+  competition: { x: -8.6, shelfY: 8.9 },  // middle unit, top shelf, right of Internship
 };

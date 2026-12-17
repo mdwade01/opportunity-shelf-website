@@ -372,7 +372,7 @@ body:not([data-page="home"]) .hotspots { display: none; }
   text-decoration: none; position: relative; z-index: 1; margin-bottom: 18px; transition: transform .2s;
 }
 .spine.filler { width: var(--w); color: transparent; pointer-events: none; opacity: .9; }
-.spine[data-cat="camp"] { color: var(--ink); }
+.spine[data-cat="camp"], .spine[data-cat="competition"] { color: var(--ink); }
 .spine:hover { transform: translateY(-8px); }
 .spine[aria-current="page"] { transform: translateY(-14px); outline: 3px solid var(--glow); outline-offset: 0; }
 .cat-about { background: var(--t-amber); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); border: var(--edge); border-radius: var(--radius); padding: 22px 24px;
