@@ -9,13 +9,16 @@ export const READY = { zip: '28214', radius: '15', grade: '11th grade', goal: 'r
 // depend on which real opportunities are open on the day they run.
 const FIXTURE = readFileSync(new URL('./fixtures/opportunities.json', import.meta.url), 'utf8');
 
-export async function openRoom(page, path = '/', prefs = null, tracker = {}) {
+// The "only saved on this device" warning is switched off unless a test asks for it (tests/save-warning.spec.js).
+export async function openRoom(page, path = '/', prefs = null, tracker = {}, { saveWarning = false } = {}) {
   await page.route('**/data/opportunities.json', (route) => route.fulfill({ contentType: 'application/json', body: FIXTURE }));
   await page.goto('/');
-  await page.evaluate(([p, t]) => {
+  await page.evaluate(([p, t, w]) => {
     localStorage.clear();
+    sessionStorage.clear();
     if (p) localStorage.setItem('open-shelf:v1', JSON.stringify({ prefs: p, tracker: t }));
-  }, [prefs, tracker]);
+    if (!w) localStorage.setItem('open-shelf:save-warning', '1');
+  }, [prefs, tracker, saveWarning]);
   await page.goto('about:blank'); // force a real page load so the app reads the stored prefs
   await page.goto(path);
   await page.waitForFunction(() => window.__app?.ready, null, { timeout: 60_000 });

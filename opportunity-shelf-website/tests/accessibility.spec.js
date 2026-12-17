@@ -6,7 +6,10 @@ const routes = ['#/', '#/about', '#/morgan', '#/map', '#/mirror', '#/shelf', '#/
 test.use({ reducedMotion: 'reduce' });
 test('every page passes the automated accessibility check (WCAG 2.2 AA)', async ({ page }) => {
   test.setTimeout(400_000);
-  await page.addInitScript((s) => localStorage.setItem('open-shelf:v1', JSON.stringify(s)), SEED);
+  await page.addInitScript((s) => {
+    localStorage.setItem('open-shelf:v1', JSON.stringify(s));
+    localStorage.setItem('open-shelf:save-warning', '1'); // the warning has its own check in save-warning.spec.js
+  }, SEED);
   await page.goto('/?manual=1');
   await page.waitForFunction(() => window.__app && window.__app.ready, null, { timeout: 90_000 });
   const out = {};
