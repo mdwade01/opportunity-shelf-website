@@ -29,7 +29,7 @@ That rebuilds `public/data/opportunities.json`, the file the bookcase reads. It 
 | `places` | For local listings: `[{ "label": "Boulder, CO", "zip": "80305" }]` | |
 | `localMiles` | For local listings: how close you must live, if they say | `50` |
 | `where` | For travel programs: where it happens | `MIT, Cambridge, MA` |
-| `grades` | Grades who can apply. 6 to 12, and 13 means out of high school | `[11, 12]` |
+| `grades` | Grades who can apply. 6 to 12, and 13 means out of high school (college students and anyone past 12th grade) | `[11, 12]` |
 | `eligibility` | Other rules in one or two sentences (age, citizenship, GPA) | |
 | `cost`, `free` | What it costs the student; `free: false` if there is any fee | `"Free (travel not covered)"` |
 | `award` | Scholarships: how much | `$1,000` |
