@@ -4,11 +4,15 @@ The bookcase reads `public/data/opportunities.json`. `scripts/refresh-opportunit
 
 | Source | Shelves | Status | Keys (GitHub secrets and `.env.local`) |
 | --- | --- | --- | --- |
-| Hand-checked (`data/curated.json`) | All five | On | None |
+| Hand-checked (`data/curated.json`) | All six | On | None |
 | USAJOBS | Internships | Feed written; switches on when the key is added | `USAJOBS_API_KEY`, `USAJOBS_EMAIL` |
 | CareerOneStop | Scholarships | Access requested; feed to be written from their documentation | `CAREERONESTOP_TOKEN`, `CAREERONESTOP_USER_ID` |
 | VolunteerMatch, powered by Idealist | Volunteer | Inquiry sent; feed to be written from their documentation | `VOLUNTEERMATCH_API_KEY` |
 | Microsoft Learn Catalog API | Certificates | On: 9 hand-picked beginner certifications (`scripts/sources/microsoft-learn.mjs`). Microsoft plans to replace this endpoint with the Learn Platform API, which needs an app registration | None |
+| OpenLearn (The Open University) RSS feed `https://www.open.edu/openlearn/rss/content` | Certificates | On: newest 12 free Introductory courses (`scripts/sources/openlearn.mjs`). Each gives a free Statement of Participation. Text is CC BY-NC-SA, so we keep facts only, write our own summary and credit The Open University | None |
+| Greenhouse Job Board API (employers' public job boards) | Internships | On: only postings that say they're for high school students, from the boards listed in `BOARDS` in `scripts/sources/greenhouse.mjs`. No key, account or fee | None |
+| Codeforces API | Competitions | On: Div. 2/3/4, Educational and holiday rounds starting in the next 6 weeks (`scripts/sources/codeforces.mjs`). Limit is 1 request every 2 seconds; we make 1 a day | None |
+| O*NET Web Services | (career info for the Mirror and Study tool) | Key requested. Free; must show a link to O*NET next to its data; 50,000 requests a day | to be named when the key arrives |
 | Adzuna | Internships | Not planned until there is a filter for high-school-only listings | |
 
 ## Rules every feed follows
