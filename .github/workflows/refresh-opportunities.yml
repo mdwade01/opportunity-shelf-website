@@ -42,8 +42,9 @@ jobs:
             echo "No listing changes today."
             exit 0
           fi
-          git config user.name "opportunity-shelf-bot"
-          git config user.email "actions@users.noreply.github.com"
+          # Saved under the site owner's GitHub account: Vercel's free plan only publishes the owner's commits.
+          git config user.name "mdwade01"
+          git config user.email "291584674+mdwade01@users.noreply.github.com"
           git add public/data/opportunities.json data/curated.json data/standby.json data/expired.json
           git commit -m "Refresh opportunities ($(date -u +%Y-%m-%d))"
           git pull --rebase
