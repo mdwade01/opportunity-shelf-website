@@ -1,5 +1,6 @@
-# Refreshes the bookcase every morning: drops closed listings, pulls the official feeds,
-# and commits public/data/opportunities.json if anything changed.
+# Refreshes the bookcase every morning: drops closed listings, fills gaps from data/standby.json,
+# pulls the official feeds, moves closed hand-checked listings to data/expired.json,
+# and commits the changed files. The run's summary page lists what was removed and added.
 # API keys go in the repo's Settings > Secrets and variables > Actions (never in the code).
 name: Refresh opportunities
 
@@ -11,15 +12,13 @@ on:
 permissions:
   contents: write
 
-# The site's files live in the opportunity-shelf-website folder of this repo.
-defaults:
-  run:
-    working-directory: opportunity-shelf-website
-
 jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: opportunity-shelf-website # the site lives in this subfolder of the repo
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,7 +28,7 @@ jobs:
           cache-dependency-path: opportunity-shelf-website/package-lock.json
       - run: npm ci
       - name: Build opportunities.json
-        run: npm run opportunities -- --check-links
+        run: npm run opportunities -- --check-links --tidy
         env:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
@@ -39,12 +38,13 @@ jobs:
       - name: Save if anything changed
         run: |
           # generatedAt and today change every run; only commit when the listings themselves changed.
-          if git diff --quiet -I'"generatedAt"' -I'"today"' -- public/data/opportunities.json; then
+          if git diff --quiet -I'"generatedAt"' -I'"today"' -- public/data/opportunities.json data/; then
             echo "No listing changes today."
             exit 0
           fi
           git config user.name "opportunity-shelf-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add public/data/opportunities.json
+          git add public/data/opportunities.json data/curated.json data/standby.json data/expired.json
           git commit -m "Refresh opportunities ($(date -u +%Y-%m-%d))"
+          git pull --rebase
           git push
