@@ -56,6 +56,8 @@ export function makeNormalizer({ zips, project, today, warnings }) {
       id: l.id, category: l.category, title: l.title.trim(), org: l.org.trim(), summary: l.summary.trim(), url: l.url,
       format: l.format, reach: l.reach, where: l.where ?? '', places, localMiles: l.localMiles ?? null,
       grades: [...new Set(l.grades.map(Number))].sort((a, b) => a - b),
+      // 13 = out of high school (College and Not in school). outOnly narrows it to one of them.
+      ...(['college', 'not-in-school'].includes(l.outOnly) ? { outOnly: l.outOnly } : {}),
       eligibility: l.eligibility ?? '', cost: l.cost ?? '', free: l.free !== false, award: l.award ?? '',
       deadline, deadlineConfirmed: l.deadlineConfirmed !== false, deadlineNote: l.deadlineNote ?? '',
       recurring: l.recurring ?? null, ongoing: Boolean(l.ongoing) || (!deadline && !l.recurring),
