@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:22:43.312Z",
+ "generatedAt": "2026-12-17T16:39:21.770Z",
  "today": "2026-12-17",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -13,7 +13,7 @@
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 19
+   "count": 18
   },
   {
    "id": "microsoft-learn",
@@ -22,9 +22,7 @@
    "count": 9
   }
  ],
- "warnings": [
-  "curated/camp-mites-summer-2027: couldn't open https://mites.mit.edu/discover-mites/mites-summer (TimeoutError)"
- ],
+ "warnings": [],
  "listings": [
   {
    "id": "usajobs-cedc-26-13118342-pi",
@@ -1316,77 +1314,6 @@
     "government",
     "federal",
     "administration and office support student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-cedc-26-13128360-pi-s",
-   "category": "internship",
-   "title": "Student Trainee (Engineering and Architecture)",
-   "org": "U.S. Army Corps of Engineers",
-   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
-   "url": "https://www.usajobs.gov:443/job/895494100",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Cedar Rapids, Iowa",
-     "x": 591.8,
-     "y": 224.6
-    },
-    {
-     "label": "Johnston, Iowa",
-     "x": 560.4,
-     "y": 232.2
-    },
-    {
-     "label": "Knoxville, Iowa",
-     "x": 570.2,
-     "y": 239.3
-    },
-    {
-     "label": "Joliet, Illinois",
-     "x": 648.2,
-     "y": 230.6
-    },
-    {
-     "label": "Peoria, Illinois",
-     "x": 626,
-     "y": 249.9
-    },
-    {
-     "label": "Rock Island, Illinois",
-     "x": 609.4,
-     "y": 233.6
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2027-06-01",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "Full time-Summer Part time school year",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "engineering and architecture student trainee"
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-17"
