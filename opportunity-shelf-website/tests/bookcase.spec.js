@@ -58,7 +58,7 @@ test('spines on the category page switch categories', async ({ page }) => {
 });
 
 test('the pink competitions book opens its shelf and credits Codeforces', async ({ page }) => {
-  await openRoom(page, '/#/shelf/competition', READY);
+  await openRoom(page, '/#/shelf/competition', { ...READY, interests: ['Football', 'Coding'] });
   const cat = page.locator('#page-category');
   await expect(cat.locator('.cat-about h3')).toHaveText('Competition');
   await expect(cat.locator('.lib-card[data-id="test-competition"]')).toBeVisible();
@@ -69,4 +69,17 @@ test('the pink competitions book opens its shelf and credits Codeforces', async 
     return { color: '#' + b.material[0].color.getHexString(), pulled: b.position.z < b.userData.home.z - 1 };
   });
   expect(book).toEqual({ color: '#fd3db5', pulled: true });
+});
+
+test('competitions only fit when they match an interest you picked', async ({ page }) => {
+  // Art and planes, no coding: the coding contest is hidden, with the reason, until asked for.
+  await openRoom(page, '/#/shelf/competition', { ...READY, interests: ['art', 'planes', 'pilot'] });
+  const cat = page.locator('#page-category');
+  await expect(cat.locator('.lib-card')).toHaveCount(0);
+  await expect(cat.locator('.shelf-empty')).toContainText('for other grades, places or interests');
+  await cat.getByRole('button', { name: 'Show all 1 on this shelf' }).click();
+  await expect(cat.locator('.lib-card[data-id="test-competition"] .card-unfit')).toContainText('About coding, not your interests');
+  // No interests picked yet: nothing to match against, so it shows.
+  await openRoom(page, '/#/shelf/competition', { ...READY, interests: [] });
+  await expect(page.locator('#page-category .lib-card[data-id="test-competition"]')).toBeVisible();
 });
