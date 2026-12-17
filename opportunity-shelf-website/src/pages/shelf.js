@@ -111,7 +111,7 @@ export function createShelf(ctx) {
       </div>
       <div class="matched"><span>Matched to</span>${matchedChips()}<span class="links"><a href="#/mirror">Edit in the mirror</a><a href="#/map">Change location</a></span></div>
       ${shelf.error ? `<p class="shelf-empty" role="status">${shelf.error}</p>` : ''}
-      ${!shelf.error && !shelf.fits.length ? `<p class="shelf-empty" role="status">Nothing on this shelf fits your answers yet.${shelf.others.length ? ` There ${shelf.others.length === 1 ? 'is 1 listing' : `are ${shelf.others.length} listings`} for other grades or places.` : ' New listings are added as they open, so check back soon.'}</p>` : ''}
+      ${!shelf.error && !shelf.fits.length ? `<p class="shelf-empty" role="status">Nothing on this shelf fits your answers yet.${shelf.others.length ? ` There ${shelf.others.length === 1 ? 'is 1 listing' : `are ${shelf.others.length} listings`} for other grades, places or interests.` : ' New listings are added as they open, so check back soon.'}</p>` : ''}
       <div class="cards">${cards}</div>
       ${shelf.others.length ? `<button type="button" class="show-all" aria-pressed="${showAll}">${showAll ? 'Show only listings that fit me' : `Show ${shelf.fits.length ? `${shelf.others.length} more that don't fit my answers` : `all ${shelf.others.length} on this shelf`}`}</button>` : ''}
       ${shelf.data ? `<p class="shelf-note">Updated ${longDate(shelf.data.today)}. Dates and rules can change, so check the official site before you apply. Never pay money to apply for a scholarship. Listings come from ${sourceList(shelf.data.sources)}.</p>` : ''}
