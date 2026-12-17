@@ -1,0 +1,4 @@
+{
+  "about": "Hand-checked listings whose deadline passed. The daily refresh moves them here from curated.json and standby.json, newest first, so the shelf stays clean and you can look up next year's dates and add the new edition back.",
+  "listings": []
+}
