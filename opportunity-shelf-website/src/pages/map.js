@@ -112,7 +112,8 @@ export function createMap(ctx) {
     circle.draw = 0; circle.drawing = false;
     shapeCircle();
     if (!circle.r) return;
-    await flyToBoard(current.point, THREE.MathUtils.clamp(circle.r * 13, 0.75, 1.6), 0.9);
+    // Wide circles (up to 150 miles) pull the camera back so the whole ring stays on screen.
+    await flyToBoard(current.point, THREE.MathUtils.clamp(circle.r * 13, 0.75, 2.2), 0.9);
     if (id !== seq || !active) return;
     if (reducedMotion()) { circle.draw = 1; shapeCircle(); return; }
     circle.drawing = true;
