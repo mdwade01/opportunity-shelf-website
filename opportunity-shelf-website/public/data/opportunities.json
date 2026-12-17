@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:54:51.515Z",
+ "generatedAt": "2026-12-17T23:53:29.652Z",
  "today": "2026-12-17",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -7,13 +7,13 @@
    "id": "curated",
    "name": "Checked by Opportunity Shelf",
    "url": null,
-   "count": 111
+   "count": 137
   },
   {
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 21
+   "count": 20
   },
   {
    "id": "microsoft-learn",
@@ -35,6 +35,52 @@
   }
  ],
  "listings": [
+  {
+   "id": "competition-gama-aviation-design-challenge-2027",
+   "category": "competition",
+   "title": "GAMA Aviation Design Challenge",
+   "org": "General Aviation Manufacturers Association",
+   "summary": "A high school class or club learns aircraft design with free flight-simulator lessons, then changes a plane's design and flies it in the simulator to compete.",
+   "url": "https://gama.aero/?p=131",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "U.S. high schools, one team per school, at least 3 students. The first 150 schools to register get in, so ask a teacher to sign up.",
+   "cost": "Free curriculum and simulator for registered schools",
+   "free": true,
+   "award": "1st place: a trip for 4 students and a teacher to see aircraft being built; other prizes include a STEM lab day",
+   "deadline": "2026-12-18",
+   "deadlineConfirmed": true,
+   "deadlineNote": "This is the school registration deadline. Designs are due in April 2027.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "aviation",
+    "planes",
+    "airplanes",
+    "pilot",
+    "flying",
+    "flight",
+    "engineering",
+    "aerospace",
+    "design"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
   {
    "id": "usajobs-cedc-26-13118342-pi",
    "category": "internship",
@@ -100,54 +146,6 @@
      "y": 239.3,
      "lat": 41.3203,
      "lng": -93.0999
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-18",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "general student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-cedc-26-13118283-pi",
-   "category": "internship",
-   "title": "Student Trainee (General)",
-   "org": "U.S. Army Corps of Engineers",
-   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
-   "url": "https://www.usajobs.gov:443/job/893570400",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Iowa City, Iowa",
-     "x": 594.4,
-     "y": 231.2,
-     "lat": 41.6578,
-     "lng": -91.5265
     }
    ],
    "localMiles": null,
@@ -1064,6 +1062,54 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "usajobs-cedc-26-13118283-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/893570400",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Iowa City, Iowa",
+     "x": 594.4,
+     "y": 231.2,
+     "lat": 41.6578,
+     "lng": -91.5265
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-04",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "codeforces-2306",
    "category": "competition",
    "title": "Hello 2027",
@@ -1303,6 +1349,101 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "competition-diamond-challenge-2027",
+   "category": "competition",
+   "title": "Diamond Challenge",
+   "org": "University of Delaware, Horn Entrepreneurship",
+   "summary": "Teams of high schoolers pitch a business idea or a social innovation that solves a real problem. Top teams pitch at a summit in Delaware.",
+   "url": "https://diamondchallenge.org/",
+   "format": "hybrid",
+   "reach": "national",
+   "where": "Online, then the Limitless World Summit in Delaware",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Teams of 2 to 4 high school students aged 14 to 18, plus one adult advisor aged 21 or older. One team and one idea per student.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "$100,000 prize pool; top prizes in each track are $12,000, $8,000 and $4,500",
+   "deadline": "2027-01-14",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due by 5 PM Eastern time.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Pitches Feb 2027; summit April 29 to 30, 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "business",
+    "entrepreneurship",
+    "startup",
+    "social impact",
+    "leadership",
+    "pitch",
+    "marketing"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "competition-cspan-studentcam-2027",
+   "category": "competition",
+   "title": "C-SPAN StudentCam Documentary Competition",
+   "org": "C-SPAN",
+   "summary": "Make a 5 to 6 minute documentary on this year's theme, \"Mr. Speaker, I Rise To...\", about an issue you'd want Congress to act on. Work alone or with up to 2 teammates.",
+   "url": "https://www.studentcam.org/rules",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Students in grades 6 to 12. Enter alone or as a team of up to 3.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "High school prizes from $750 to $3,000 per team, plus a $5,000 grand prize; $100,000 in prizes in all",
+   "deadline": "2027-01-20",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due by 11:59 PM Pacific time.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Winners announced March 17, 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "film",
+    "video",
+    "filmmaking",
+    "documentary",
+    "history",
+    "government",
+    "politics",
+    "civics",
+    "journalism"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "usajobs-cedc-26-13127128-pi",
    "category": "internship",
    "title": "Student Trainee (General)",
@@ -1372,6 +1513,50 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "competition-musical-theater-songwriting-2027",
+   "category": "competition",
+   "title": "Musical Theater Songwriting Challenge",
+   "org": "National Endowment for the Arts and the National Alliance for Musical Theatre",
+   "summary": "Write a song that could be part of a musical. Everyone who sends a first draft gets personal feedback, then can revise it for the final judging.",
+   "url": "https://www.arts.gov/news/press-releases/2026/submissions-open-2026-2027-musical-theater-songwriting-challenge",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "High school students in all 50 states, Washington, D.C. and U.S. territories.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "Winners go to New York City in summer 2027 to work with mentors before a concert of their songs",
+   "deadline": "2027-01-25",
+   "deadlineConfirmed": true,
+   "deadlineNote": "This is the first-draft deadline.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "music",
+    "songwriting",
+    "singing",
+    "theater",
+    "musical theater",
+    "composing",
+    "writing"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "internship-nih-sip-2027",
    "category": "internship",
    "title": "NIH Summer Internship Program",
@@ -1413,6 +1598,55 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "competition-exploravision-2027",
+   "category": "competition",
+   "title": "Toshiba/NSTA ExploraVision",
+   "org": "Toshiba and the National Science Teaching Association",
+   "summary": "As a team, pick a technology that exists today and imagine what it could do 10 or more years from now. Write up your idea and show how it would work.",
+   "url": "https://www.exploravision.org/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Teams of 2 to 4 students in the U.S. or Canada. Grades 7 to 9 and 10 to 12 are judged in separate groups. Check the rules page for team and coach details.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "National 1st place: each member picks a $10,000 savings bond (at maturity) or $5,000; 2nd place half that, plus a trip to Washington, D.C.",
+   "deadline": "2027-01-27",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "National winners go to Washington, D.C. in June 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "science",
+    "engineering",
+    "technology",
+    "invention",
+    "innovation",
+    "research",
+    "medicine",
+    "space"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "camp-mites-summer-2027",
@@ -1516,6 +1750,54 @@
    "lastVerified": "2026-12-16"
   },
   {
+   "id": "competition-nss-space-settlement-2027",
+   "category": "competition",
+   "title": "Gerard K. O'Neill Space Settlement Contest",
+   "org": "National Space Society",
+   "summary": "Design a place where people could live and work in space, then write it up. Individuals and teams of different sizes are judged separately.",
+   "url": "https://isdc.nss.org/nss-space-settlement-contest/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Students up to 12th grade, ages 11 to 18, from anywhere in the world. Enter alone or in a team of 2 to 5 or 6 to 12.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "Cash prizes, including the $5,000 Herman Rubin Memorial Scholarship",
+   "deadline": "2027-02-15",
+   "deadlineConfirmed": false,
+   "deadlineNote": "The contest closes February 15 each year; check the official page for the 2027 details.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Winners invited to the space conference, May 27 to 30, 2027",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "space",
+    "aerospace",
+    "astronomy",
+    "engineering",
+    "design",
+    "science",
+    "architecture"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "scholarship-davidson-fellows-2027",
    "category": "scholarship",
    "title": "Davidson Fellows Scholarship",
@@ -1612,6 +1894,55 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "competition-world-of-8-billion-2027",
+   "category": "competition",
+   "title": "World of 8 Billion Student Video Contest",
+   "org": "Population Connection",
+   "summary": "Make a video of 60 seconds or less about how population growth connects to this year's topics: city planning, fresh water use or extreme weather, and show a solution.",
+   "url": "https://www.worldof8billion.org/video-contest/rules-and-guidelines/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Students in grades 6 to 12. Enter alone or as a group (2 to 4 is suggested). Under 13 needs a parent consent form.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "High school winners in each topic: $1,200 first, $600 second, $300 honorable mentions",
+   "deadline": "2027-03-03",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due by 11:59 PM Eastern time.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "film",
+    "video",
+    "filmmaking",
+    "environment",
+    "climate",
+    "weather",
+    "water",
+    "geography",
+    "animation"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "camp-mit-bwsi-2027",
@@ -1737,89 +2068,6 @@
     "government",
     "federal",
     "administration and office support student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-cedc-26-13128360-pi-s",
-   "category": "internship",
-   "title": "Student Trainee (Engineering and Architecture)",
-   "org": "U.S. Army Corps of Engineers",
-   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
-   "url": "https://www.usajobs.gov:443/job/895494100",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Cedar Rapids, Iowa",
-     "x": 591.8,
-     "y": 224.6,
-     "lat": 41.9763,
-     "lng": -91.6738
-    },
-    {
-     "label": "Johnston, Iowa",
-     "x": 560.4,
-     "y": 232.2,
-     "lat": 41.6721,
-     "lng": -93.7122
-    },
-    {
-     "label": "Knoxville, Iowa",
-     "x": 570.2,
-     "y": 239.3,
-     "lat": 41.3203,
-     "lng": -93.0999
-    },
-    {
-     "label": "Joliet, Illinois",
-     "x": 648.2,
-     "y": 230.6,
-     "lat": 41.5249,
-     "lng": -88.0846
-    },
-    {
-     "label": "Peoria, Illinois",
-     "x": 626,
-     "y": 249.9,
-     "lat": 40.6921,
-     "lng": -89.5878
-    },
-    {
-     "label": "Rock Island, Illinois",
-     "x": 609.4,
-     "y": 233.6,
-     "lat": 41.5116,
-     "lng": -90.576
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2027-06-01",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "Full time-Summer Part time school year",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "engineering and architecture student trainee"
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-17"
@@ -2071,6 +2319,51 @@
     "physical science student trainee"
    ],
    "source": "usajobs",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-advanced-sql",
+   "category": "certificate",
+   "title": "Advanced SQL",
+   "org": "Kaggle (Google)",
+   "summary": "Take SQL further with joins, analytic functions and faster, cleaner queries. Builds on Intro to SQL. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/advanced-sql",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "coding",
+    "sql",
+    "databases",
+    "data science",
+    "computer science"
+   ],
+   "source": "curated",
    "lastVerified": "2026-12-17"
   },
   {
@@ -3018,6 +3311,51 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "competition-congressional-art-2027",
+   "category": "competition",
+   "title": "Congressional Art Competition",
+   "org": "U.S. House of Representatives",
+   "summary": "Enter a painting, drawing, print, collage, digital art or photo in your congressional district's contest. Each district's winner hangs in the U.S. Capitol for a year.",
+   "url": "https://www.house.gov/educators-and-students/congressional-art-competition",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "High school students. Each House member runs the contest for their own district, so ask your Representative's office if your district takes part.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "Your art is shown at the U.S. Capitol for a year, with an awards event in Washington, D.C.",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "Held every spring. Each Representative's office sets its own deadline, and the 2027 rules aren't posted yet.",
+   "datesVary": true,
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "art",
+    "drawing",
+    "painting",
+    "photography",
+    "digital art",
+    "printmaking",
+    "design"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "certificate-openlearn-corporate-fraud-and-criminal-behaviour",
    "category": "certificate",
    "title": "Corporate fraud and criminal behaviour",
@@ -3195,6 +3533,96 @@
     "computing",
     "science",
     "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-data-cleaning",
+   "category": "certificate",
+   "title": "Data Cleaning",
+   "org": "Kaggle (Google)",
+   "summary": "Learn to fix messy real-world data: missing values, odd dates, mixed-up text and character encodings. Builds on Pandas. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/data-cleaning",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "data science",
+    "python",
+    "coding",
+    "data"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-data-visualization",
+   "category": "certificate",
+   "title": "Data Visualization",
+   "org": "Kaggle (Google)",
+   "summary": "Turn numbers into clear charts and graphs with Python, then use the skills on a project of your own. A friendly way to see what code can do. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/data-visualization",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "data science",
+    "python",
+    "coding",
+    "art",
+    "design",
+    "math"
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
@@ -4059,6 +4487,101 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "certificate-kaggle-feature-engineering",
+   "category": "certificate",
+   "title": "Feature Engineering",
+   "org": "Kaggle (Google)",
+   "summary": "Learn ways to reshape and add to your data so machine learning models predict better. Builds on Intermediate Machine Learning. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/feature-engineering",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "ai",
+    "machine learning",
+    "data science",
+    "coding",
+    "python"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "competition-junior-duck-stamp-2027",
+   "category": "competition",
+   "title": "Federal Junior Duck Stamp Contest",
+   "org": "U.S. Fish and Wildlife Service",
+   "summary": "Draw or paint a native duck, swan or goose in its natural home on a 9 x 12 inch sheet. State winners go on to the national contest, and the national winner's art becomes a stamp.",
+   "url": "https://www.fws.gov/program/junior-duck-stamp",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "K to 12 students in the U.S. and its territories, at any kind of school or homeschool. Judged by grade group (7 to 9, 10 to 12). Grades 7 to 12 send a reference form.",
+   "cost": "Free to enter (mailing your art is on you)",
+   "free": true,
+   "award": "National 1st place $1,000, 2nd $500, 3rd $200",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "Mail your art to your state's contest by its deadline (for example, Vermont's is March 15, 2027). Find your state coordinator on the official page.",
+   "datesVary": true,
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "art",
+    "drawing",
+    "painting",
+    "animals",
+    "birds",
+    "wildlife",
+    "nature",
+    "conservation",
+    "environment"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "certificate-openlearn-financial-statement-analysis-and-interpretation",
    "category": "certificate",
    "title": "Financial statement analysis and interpretation",
@@ -4190,6 +4713,52 @@
     "finance",
     "environment",
     "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-geospatial-analysis",
+   "category": "certificate",
+   "title": "Geospatial Analysis",
+   "org": "Kaggle (Google)",
+   "summary": "Make interactive maps with Python and find patterns in location data. Builds on Pandas. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/geospatial-analysis",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "data science",
+    "geography",
+    "maps",
+    "python",
+    "coding",
+    "environment"
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
@@ -4595,6 +5164,277 @@
     "human resources",
     "careers",
     "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-intermediate-machine-learning",
+   "category": "certificate",
+   "title": "Intermediate Machine Learning",
+   "org": "Kaggle (Google)",
+   "summary": "Go past the basics of machine learning: deal with missing or text data, avoid common mistakes like data leakage, and use stronger models. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/intermediate-machine-learning",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "ai",
+    "machine learning",
+    "data science",
+    "coding",
+    "python"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-intro-to-ai-ethics",
+   "category": "certificate",
+   "title": "Intro to AI Ethics",
+   "org": "Kaggle (Google)",
+   "summary": "Look at how AI systems can be unfair or cause harm, and practice tools for designing AI more responsibly. Good for anyone curious about AI and society. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/intro-to-ai-ethics",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "ai",
+    "ethics",
+    "technology",
+    "social justice",
+    "computer science"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-intro-to-game-ai-and-reinforcement-learning",
+   "category": "certificate",
+   "title": "Intro to Game AI and Reinforcement Learning",
+   "org": "Kaggle (Google)",
+   "summary": "Code bots that play a simple game, starting with classic game-playing methods and moving on to reinforcement learning. Needs some Python first. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/intro-to-game-ai-and-reinforcement-learning",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "ai",
+    "gaming",
+    "video games",
+    "coding",
+    "python",
+    "computer science"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-intro-to-machine-learning",
+   "category": "certificate",
+   "title": "Intro to Machine Learning",
+   "org": "Kaggle (Google)",
+   "summary": "Learn how machine learning models make predictions, then build and test your own models with real data. Needs some Python first. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 3 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "ai",
+    "machine learning",
+    "data science",
+    "coding",
+    "python"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-intro-to-programming",
+   "category": "certificate",
+   "title": "Intro to Programming",
+   "org": "Kaggle (Google)",
+   "summary": "A first coding course for people who have never programmed. You learn Python basics like variables, functions, data types, if-statements and lists, with practice after every lesson. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/intro-to-programming",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "coding",
+    "python",
+    "programming",
+    "computer science",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-intro-to-sql",
+   "category": "certificate",
+   "title": "Intro to SQL",
+   "org": "Kaggle (Google)",
+   "summary": "Learn SQL, the language used to ask questions of databases, by practicing on large public datasets with Google BigQuery. Needs some Python first. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/intro-to-sql",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 3 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "coding",
+    "sql",
+    "databases",
+    "data science",
+    "computer science"
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
@@ -5130,6 +5970,51 @@
     "leadership",
     "business",
     "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-machine-learning-explainability",
+   "category": "certificate",
+   "title": "Machine Learning Explainability",
+   "org": "Kaggle (Google)",
+   "summary": "Learn ways to see why a machine learning model makes the predictions it does, so people can trust and check it. Builds on Intro to Machine Learning. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/machine-learning-explainability",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "ai",
+    "machine learning",
+    "data science",
+    "ethics",
+    "python"
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
@@ -5702,6 +6587,101 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "competition-national-history-day-2027",
+   "category": "competition",
+   "title": "National History Day Contest",
+   "org": "National History Day",
+   "summary": "Research a topic on this year's theme, \"Innovation in History: Impact, Influence, Change,\" and present it as a paper, exhibit, documentary, performance or website. Top projects move up to the national contest.",
+   "url": "https://www.nhd.org/",
+   "format": "hybrid",
+   "reach": "national",
+   "where": "Local and state contests, then nationals at the University of Maryland",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Students in grades 6 to 12. Junior and senior divisions are judged separately. Start with your local or state contest.",
+   "cost": "Any fees are set by your local or state contest",
+   "free": true,
+   "award": "Top national projects win awards at the June ceremony",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "Each local and state contest sets its own dates, usually in winter and spring. Nationals are June 13 to 17, 2027.",
+   "datesVary": true,
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "history",
+    "research",
+    "writing",
+    "documentary",
+    "film",
+    "website",
+    "performance",
+    "exhibit"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-pandas",
+   "category": "certificate",
+   "title": "Pandas",
+   "org": "Kaggle (Google)",
+   "summary": "Practice organizing, filtering and summarizing data tables with pandas, the main Python tool for working with data. Needs some Python first. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/pandas",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "data science",
+    "python",
+    "coding",
+    "data",
+    "math"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "certificate-openlearn-pluralism-economics-inequalities-innovation-environment",
    "category": "certificate",
    "title": "Pluralism in Economics: inequalities, innovation, environment",
@@ -5743,6 +6723,53 @@
     "environment",
     "social studies",
     "law"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "competition-poetry-out-loud-2027",
+   "category": "competition",
+   "title": "Poetry Out Loud",
+   "org": "National Endowment for the Arts and the Poetry Foundation",
+   "summary": "Memorize poems and recite them on stage. Winners move up from school to state contests, and state champions compete at the National Finals in Washington, D.C.",
+   "url": "https://poetryoutloud.org/",
+   "format": "in-person",
+   "reach": "national",
+   "where": "Your school or local group, then state and national finals",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "High school students at any kind of school, including homeschool. Clubs, libraries and nonprofits can run a contest too.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "$20,000 to the national champion; about $50,000 in prizes in all",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "Sign up through your state arts agency or state Poetry Out Loud coordinator, who sets the dates. National Finals are April 27 to 28, 2027.",
+   "datesVary": true,
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college",
+    "resume"
+   ],
+   "tags": [
+    "poetry",
+    "writing",
+    "english",
+    "literature",
+    "public speaking",
+    "acting",
+    "theater",
+    "performance"
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
@@ -5923,6 +6950,51 @@
     "culture",
     "social studies",
     "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-python",
+   "category": "certificate",
+   "title": "Python",
+   "org": "Kaggle (Google)",
+   "summary": "Build real Python skills for data science: functions, loops, lists, strings, dictionaries and using outside libraries. Best after Intro to Programming or some coding experience. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/python",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "coding",
+    "python",
+    "programming",
+    "data science",
+    "computer science"
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
@@ -6508,6 +7580,51 @@
     "medicine",
     "math",
     "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-kaggle-time-series",
+   "category": "certificate",
+   "title": "Time Series",
+   "org": "Kaggle (Google)",
+   "summary": "Use machine learning to forecast things that change over time, like sales or weather. Builds on Intermediate Machine Learning. Kaggle no longer updates this course, so some of its code may be out of date. Finish it to get a free Kaggle certificate.",
+   "url": "https://www.kaggle.com/learn/time-series",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. You need a free Kaggle account to save progress and get the certificate. Kaggle says anyone under 16 needs a parent's consent before using it, so ask a parent to help set up the account.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "kaggle",
+    "ai",
+    "machine learning",
+    "data science",
+    "math",
+    "business"
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
