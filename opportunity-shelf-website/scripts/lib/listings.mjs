@@ -60,7 +60,9 @@ export function makeNormalizer({ zips, project, today, warnings }) {
       ...(['college', 'not-in-school'].includes(l.outOnly) ? { outOnly: l.outOnly } : {}),
       eligibility: l.eligibility ?? '', cost: l.cost ?? '', free: l.free !== false, award: l.award ?? '',
       deadline, deadlineConfirmed: l.deadlineConfirmed !== false, deadlineNote: l.deadlineNote ?? '',
-      recurring: l.recurring ?? null, ongoing: Boolean(l.ongoing) || (!deadline && !l.recurring),
+      // datesVary: no single deadline because each local or state contest sets its own (see deadlineNote).
+      ...(l.datesVary && !deadline ? { datesVary: true } : {}),
+      recurring: l.recurring ?? null, ongoing: Boolean(l.ongoing) || (!deadline && !l.recurring && !l.datesVary),
       runs: l.runs ?? '', days: l.days ?? null, goals: l.goals ?? [], tags: (l.tags ?? []).map((t) => String(t).toLowerCase()),
       source: l.source, lastVerified: l.lastVerified ?? today,
     };
