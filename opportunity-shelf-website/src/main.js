@@ -30,9 +30,10 @@ function hasWebGL() {
 }
 
 async function boot() {
-  document.getElementById('site-title').textContent = SITE_NAME;
-  if (!hasWebGL()) throw Object.assign(new Error('WebGL is not available'), { noWebGL: true });
   const [first, ...rest] = SITE_NAME.split(' ');
+  // One span per word, so phones can stack the title on two lines (mobile.css).
+  document.getElementById('site-title').innerHTML = `<span>${first}</span> <span>${rest.join(' ')}</span>`;
+  if (!hasWebGL()) throw Object.assign(new Error('WebGL is not available'), { noWebGL: true });
   document.getElementById('loader-title').innerHTML = `<span>${first}</span><span>${rest.join(' ')}</span>`;
   await Promise.all([document.fonts.load('800 32px "Archivo"'), document.fonts.load('64px "Bebas Neue"'), document.fonts.load('64px "Bungee"')]).catch(() => {});
 

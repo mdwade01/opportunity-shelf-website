@@ -5,7 +5,7 @@
 /* The title and WHO ARE YOU? are sized by script (home.js, mirror.js), which measures right after
    setting a font size. The reduced-motion rule in styles.css gives every change a tiny transition,
    so the script used to measure the old size and the text overflowed the screen. */
-.site-title, .mirror-heading, .mirror-heading span { transition: none !important; }
+.site-title, .site-title span, .mirror-heading, .mirror-heading span { transition: none !important; }
 /* When WHO ARE YOU? is wider than the screen before it is squeezed, keep it centred (text-align
    pushes the overflow to the right, so the squeezed word ended up off the right edge). */
 .mirror-heading { display: flex; justify-content: center; }
@@ -28,15 +28,8 @@
 
 /* ---------- Phones (portrait) ---------- */
 @media (max-width: 760px) {
-  /* Room: OPPORTUNITY SHELF sits under the Log in button instead of running into it. */
-  .masthead { padding-top: 66px; }
-
   /* No set-up help box on phones (Marcus, 2026-12-17): the menu's own descriptions say what each object does. */
   .nudge { display: none !important; }
-
-  /* Privacy, Terms and MW Enterprises get their own row under the menu. */
-  .hotspots { bottom: 46px; gap: 8px; }
-  .home-legal { left: 0; right: 0; bottom: 0; justify-content: center; gap: 18px; }
 
   /* On a touch phone the tip sits just above the menu (onboarding.js sets the exact spot). */
   .cursor-tip.is-fixed { max-width: calc(100vw - 32px); }
@@ -49,6 +42,12 @@
   .sound-control .sound-volume { width: 76px; margin-right: 6px; }
   .sound-btn { width: 44px; height: 44px; }
   .sound-btn svg { width: 30px; height: 30px; }
+
+  /* Map: the ZIP code box is about a quarter smaller so more of the map shows (Marcus, 2026-12-17). */
+  .zip-panel { width: min(225px, calc(100vw - 32px)); padding: 12px 14px; box-sizing: border-box; }
+  .zip-panel .field-label { font-size: 1.3rem; margin-bottom: 6px; }
+  .zip-panel input { font-size: 1.5rem; padding: 7px 10px; }
+  .zip-panel .hint, .zip-panel .device-note { font-size: 13px; margin-top: 4px; }
 
   /* Bookcase: the Pull a book panel starts below the home button instead of covering it. */
   .shelf-intro { top: 88px; left: 16px; right: 16px; width: auto; }
@@ -101,4 +100,64 @@
 /* The "saved on this device" note moves up so See my matches isn't hidden under it. */
 @media (min-width: 761px) and (max-width: 1100px) and (min-height: 501px) {
   .mirror-saved { bottom: 78px; }
+}
+
+/* ---------- Home page on phones: Marcus's concept (2026-12-17) ---------- */
+/* OPPORTUNITY across the top and SHELF under it, Log in on SHELF's right and the sound button on its left,
+   a speech bubble from the avatar, then two green boxes (the bookcase joins them once it opens).
+   home.js sizes the title and sets --title-l2 (the middle of the SHELF line) and --masthead-bottom. */
+.hs-icon, .home-bubble, .laptop-note { display: none; }
+@media (max-width: 760px) {
+  .masthead { padding-top: 10px; }
+  .site-title { white-space: normal; line-height: .98; }
+  .site-title span { display: block; }
+  .masthead .about-link { margin-top: 6px; }
+  body[data-page="home"] .account-btn { top: var(--title-l2, 90px); right: 12px; margin-top: -21px; }
+  body[data-page="home"] .account-btn.is-avatar { margin-top: -24px; }
+  body[data-page="home"] .sound-control { top: var(--title-l2, 90px); left: 12px; margin-top: -26px; }
+  body[data-page="home"] .sound-control .sound-volume { display: none; } /* phones set loudness with their own buttons */
+
+  /* The Log in panel opens under the title and ABOUT, never over them; the menu and bubble step aside. */
+  body[data-page="home"] .account-panel { top: calc(var(--masthead-bottom, 150px) + 10px); max-height: calc(100vh - var(--masthead-bottom, 150px) - 22px); max-height: calc(100dvh - var(--masthead-bottom, 150px) - 22px); }
+  body:has(#account-btn[aria-expanded="true"]) :is(.hotspots, .home-bubble, .laptop-note, .home-legal) { visibility: hidden; }
+  .welcome-bubble { top: calc(var(--masthead-bottom, 150px) + 10px); right: 14px; }
+  body:has(#welcome-bubble:not([hidden])) .home-bubble { visibility: hidden; }
+  body[data-page="home"] .cursor-tip { display: none !important; } /* the speech bubble already says how to start */
+
+  /* The menu: green boxes with a white icon circle, a pink name tag and a handwritten description. */
+  .hotspots { left: 14px; right: 14px; bottom: 70px; gap: 10px; }
+  body:not(.bookcase-open) .hotspots a[data-zone="bookcase"] { display: none; }
+  .hotspots a {
+    grid-template-columns: auto 1fr; column-gap: 10px; row-gap: 2px; align-items: center; justify-items: center;
+    padding: 8px 12px 8px 8px; border: 0; border-radius: 22px; color: #000;
+    background: #7ED957; backdrop-filter: none; -webkit-backdrop-filter: none;
+  }
+  .hotspots a:hover, .hotspots a.lit { background: #6FCB48; }
+  /* Map and mirror done: the bookcase box leads the list and glows so it's the obvious next step. */
+  body.bookcase-open .hotspots a[data-zone="bookcase"] { box-shadow: 0 0 0 4px #fff, 0 0 18px 6px rgba(255, 196, 107, .9); animation: bookcase-glow 1.6s ease-in-out infinite alternate; }
+  @keyframes bookcase-glow { to { box-shadow: 0 0 0 4px #fff, 0 0 6px 2px rgba(255, 196, 107, .5); } }
+  .hs-icon { display: block; grid-row: 1 / 3; width: 58px; height: 58px; padding: 8px; box-sizing: border-box; background: #fff; border-radius: 50%; }
+  .hotspots a strong { padding: 1px 14px 3px; border-radius: 10px; background: #FD3DB5; color: #000; font: 800 1.65rem/1.15 var(--display); text-transform: capitalize; }
+  .hotspots a span { font: 400 clamp(16px, 4.4vw, 21px)/1.15 'Slopes', 'Covered By Your Grace', cursive; color: #000; text-align: center; }
+
+  /* "Click on one of the boxes below to start!": home.js types it and keeps the tail over the avatar's head. */
+  body[data-page="home"] .home-bubble {
+    display: block; position: fixed; z-index: 14; top: 0; right: 14px; width: min(54vw, 230px); box-sizing: border-box;
+    padding: 12px 16px 14px; background: #fff; border: 4px solid #000; border-radius: 40px; pointer-events: none;
+  }
+  .home-bubble p { margin: 0; text-align: center; font: 400 clamp(20px, 6vw, 26px)/1.2 'Slopes', 'Covered By Your Grace', cursive; color: #000; }
+  .home-bubble .rest { visibility: hidden; }
+  .home-bubble::before, .home-bubble::after { content: ''; position: absolute; width: 0; height: 0; border-style: solid; transform: skewX(-30deg); transform-origin: top; }
+  .home-bubble::before { left: 34px; bottom: -32px; border-width: 32px 30px 0 0; border-color: #000 transparent transparent transparent; }
+  .home-bubble::after { left: 39px; bottom: -22px; border-width: 23px 21px 0 0; border-color: #fff transparent transparent transparent; }
+
+  /* Marcus: a small note that the full 3D room is best on a laptop or computer. */
+  body[data-page="home"] .laptop-note {
+    display: block; position: fixed; z-index: 14; left: 14px; right: 14px; bottom: 43px; margin: 0; text-align: center;
+    font: 400 clamp(15px, 4.3vw, 18px)/1.15 'Slopes', 'Covered By Your Grace', cursive; color: #fff;
+    text-shadow: 0 1px 2px rgba(20, 8, 2, .9), 0 0 10px rgba(20, 8, 2, .6);
+  }
+  /* Privacy, Terms and MW Enterprises: white and slanted at the bottom right. */
+  .home-legal { left: auto; right: 14px; bottom: 0; gap: 14px; justify-content: flex-end; }
+  .home-legal a { font-style: italic; }
 }

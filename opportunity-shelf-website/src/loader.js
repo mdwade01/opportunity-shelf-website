@@ -21,6 +21,33 @@ export async function revealRoom(onHome) {
     return;
   }
 
+  // Phones stack the home title on two lines (mobile.css): each loading line glides onto its own line.
+  const words = [...to.children];
+  const box = (el) => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect(); };
+  if (words.length === 2 && box(words[1]).top > box(words[0]).bottom - 4) {
+    const s = parseFloat(getComputedStyle(to).fontSize) / parseFloat(getComputedStyle(from).fontSize);
+    [...from.children].forEach((el, i) => {
+      const r = el.getBoundingClientRect(), t = box(words[i]);
+      el.style.transformOrigin = '0 0';
+      el.animate([{ transform: 'none' }, { transform: `translate(${t.left + t.width / 2 - r.width * s / 2 - r.left}px, ${t.top - r.top}px) scale(${s})` }],
+        { duration: DURATION, easing: EASE, fill: 'forwards' });
+    });
+    const aboutFrom = document.getElementById('loader-about');
+    const aboutTo = document.querySelector('.masthead .about-link');
+    if (aboutFrom && aboutTo) {
+      const f = aboutFrom.getBoundingClientRect(), t = aboutTo.getBoundingClientRect();
+      aboutFrom.animate([{ transform: 'none', opacity: 1 }, { transform: `translate(${t.left + t.width / 2 - f.left - f.width / 2}px, ${t.top + t.height / 2 - f.top - f.height / 2}px)`, opacity: 0 }],
+        { duration: DURATION, easing: EASE, fill: 'forwards' });
+    }
+    loader.animate([{ backgroundColor: '#F6E9C9' }, { backgroundColor: 'rgba(246,233,201,0)' }], { duration: DURATION, easing: 'ease-in', fill: 'forwards' });
+    to.style.visibility = 'hidden';
+    await new Promise((r) => setTimeout(r, DURATION));
+    to.style.visibility = '';
+    await loader.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 140, fill: 'forwards' }).finished;
+    loader.remove();
+    return;
+  }
+
   // Where the title ends up: the home title's own text box.
   const range = document.createRange();
   range.selectNodeContents(to);
