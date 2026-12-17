@@ -115,16 +115,36 @@ export function matchOne(l, prefs, home, unitsPerMile, { zipsFailed = false } = 
     return { listing: l, fits: false, reason: 'Meets on days you marked busy' };
   }
 
-  // Goals and interests only change the order.
+  // Goals and interests change the order. On topic shelves (like Competitions) a listing also has to
+  // match one of your interests, so someone into art or planes isn't shown only coding contests.
   if (prefs.goal && l.goals.includes(prefs.goal)) { score += 3; why.push(GOAL_WHY[prefs.goal]); }
   const hay = `${l.title} ${l.summary} ${l.tags.join(' ')}`.toLowerCase();
-  for (const interest of prefs.interests ?? []) {
-    const word = interest.trim().toLowerCase();
-    if (word.length < 2) continue;
-    const hit = l.tags.some((t) => t === word || t.includes(word) || (t.length > 3 && word.includes(t))) || hay.includes(word);
-    if (hit) { score += 2; why.push(`Matches “${interest.trim()}”`); }
+  const interests = (prefs.interests ?? []).map((i) => i.trim()).filter((i) => i.length >= 2);
+  let hits = 0;
+  for (const interest of interests) {
+    if (interestMatches(interest.toLowerCase(), l.tags, hay)) { hits += 1; score += 2; why.push(`Matches “${interest}”`); }
+  }
+  if (INTEREST_SHELVES.has(l.category) && interests.length && !hits) {
+    return { listing: l, fits: false, reason: `About ${topicsLabel(l)}, not your interests`, distance, place };
   }
   return { listing: l, fits: true, score, why, distance, place };
+}
+
+// Shelves where every listing is about one topic, so it only fits if it matches an interest you picked.
+export const INTEREST_SHELVES = new Set(['competition']);
+
+// Whole-word match, plurals too ("art" matches "art history" and "arts", not "start" or "artificial";
+// "planes" matches "plane").
+export function interestMatches(word, tags, hay) {
+  const stem = word.length > 3 && word.endsWith('s') ? word.slice(0, -1) : word;
+  const re = new RegExp(`(^|[^a-z0-9])${stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(s|es)?(?![a-z0-9])`);
+  return tags.some((t) => t === word || re.test(t) || (t.length > 3 && word.includes(t))) || re.test(hay);
+}
+
+const GENERIC_TAGS = new Set(['competition', 'online', 'online course', 'free', 'contest']);
+function topicsLabel(l) {
+  const topics = l.tags.filter((t) => !GENERIC_TAGS.has(t)).slice(0, 2);
+  return topics.length ? topics.join(' and ') : 'other topics';
 }
 
 const GOAL_WHY = { 'dream-college': 'Helps college applications', resume: 'Builds your resume', scores: 'Helps with grades and scores' };
