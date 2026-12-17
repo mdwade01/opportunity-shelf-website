@@ -34,6 +34,13 @@ export function milesBetween(a, b) {
 
 // '11th grade' -> 11; 'College' and 'Not in school' -> 13 (13 stands for "out of high school" in the data,
 // so college students see listings open to them, like NASA and NIH internships, and not high-school-only ones).
+// Which kind of "out of high school" a visitor picked: 'college', 'not-in-school', or null.
+export function outOfSchoolKind(label) {
+  if (/college/i.test(label ?? '')) return 'college';
+  if (/not in school/i.test(label ?? '')) return 'not-in-school';
+  return null;
+}
+
 export function gradeNumber(label) {
   if (!label) return null;
   if (/not in school|college/i.test(label)) return 13;
@@ -75,7 +82,10 @@ export function matchOne(l, prefs, home, unitsPerMile, { zipsFailed = false } = 
 
   // Grade
   const grade = gradeNumber(prefs.grade);
-  if (grade && !l.grades.includes(grade)) return { listing: l, fits: false, reason: `For ${gradesLabel(l.grades).toLowerCase()}` };
+  if (grade && !l.grades.includes(grade)) return { listing: l, fits: false, reason: `For ${gradesLabel(l.grades, l.outOnly).toLowerCase()}` };
+  // College and Not in school share grade 13; a listing can be just for one of them (outOnly).
+  const outKind = outOfSchoolKind(prefs.grade);
+  if (grade === 13 && l.outOnly && outKind && l.outOnly !== outKind) return { listing: l, fits: false, reason: `For ${gradesLabel(l.grades, l.outOnly).toLowerCase()}` };
 
   // Where: online always fits; "Virtual only" rules out in-person listings; local listings need to be near you.
   const radius = prefs.radius && prefs.radius !== 'virtual' ? Number(prefs.radius) : null;
@@ -127,9 +137,12 @@ function byDeadline(a, b) {
 
 const ORD = (n) => `${n}${n === 1 ? 'st' : n === 2 ? 'nd' : n === 3 ? 'rd' : 'th'}`;
 
-export function gradesLabel(grades) {
+const OUT_WORDS = { college: 'college students', 'not-in-school': 'people not in school' };
+
+export function gradesLabel(grades, outOnly = null) {
   const hs = grades.filter((g) => g <= 12);
   const out = grades.includes(13);
+  const outWords = OUT_WORDS[outOnly] ?? 'students out of high school';
   let text = '';
   if (hs.length === 1) text = `${ORD(hs[0])} grade`;
   else if (hs.length === 2 && hs[1] === hs[0] + 1) text = `${ORD(hs[0])} and ${ORD(hs[1])} grade`;
@@ -137,7 +150,7 @@ export function gradesLabel(grades) {
     const run = hs.every((g, i) => i === 0 || g === hs[i - 1] + 1);
     text = run ? `Grades ${hs[0]} to ${hs.at(-1)}` : `Grades ${hs.join(', ')}`;
   }
-  if (out) text = text ? `${text} and students out of high school` : 'Students out of high school';
+  if (out) text = text ? `${text} and ${outWords}` : outWords[0].toUpperCase() + outWords.slice(1);
   return text;
 }
 
