@@ -95,10 +95,13 @@
 
   <!-- Real links for every 3D hotspot. Hidden until a keyboard user tabs to them; on phones they become the menu. -->
   <nav class="hotspots" id="hotspots" aria-label="Things in the room">
-    <a href="#/shelf" data-zone="bookcase"><strong>The bookcase</strong><span>Browse opportunities</span></a>
-    <a href="#/map" data-zone="map"><strong>The map</strong><span>Set your location</span></a>
-    <a href="#/mirror" data-zone="mirror"><strong>The mirror</strong><span>Tell us about you</span></a>
+    <a href="#/shelf" data-zone="bookcase"><svg class="hs-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 11h7v27H9zM18 8h7v30h-7zM27.5 12.5l6.6-1.8 7 26-6.6 1.8z" fill="#000"/><path d="M7 40.5h34" stroke="#000" stroke-width="3" stroke-linecap="round"/></svg><strong>The bookcase</strong><span>Browse opportunities</span></a>
+    <a href="#/mirror" data-zone="mirror"><svg class="hs-icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="19" r="12.5" fill="none" stroke="#000" stroke-width="4"/><path d="M19 21.5l7.5-7.5M21.5 25l7.5-7.5" stroke="#000" stroke-width="2.4" stroke-linecap="round"/><path d="M8.5 19h3M36.5 19h3M24 31.5V40M15.5 42h17" stroke="#000" stroke-width="4" stroke-linecap="round"/></svg><strong>The mirror</strong><span>Tell us about you</span></a>
+    <a href="#/map" data-zone="map"><svg class="hs-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 15.5 14 12l10 3.5 7-2.7V39l-7 2.7L14 38.2 5 41.7z" fill="#000"/><path d="M14 12.5v25.5M24 16v25" stroke="#fff" stroke-width="2"/><path d="M36 4.5a8 8 0 0 1 8 8c0 5.6-8 14.5-8 14.5s-8-8.9-8-14.5a8 8 0 0 1 8-8z" fill="#000" stroke="#fff" stroke-width="1.6"/><circle cx="36" cy="12.5" r="3.2" fill="#fff"/></svg><strong>The map</strong><span>Set your ZIP code for better matches</span></a>
   </nav>
+  <!-- Phones only: a speech bubble from the avatar that types out how to start (src/pages/home.js). -->
+  <div class="home-bubble" id="home-bubble"><p><span class="sr-only">Click on one of the boxes below to start!</span><span id="home-bubble-text" aria-hidden="true"></span></p></div>
+  <p class="laptop-note" id="laptop-note">Tip: Opportunity Shelf looks best on a laptop or computer!</p>
 
   <div class="tip" id="tip" role="status" hidden></div>
 
