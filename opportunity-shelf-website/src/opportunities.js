@@ -199,6 +199,7 @@ export const longDate = (iso) => DATE.format(new Date(`${iso}T00:00:00Z`));
 // The red "Apply by" stamp.
 export function stamp(l, today) {
   if (l.recurring === 'monthly') return { small: 'Monthly, by', big: SHORT.format(new Date(`${l.deadline}T00:00:00Z`)), label: `Deadline: every month, next one ${longDate(l.deadline)}` };
+  if (!l.deadline && l.datesVary) return { small: 'Deadline', big: 'Varies', label: 'Deadline: set by your local or state contest' };
   if (!l.deadline) return { small: 'Apply', big: 'Anytime', label: 'No deadline: apply anytime' };
   const days = Math.round((Date.parse(l.deadline) - Date.parse(today)) / 86_400_000);
   const small = l.deadlineConfirmed ? 'Apply by' : 'Usually by';
