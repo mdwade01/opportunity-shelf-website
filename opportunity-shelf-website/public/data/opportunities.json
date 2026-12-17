@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:42:47.278Z",
+ "generatedAt": "2026-12-17T19:54:51.515Z",
  "today": "2026-12-17",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -7,13 +7,13 @@
    "id": "curated",
    "name": "Checked by Opportunity Shelf",
    "url": null,
-   "count": 17
+   "count": 111
   },
   {
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 19
+   "count": 21
   },
   {
    "id": "microsoft-learn",
@@ -34,9 +34,6 @@
    "count": 7
   }
  ],
- "warnings": [
-  "OpenLearn (The Open University): OpenLearn answered 403"
- ],
  "listings": [
   {
    "id": "usajobs-cedc-26-13118342-pi",
@@ -52,7 +49,9 @@
     {
      "label": "Johnston, Iowa",
      "x": 560.4,
-     "y": 232.2
+     "y": 232.2,
+     "lat": 41.6721,
+     "lng": -93.7122
     }
    ],
    "localMiles": null,
@@ -98,7 +97,9 @@
     {
      "label": "Knoxville, Iowa",
      "x": 570.2,
-     "y": 239.3
+     "y": 239.3,
+     "lat": 41.3203,
+     "lng": -93.0999
     }
    ],
    "localMiles": null,
@@ -144,7 +145,9 @@
     {
      "label": "Iowa City, Iowa",
      "x": 594.4,
-     "y": 231.2
+     "y": 231.2,
+     "lat": 41.6578,
+     "lng": -91.5265
     }
    ],
    "localMiles": null,
@@ -190,7 +193,9 @@
     {
      "label": "Empire, Michigan",
      "x": 672.5,
-     "y": 158.6
+     "y": 158.6,
+     "lat": 44.8105,
+     "lng": -86.0584
     }
    ],
    "localMiles": null,
@@ -332,7 +337,9 @@
     {
      "label": "Fort Polk, Louisiana",
      "x": 574.6,
-     "y": 456.9
+     "y": 456.9,
+     "lat": 31.053,
+     "lng": -93.2208
     }
    ],
    "localMiles": null,
@@ -378,7 +385,9 @@
     {
      "label": "Fort Jackson, South Carolina",
      "x": 785.8,
-     "y": 373.6
+     "y": 373.6,
+     "lat": 34.0411,
+     "lng": -80.833
     }
    ],
    "localMiles": null,
@@ -424,7 +433,9 @@
     {
      "label": "West Point, New York",
      "x": 866.5,
-     "y": 198.6
+     "y": 198.6,
+     "lat": 41.3952,
+     "lng": -73.9551
     }
    ],
    "localMiles": null,
@@ -470,7 +481,9 @@
     {
      "label": "Texarkana, Texas",
      "x": 558.8,
-     "y": 407.1
+     "y": 407.1,
+     "lat": 33.4256,
+     "lng": -94.0483
     }
    ],
    "localMiles": null,
@@ -516,7 +529,9 @@
     {
      "label": "Fort Jackson, South Carolina",
      "x": 785.8,
-     "y": 373.6
+     "y": 373.6,
+     "lat": 34.0411,
+     "lng": -80.833
     }
    ],
    "localMiles": null,
@@ -658,62 +673,86 @@
     {
      "label": "Salt Lake City, Utah",
      "x": 275.1,
-     "y": 231
+     "y": 231,
+     "lat": 40.7595,
+     "lng": -111.8882
     },
     {
      "label": "Seattle, Washington",
      "x": 153.9,
-     "y": 56
+     "y": 56,
+     "lat": 47.6036,
+     "lng": -122.3294
     },
     {
      "label": "Phoenix, Arizona",
      "x": 246.1,
-     "y": 383.4
+     "y": 383.4,
+     "lat": 33.4483,
+     "lng": -112.0758
     },
     {
      "label": "Los Angeles, California",
      "x": 143.8,
-     "y": 349.4
+     "y": 349.4,
+     "lat": 34.0535,
+     "lng": -118.245
     },
     {
      "label": "San Francisco, California",
      "x": 95.7,
-     "y": 255.2
+     "y": 255.2,
+     "lat": 37.7771,
+     "lng": -122.4196
     },
     {
      "label": "Denver, Colorado",
      "x": 381,
-     "y": 266.7
+     "y": 266.7,
+     "lat": 39.74,
+     "lng": -104.9923
     },
     {
      "label": "Washington, District of Columbia",
      "x": 830.1,
-     "y": 261
+     "y": 261,
+     "lat": 38.8904,
+     "lng": -77.032
     },
     {
      "label": "Miami, Florida",
      "x": 824.8,
-     "y": 544.2
+     "y": 544.2,
+     "lat": 25.729,
+     "lng": -80.2374
     },
     {
      "label": "Atlanta, Georgia",
      "x": 725.7,
-     "y": 388.3
+     "y": 388.3,
+     "lat": 33.7483,
+     "lng": -84.3911
     },
     {
      "label": "Chicago, Illinois",
      "x": 654.6,
-     "y": 222.4
+     "y": 222.4,
+     "lat": 41.8842,
+     "lng": -87.6324
     },
     {
      "label": "Indianapolis, Indiana",
      "x": 682.1,
-     "y": 264.8
+     "y": 264.8,
+     "lat": 39.7669,
+     "lng": -86.15
     },
     {
      "label": "New Orleans, Louisiana",
      "x": 632.4,
-     "y": 477.4
+     "y": 477.4,
+     "lat": 29.9537,
+     "lng": -90.0777
     }
    ],
    "localMiles": null,
@@ -807,7 +846,9 @@
     {
      "label": "Fort Shafter, Hawaii",
      "x": 310.1,
-     "y": 520.9
+     "y": 520.9,
+     "lat": 21.35,
+     "lng": -157.89
     }
    ],
    "localMiles": null,
@@ -853,7 +894,9 @@
     {
      "label": "Sacramento, California",
      "x": 114.9,
-     "y": 242.9
+     "y": 242.9,
+     "lat": 38.5791,
+     "lng": -121.491
     }
    ],
    "localMiles": null,
@@ -938,7 +981,9 @@
     {
      "label": "Washington, District of Columbia",
      "x": 830.1,
-     "y": 261
+     "y": 261,
+     "lat": 38.8904,
+     "lng": -77.032
     }
    ],
    "localMiles": null,
@@ -984,7 +1029,9 @@
     {
      "label": "San Diego, California",
      "x": 155.8,
-     "y": 381.2
+     "y": 381.2,
+     "lat": 32.7157,
+     "lng": -117.162
     }
    ],
    "localMiles": null,
@@ -1221,7 +1268,9 @@
     {
      "label": "Boise, Idaho",
      "x": 221.1,
-     "y": 159.3
+     "y": 159.3,
+     "lat": 43.607,
+     "lng": -116.1934
     }
    ],
    "localMiles": null,
@@ -1267,22 +1316,30 @@
     {
      "label": "Dubuque, Iowa",
      "x": 606.9,
-     "y": 212.8
+     "y": 212.8,
+     "lat": 42.4991,
+     "lng": -90.6633
     },
     {
      "label": "Muscatine, Iowa",
      "x": 602.2,
-     "y": 235.9
+     "y": 235.9,
+     "lat": 41.4221,
+     "lng": -91.0432
     },
     {
      "label": "Pleasant Valley, Iowa",
      "x": 611.7,
-     "y": 232.2
+     "y": 232.2,
+     "lat": 41.5697,
+     "lng": -90.4231
     },
     {
      "label": "Thomson, Illinois",
      "x": 616.3,
-     "y": 223.6
+     "y": 223.6,
+     "lat": 41.9611,
+     "lng": -90.0994
     }
    ],
    "localMiles": null,
@@ -1413,12 +1470,16 @@
     {
      "label": "Gaithersburg, MD",
      "x": 826,
-     "y": 256.4
+     "y": 256.4,
+     "lat": 39.1403,
+     "lng": -77.222
     },
     {
      "label": "Boulder, CO",
      "x": 377.3,
-     "y": 261.3
+     "y": 261.3,
+     "lat": 39.9807,
+     "lng": -105.2531
     }
    ],
    "localMiles": 50,
@@ -1611,32 +1672,44 @@
     {
      "label": "Cedar Rapids, Iowa",
      "x": 591.8,
-     "y": 224.6
+     "y": 224.6,
+     "lat": 41.9763,
+     "lng": -91.6738
     },
     {
      "label": "Johnston, Iowa",
      "x": 560.4,
-     "y": 232.2
+     "y": 232.2,
+     "lat": 41.6721,
+     "lng": -93.7122
     },
     {
      "label": "Knoxville, Iowa",
      "x": 570.2,
-     "y": 239.3
+     "y": 239.3,
+     "lat": 41.3203,
+     "lng": -93.0999
     },
     {
      "label": "Joliet, Illinois",
      "x": 648.2,
-     "y": 230.6
+     "y": 230.6,
+     "lat": 41.5249,
+     "lng": -88.0846
     },
     {
      "label": "Peoria, Illinois",
      "x": 626,
-     "y": 249.9
+     "y": 249.9,
+     "lat": 40.6921,
+     "lng": -89.5878
     },
     {
      "label": "Rock Island, Illinois",
      "x": 609.4,
-     "y": 233.6
+     "y": 233.6,
+     "lat": 41.5116,
+     "lng": -90.576
     }
    ],
    "localMiles": null,
@@ -1682,32 +1755,210 @@
     {
      "label": "Cedar Rapids, Iowa",
      "x": 591.8,
-     "y": 224.6
+     "y": 224.6,
+     "lat": 41.9763,
+     "lng": -91.6738
     },
     {
      "label": "Johnston, Iowa",
      "x": 560.4,
-     "y": 232.2
+     "y": 232.2,
+     "lat": 41.6721,
+     "lng": -93.7122
     },
     {
      "label": "Knoxville, Iowa",
      "x": 570.2,
-     "y": 239.3
+     "y": 239.3,
+     "lat": 41.3203,
+     "lng": -93.0999
     },
     {
      "label": "Joliet, Illinois",
      "x": 648.2,
-     "y": 230.6
+     "y": 230.6,
+     "lat": 41.5249,
+     "lng": -88.0846
     },
     {
      "label": "Peoria, Illinois",
      "x": 626,
-     "y": 249.9
+     "y": 249.9,
+     "lat": 40.6921,
+     "lng": -89.5878
     },
     {
      "label": "Rock Island, Illinois",
      "x": 609.4,
-     "y": 233.6
+     "y": 233.6,
+     "lat": 41.5116,
+     "lng": -90.576
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-06-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Full time-Summer Part time school year",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "usajobs-cedc-26-13148408-pi-s",
+   "category": "internship",
+   "title": "Student Trainee (Engineering and Architecture)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897153900",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cedar Rapids, Iowa",
+     "x": 591.8,
+     "y": 224.6,
+     "lat": 41.9763,
+     "lng": -91.6738
+    },
+    {
+     "label": "Johnston, Iowa",
+     "x": 560.4,
+     "y": 232.2,
+     "lat": 41.6721,
+     "lng": -93.7122
+    },
+    {
+     "label": "Knoxville, Iowa",
+     "x": 570.2,
+     "y": 239.3,
+     "lat": 41.3203,
+     "lng": -93.0999
+    },
+    {
+     "label": "Joliet, Illinois",
+     "x": 648.2,
+     "y": 230.6,
+     "lat": 41.5249,
+     "lng": -88.0846
+    },
+    {
+     "label": "Peoria, Illinois",
+     "x": 626,
+     "y": 249.9,
+     "lat": 40.6921,
+     "lng": -89.5878
+    },
+    {
+     "label": "Rock Island, Illinois",
+     "x": 609.4,
+     "y": 233.6,
+     "lat": 41.5116,
+     "lng": -90.576
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-06-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Full time-Summer Part time school year",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "usajobs-cedc-26-13148678-pi-s",
+   "category": "internship",
+   "title": "Student Trainee (Engineering and Architecture)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897169700",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cedar Rapids, Iowa",
+     "x": 591.8,
+     "y": 224.6,
+     "lat": 41.9763,
+     "lng": -91.6738
+    },
+    {
+     "label": "Johnston, Iowa",
+     "x": 560.4,
+     "y": 232.2,
+     "lat": 41.6721,
+     "lng": -93.7122
+    },
+    {
+     "label": "Knoxville, Iowa",
+     "x": 570.2,
+     "y": 239.3,
+     "lat": 41.3203,
+     "lng": -93.0999
+    },
+    {
+     "label": "Joliet, Illinois",
+     "x": 648.2,
+     "y": 230.6,
+     "lat": 41.5249,
+     "lng": -88.0846
+    },
+    {
+     "label": "Peoria, Illinois",
+     "x": 626,
+     "y": 249.9,
+     "lat": 40.6921,
+     "lng": -89.5878
+    },
+    {
+     "label": "Rock Island, Illinois",
+     "x": 609.4,
+     "y": 233.6,
+     "lat": 41.5116,
+     "lng": -90.576
     }
    ],
    "localMiles": null,
@@ -1753,32 +2004,44 @@
     {
      "label": "Cedar Rapids, Iowa",
      "x": 591.8,
-     "y": 224.6
+     "y": 224.6,
+     "lat": 41.9763,
+     "lng": -91.6738
     },
     {
      "label": "Johnston, Iowa",
      "x": 560.4,
-     "y": 232.2
+     "y": 232.2,
+     "lat": 41.6721,
+     "lng": -93.7122
     },
     {
      "label": "Knoxville, Iowa",
      "x": 570.2,
-     "y": 239.3
+     "y": 239.3,
+     "lat": 41.3203,
+     "lng": -93.0999
     },
     {
      "label": "Joliet, Illinois",
      "x": 648.2,
-     "y": 230.6
+     "y": 230.6,
+     "lat": 41.5249,
+     "lng": -88.0846
     },
     {
      "label": "Peoria, Illinois",
      "x": 626,
-     "y": 249.9
+     "y": 249.9,
+     "lat": 40.6921,
+     "lng": -89.5878
     },
     {
      "label": "Rock Island, Illinois",
      "x": 609.4,
-     "y": 233.6
+     "y": 233.6,
+     "lat": 41.5116,
+     "lng": -90.576
     }
    ],
    "localMiles": null,
@@ -1808,6 +2071,771 @@
     "physical science student trainee"
    ],
    "source": "usajobs",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-ai-fluency",
+   "category": "certificate",
+   "title": "AI fluency",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A beginner-friendly path into AI: how it works, generative AI, using it responsibly, and hands-on practice with AI tools. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/digital-computing/ai-fluency/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "ai",
+    "technology",
+    "computing"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-algorithmic-design",
+   "category": "certificate",
+   "title": "Algorithmic Design",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Make art with code: learn to think like a programmer and create playful designs in JavaScript with the p5.js library. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/design-innovation/algorithmic-design/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "coding",
+    "programming",
+    "javascript",
+    "design",
+    "art",
+    "computer science",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-ai-matters",
+   "category": "certificate",
+   "title": "An introduction to artificial intelligence",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A short intro to artificial intelligence: where it came from, what it can do, and its social and ethical risks. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/ai-matters/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "ai",
+    "technology",
+    "computing",
+    "ethics",
+    "education"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-an-introduction-digital-simulation-healthcare",
+   "category": "certificate",
+   "title": "An introduction to digital simulation in healthcare",
+   "org": "The Open University (OpenLearn)",
+   "summary": "See how doctors and nurses train with digital simulations before treating real patients, and why talking it through afterward matters. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/an-introduction-digital-simulation-healthcare/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "medicine",
+    "health",
+    "nursing",
+    "technology",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-an-introduction-floodplain-meadows",
+   "category": "certificate",
+   "title": "An introduction to floodplain meadows",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Discover floodplain meadows, the wildflower fields by rivers that soak up floods and store carbon, and why ecologists want to protect them. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/nature-environment/an-introduction-floodplain-meadows/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 3 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "ecology",
+    "environment",
+    "biology",
+    "nature",
+    "science"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-approaching-language-literature-and-childhood",
+   "category": "certificate",
+   "title": "Approaching language, literature and childhood",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Study children's books: what kids read, why reading matters in childhood, and how ideas about childhood shape the stories written for them. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/approaching-language-literature-and-childhood/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "literature",
+    "english",
+    "education",
+    "writing"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-banning-the-bomb-global-history-activism-against-nuclear-weapons",
+   "category": "certificate",
+   "title": "Banning the bomb: a global history of activism against nuclear weapons",
+   "org": "The Open University (OpenLearn)",
+   "summary": "The history of people around the world who have campaigned for decades to stop nuclear weapons from being used, and to get rid of them. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/history-the-arts/banning-the-bomb-global-history-activism-against-nuclear-weapons/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "history",
+    "activism",
+    "politics",
+    "peace",
+    "arts"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-becoming-ethical-researcher",
+   "category": "certificate",
+   "title": "Becoming an ethical researcher",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How to plan and run research with people fairly and safely: consent, privacy and tough ethical choices, explored through real scenarios. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/education-development/becoming-ethical-researcher/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 18 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "research",
+    "ethics",
+    "science",
+    "psychology",
+    "education"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-beginners-chinese-taster-course",
+   "category": "certificate",
+   "title": "Beginners’ Chinese: a taster course",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A first taste of Mandarin Chinese: its sounds and writing, simple greetings and introductions, and a look at Chinese culture. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/languages/beginners-chinese-taster-course/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "chinese",
+    "languages",
+    "language"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-blood-and-the-respiratory-system",
+   "category": "certificate",
+   "title": "Blood and the respiratory system",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How breathing works: how air moves in and out of your lungs, and how your blood carries oxygen around your body. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/blood-and-the-respiratory-system/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 10 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "biology",
+    "anatomy",
+    "medicine",
+    "health",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-building-confidence-using-online-forums",
+   "category": "certificate",
+   "title": "Building confidence in using online forums",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Feel nervous posting in online class discussions? Learn why forums help you learn and how to post with confidence. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/building-confidence-using-online-forums/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "study skills",
+    "online learning",
+    "education",
+    "communication"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-building-motivation-and-resilience-research",
+   "category": "certificate",
+   "title": "Building motivation and resilience in research",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Practical ways to stay motivated, handle setbacks and manage stress when a research project gets hard, plus a personal resilience plan. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/building-motivation-and-resilience-research/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "research",
+    "psychology",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-business-communication-writing-swot-analysis",
+   "category": "certificate",
+   "title": "Business communication: writing a SWOT analysis",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Step-by-step practice writing a SWOT analysis (strengths, weaknesses, opportunities, threats) and a short business report from a real company case study. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/money-business/business-communication-writing-swot-analysis/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "business",
+    "writing",
+    "marketing",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-can-tourism-be-both-responsible-and-sustainable",
+   "category": "certificate",
+   "title": "Can tourism be both responsible and sustainable?",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Look at how travel affects people and the planet, and what sustainable and responsible tourism could look like, through real case studies. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/nature-environment/can-tourism-be-both-responsible-and-sustainable/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 7 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "environment",
+    "travel",
+    "business",
+    "climate",
+    "nature",
+    "science"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-caring-adults",
+   "category": "certificate",
+   "title": "Caring for adults",
+   "org": "The Open University (OpenLearn)",
+   "summary": "For anyone who helps care for an adult, like a grandparent or family member: understand your role better and learn how to look after yourself too. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/social-care-social-work/caring-adults/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 15 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "caregiving",
+    "health",
+    "social work",
+    "nursing",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-carrying-out-research-policy-and-advocacy-work",
+   "category": "certificate",
+   "title": "Carrying out research for policy and advocacy work",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Want to change a rule or law? Learn how to research an issue and make a convincing case to the people in power. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/carrying-out-research-policy-and-advocacy-work/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "advocacy",
+    "politics",
+    "law",
+    "research",
+    "activism",
+    "social studies"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-childrens-wellbeing-and-creativity",
+   "category": "certificate",
+   "title": "Children’s wellbeing and creativity",
+   "org": "The Open University (OpenLearn)",
+   "summary": "What wellbeing means for kids and teens, and how dance, sport and art can support it, using real examples. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/childrens-wellbeing-and-creativity/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "psychology",
+    "health",
+    "education",
+    "art"
+   ],
+   "source": "curated",
    "lastVerified": "2026-12-17"
   },
   {
@@ -1855,6 +2883,186 @@
    "lastVerified": "2026-12-16"
   },
   {
+   "id": "certificate-openlearn-climate-change-and-renewable-energy",
+   "category": "certificate",
+   "title": "Climate change and renewable energy",
+   "org": "The Open University (OpenLearn)",
+   "summary": "The science of the greenhouse effect and climate change, and how solar, wind and other renewable energy can help. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/nature-environment/environmental-studies/climate-change-and-renewable-energy/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "climate",
+    "environment",
+    "energy",
+    "science",
+    "nature"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-coaching-neurodivergent-athletes",
+   "category": "certificate",
+   "title": "Coaching neurodivergent athletes",
+   "org": "The Open University (OpenLearn)",
+   "summary": "For anyone who coaches or helps with sports: learn how to support autistic, ADHD and other neurodivergent athletes so they can do their best. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/coaching-neurodivergent-athletes/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "sports",
+    "coaching",
+    "psychology",
+    "community",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-concepts-and-theories-international-relations",
+   "category": "certificate",
+   "title": "Concepts and theories in international relations",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Narrated mind maps introduce the main theories people use to explain how countries interact. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/concepts-and-theories-international-relations/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "politics",
+    "government",
+    "international relations",
+    "social studies",
+    "law"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-corporate-fraud-and-criminal-behaviour",
+   "category": "certificate",
+   "title": "Corporate fraud and criminal behaviour",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How fraud, bribery, insider trading and money laundering happen inside companies, and the laws that try to stop them. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/money-business/corporate-fraud-and-criminal-behaviour/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "business",
+    "law",
+    "criminology",
+    "finance",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "certificate-cs50",
    "category": "certificate",
    "title": "CS50: Introduction to Computer Science",
@@ -1898,6 +3106,372 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "certificate-openlearn-data-analysis-hypothesis-testing",
+   "category": "certificate",
+   "title": "Data analysis: hypothesis testing",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn how to use data to test an idea: set up a hypothesis, run a statistical test, and decide what the results really mean. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/data-analysis-hypothesis-testing/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 9 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "math",
+    "statistics",
+    "data",
+    "science",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-data-analysis-visualisations-excel",
+   "category": "certificate",
+   "title": "Data analysis: visualisations in Excel",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn to turn raw data into clear charts and graphs in Excel, and use them to make better decisions. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/data-analysis-visualisations-excel/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "excel",
+    "data",
+    "math",
+    "statistics",
+    "computing",
+    "science",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-developing-research-question-international-relations",
+   "category": "certificate",
+   "title": "Developing a research question in International Relations",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn what makes a strong research question, a key skill for any research paper or project, using examples from international relations. Taken from a master's degree course. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/developing-research-question-international-relations/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 3 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "research",
+    "politics",
+    "international relations",
+    "writing",
+    "social studies",
+    "law"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-developing-anti-racist-coaching-practice-sport",
+   "category": "certificate",
+   "title": "Developing anti-racist coaching practice in sport",
+   "org": "The Open University (OpenLearn)",
+   "summary": "For young people who coach or help out with sports teams: learn practical ways to make every player, whatever their background, feel welcome. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/developing-anti-racist-coaching-practice-sport/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "sports",
+    "coaching",
+    "leadership",
+    "community",
+    "health",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-developing-business-ideas-drone-technologies",
+   "category": "certificate",
+   "title": "Developing business ideas for drone technologies",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Explore how drones help farms and forests, and come up with your own business idea using drone technology. No drone experience needed. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/money-business/developing-business-ideas-drone-technologies/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "drones",
+    "technology",
+    "business",
+    "entrepreneurship",
+    "agriculture",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-diversity-and-inclusion-the-workplace",
+   "category": "certificate",
+   "title": "Diversity and inclusion in the workplace",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Why diversity and inclusion matter at work, the challenges involved, and how to talk about these topics with confidence. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/money-business/diversity-and-inclusion-the-workplace/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "business",
+    "careers",
+    "community",
+    "leadership",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-do-you-trust-forensic-science-the-criminal-justice-system",
+   "category": "certificate",
+   "title": "Do you trust forensic science in the criminal justice system?",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Follow a made-up crime case from the scene to the courtroom and learn how DNA and phone evidence are collected, checked and questioned. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/do-you-trust-forensic-science-the-criminal-justice-system/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "forensics",
+    "science",
+    "law",
+    "criminal justice",
+    "health",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-doping-contemporary-sports-issue-case-study",
+   "category": "certificate",
+   "title": "Doping: a contemporary sports issue case study",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Use doping in sports as a case study to learn how to weigh both sides of a debate and argue about big issues in sport. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/doping-contemporary-sports-issue-case-study/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "sports",
+    "ethics",
+    "health",
+    "debate",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "volunteer-dosomething",
@@ -1947,6 +3521,588 @@
    "lastVerified": "2026-12-16"
   },
   {
+   "id": "certificate-openlearn-electromagnetism-testing-coulombs-law",
+   "category": "certificate",
+   "title": "Electromagnetism: testing Coulomb’s law",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Physics of electric charges: learn Coulomb's law and how scientists test it with experiments. You should already know some vector math. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/electromagnetism-testing-coulombs-law/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "physics",
+    "science",
+    "math",
+    "engineering",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-engaging-postgraduate-research-education-childhood-youth",
+   "category": "certificate",
+   "title": "Engaging with postgraduate research: education, childhood & youth",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A graduate-school-style look at how researchers study education, childhood and young people, and the different approaches they can take. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/engaging-postgraduate-research-education-childhood-youth/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 10 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "research",
+    "education",
+    "psychology",
+    "teaching"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-entrepreneurship-ideas-reality",
+   "category": "certificate",
+   "title": "Entrepreneurship – from ideas to reality",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Turn a business idea into a plan: business models, funding, where to set up and whether you're ready for the risk, with advice from real founders. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/money-business/entrepreneurship-ideas-reality/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "business",
+    "entrepreneurship",
+    "money",
+    "finance"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-environment-treading-lightly-on-the-earth",
+   "category": "certificate",
+   "title": "Environment: treading lightly on the Earth",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Measure your own carbon footprint with a calculator and find out which everyday changes cut greenhouse gas emissions the most. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/nature-environment/environmental-studies/environment-treading-lightly-on-the-earth/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 15 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "environment",
+    "climate",
+    "science",
+    "nature"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-evolutionary-tree-mammals",
+   "category": "certificate",
+   "title": "Evolutionary tree of mammals",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How mammals are related: follow Darwin's ideas and use fossil and DNA evidence to find out which land animals are the closest cousins of whales. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/nature-environment/natural-history/evolutionary-tree-mammals/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "biology",
+    "evolution",
+    "animals",
+    "science",
+    "environment",
+    "nature"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-expert-evidence-and-forensic-science-the-courtroom",
+   "category": "certificate",
+   "title": "Expert evidence and forensic science in the courtroom",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How expert witnesses and forensic evidence are used in court, how judges and juries weigh experts against each other, and a real case study. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/expert-evidence-and-forensic-science-the-courtroom/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "law",
+    "forensics",
+    "science",
+    "criminal justice",
+    "social studies",
+    "politics"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-exploring-career-mentoring-and-coaching",
+   "category": "certificate",
+   "title": "Exploring career mentoring and coaching",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How career mentors and coaches help people grow, whether you want to find a mentor or become one yourself. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/money-business/exploring-career-mentoring-and-coaching/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "careers",
+    "mentoring",
+    "leadership",
+    "business",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-exploring-cells-digital-fluorescence-microscopy",
+   "category": "certificate",
+   "title": "Exploring cells with digital fluorescence microscopy",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn how fluorescence microscopes make cell parts glow, then use a digital microscope to explore real samples yourself. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/exploring-cells-digital-fluorescence-microscopy/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "biology",
+    "science",
+    "medicine",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-exploring-criminology-problem-solving-courts",
+   "category": "certificate",
+   "title": "Exploring criminology: problem-solving courts",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A short intro to criminology through problem-solving courts, which try to fix the causes of crime, like addiction, instead of only punishing it. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/exploring-criminology-problem-solving-courts/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 3 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "criminology",
+    "law",
+    "criminal justice",
+    "social studies",
+    "politics"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-exploring-critical-social-work-practice",
+   "category": "certificate",
+   "title": "Exploring critical social work practice",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Practice critical thinking for social work through real-life scenarios, including how to make fair, ethical decisions under uncertainty. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/exploring-critical-social-work-practice/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "social work",
+    "psychology",
+    "community",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-exploring-ovids-big-ideas",
+   "category": "certificate",
+   "title": "Exploring Ovid’s big ideas",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Read the Roman poet Ovid and explore his big questions, like what makes a human human, which still matter today. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/history-the-arts/exploring-ovids-big-ideas/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "history",
+    "literature",
+    "english",
+    "writing",
+    "arts"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-extreme-endurance-performances---who-what-and-why",
+   "category": "certificate",
+   "title": "Extreme endurance performances – who, what and why?",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Why do people run ultramarathons? Explore the body's limits and the psychology of extreme endurance sports. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/sport-fitness/extreme-endurance-performances---who-what-and-why/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "sports",
+    "fitness",
+    "biology",
+    "psychology",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-financial-statement-analysis-and-interpretation",
+   "category": "certificate",
+   "title": "Financial statement analysis and interpretation",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn to read a company's financial statements and judge how healthy it is using tools like ratio analysis. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/money-business/financial-statement-analysis-and-interpretation/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "accounting",
+    "finance",
+    "business",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "certificate-freecodecamp",
    "category": "certificate",
    "title": "freeCodeCamp certifications",
@@ -1992,6 +4148,98 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "certificate-openlearn-fundamentals-cost-accounting-and-environmental-management-accounting",
+   "category": "certificate",
+   "title": "Fundamentals of cost accounting and environmental management accounting",
+   "org": "The Open University (OpenLearn)",
+   "summary": "The basics of cost accounting, plus how businesses track environmental costs to make greener decisions. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/money-business/fundamentals-cost-accounting-and-environmental-management-accounting/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "accounting",
+    "business",
+    "finance",
+    "environment",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-getting-started-jamovi",
+   "category": "certificate",
+   "title": "Getting started with Jamovi",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Hands-on intro to Jamovi, a free statistics program: enter data, make charts, and run basic tests like correlations and t-tests. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/getting-started-jamovi/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "math",
+    "statistics",
+    "data",
+    "research",
+    "science",
+    "health",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "microsoft-learn-github-foundations",
@@ -2177,12 +4425,16 @@
     {
      "label": "San Francisco, CA",
      "x": 95.8,
-     "y": 255.4
+     "y": 255.4,
+     "lat": 37.77,
+     "lng": -122.41
     },
     {
      "label": "Seattle, WA",
      "x": 153.9,
-     "y": 55.8
+     "y": 55.8,
+     "lat": 47.6114,
+     "lng": -122.3305
     }
    ],
    "localMiles": 50,
@@ -2213,6 +4465,849 @@
     "engineering"
    ],
    "source": "greenhouse",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-how-do-children-learn-language",
+   "category": "certificate",
+   "title": "How do children learn language?",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Follow how babies go from babbling to full conversations, and what psychology and brain science say about how kids learn words and grammar. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/education-development/how-do-children-learn-language/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "psychology",
+    "language",
+    "education",
+    "teaching"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-how-places-affect-well-being",
+   "category": "certificate",
+   "title": "How places affect well-being",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How neighborhoods, buildings and nature affect how people feel, and how good design can improve wellbeing. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/how-places-affect-well-being/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "psychology",
+    "architecture",
+    "health",
+    "design"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-human-resource-management-and-edi",
+   "category": "certificate",
+   "title": "Human Resource Management and EDI",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A short look at how HR (human resources) teams build fair, diverse and inclusive workplaces, and why it matters. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/money-business/human-resource-management-and-edi/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 2 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "business",
+    "human resources",
+    "careers",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introducing-ageing",
+   "category": "certificate",
+   "title": "Introducing ageing",
+   "org": "The Open University (OpenLearn)",
+   "summary": "People are living longer than ever. Is that a problem? Explore key ideas about growing older and how society thinks about age. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/introducing-ageing/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 11 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "health",
+    "social studies",
+    "psychology",
+    "aging"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introducing-international-relations",
+   "category": "certificate",
+   "title": "Introducing International Relations",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A beginner's guide to international relations: how countries, organizations and people shape world events like wars, trade and climate deals. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/introducing-international-relations/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "politics",
+    "government",
+    "international relations",
+    "history",
+    "social studies",
+    "law"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introducing-public-health",
+   "category": "certificate",
+   "title": "Introducing public health",
+   "org": "The Open University (OpenLearn)",
+   "summary": "An overview of public health: what keeps whole populations healthy, why health differs between groups, and how health promotion works. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/introducing-public-health/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "health",
+    "medicine",
+    "public health",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introducing-the-psychology-our-relationships-fictional-villains",
+   "category": "certificate",
+   "title": "Introducing the psychology of our relationships with fictional villains",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Why do we love to hate fictional villains? Explore the psychology behind it, with insights from well-known crime writers on how they create bad guys. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/introducing-the-psychology-our-relationships-fictional-villains/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "psychology",
+    "writing",
+    "literature",
+    "creative writing",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introducing-union-black",
+   "category": "certificate",
+   "title": "Introducing Union Black",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn Black British history and experiences that often go untaught, and build confidence to make your school or community more inclusive. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/introducing-union-black/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 3 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "history",
+    "social studies",
+    "community",
+    "leadership",
+    "education"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introduction-cyber-security-stay-safe-online",
+   "category": "certificate",
+   "title": "Introduction to cyber security: stay safe online",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn how to protect yourself online: spot threats like malware and phishing, and understand passwords, encryption and network security. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/digital-computing/introduction-cyber-security-stay-safe-online/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "cybersecurity",
+    "computing",
+    "technology",
+    "computer science"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introduction-music-theory-2-pitch-and-notation",
+   "category": "certificate",
+   "title": "Introduction to music theory 2: pitch and notation",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn to read and write musical notes on a staff, using folk, pop and classical music from around the world. Part 2 of a music theory series. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/history-the-arts/introduction-music-theory-2-pitch-and-notation/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "music",
+    "music theory",
+    "arts",
+    "history"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introduction-planetary-protection",
+   "category": "certificate",
+   "title": "Introduction to Planetary Protection",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Why space missions must not carry Earth germs to other planets (or bring alien ones back), and how scientists prevent it. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-planetary-protection/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "space",
+    "astronomy",
+    "science",
+    "engineering",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introduction-quantum-computing",
+   "category": "certificate",
+   "title": "Introduction to quantum computing",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How quantum computers work, what makes them different from normal computers, and the problems they could one day solve. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/introduction-quantum-computing/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "quantum computing",
+    "physics",
+    "computer science",
+    "technology",
+    "math",
+    "science"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-introduction-spanish",
+   "category": "certificate",
+   "title": "Introduction to Spanish",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Beginner Spanish: talk about jobs and your working day, name different professions, and say how you get to work. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/languages/introduction-spanish/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "spanish",
+    "languages",
+    "language"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-language-professional-life",
+   "category": "certificate",
+   "title": "Language in professional life",
+   "org": "The Open University (OpenLearn)",
+   "summary": "See how English is used at work in branding, health care, speech therapy and more, and practice analyzing real workplace language. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/languages/language-professional-life/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "english",
+    "language",
+    "writing",
+    "business",
+    "languages"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-leadership-challenges-turbulent-times",
+   "category": "certificate",
+   "title": "Leadership challenges in turbulent times",
+   "org": "The Open University (OpenLearn)",
+   "summary": "What good leadership looks like when things are uncertain, the challenges leaders face, and how teamwork helps. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/money-business/leadership-challenges-turbulent-times/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "leadership",
+    "business",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-machine-translation-language-learning-and-teaching",
+   "category": "certificate",
+   "title": "Machine translation in language learning and teaching",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Use free tools like Google Translate and DeepL the smart way to help you learn a new language, without cheating. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/languages/machine-translation-language-learning-and-teaching/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "languages",
+    "language",
+    "ai",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-making-social-media-work-higher-education",
+   "category": "certificate",
+   "title": "Making social media work in Higher Education",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Get ready for college: how to use social media to connect with classmates and build a network, and the common mistakes to avoid. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/making-social-media-work-higher-education/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "social media",
+    "college",
+    "study skills",
+    "education"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-marketing-communications-the-digital-age",
+   "category": "certificate",
+   "title": "Marketing communications in the digital age",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How brands get their message out online and on social media, and what makes an ad or post persuasive. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/money-business/marketing/marketing-communications-the-digital-age/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "marketing",
+    "business",
+    "social media",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-mental-health-society",
+   "category": "certificate",
+   "title": "Mental health in society",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Explore mental health from different angles: people's own experiences, how society and surroundings affect it, and different ways of understanding it. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/mental-health-society/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "mental health",
+    "psychology",
+    "health",
+    "social studies"
+   ],
+   "source": "curated",
    "lastVerified": "2026-12-17"
   },
   {
@@ -2566,6 +5661,273 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "certificate-openlearn-midlife-mot-wealth-work-and-wellbeing",
+   "category": "certificate",
+   "title": "Midlife MOT: wealth, work and wellbeing",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A check-up for adults in midlife (about 40 to 60) on money, work and health, with practical steps to plan the years ahead. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/midlife-mot-wealth-work-and-wellbeing/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    13
+   ],
+   "outOnly": "not-in-school",
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "money",
+    "personal finance",
+    "health",
+    "careers"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-pluralism-economics-inequalities-innovation-environment",
+   "category": "certificate",
+   "title": "Pluralism in Economics: inequalities, innovation, environment",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Economics from many angles: compare mainstream and alternative schools of thought on inequality, innovation and the environment. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/pluralism-economics-inequalities-innovation-environment/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 15 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "economics",
+    "money",
+    "politics",
+    "environment",
+    "social studies",
+    "law"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-practising-systems-thinking-practice-stip",
+   "category": "certificate",
+   "title": "Practising systems thinking in practice (STiP)",
+   "org": "The Open University (OpenLearn)",
+   "summary": "An intro to systems thinking: tools for understanding messy, connected problems and working on them in practice. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/practising-systems-thinking-practice-stip/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 10 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "systems thinking",
+    "engineering",
+    "problem solving",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-principles-and-practices-peace-education",
+   "category": "certificate",
+   "title": "Principles and practices of peace education",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How classrooms can build peace: ways teachers and student leaders can help young people handle conflict and get along. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/principles-and-practices-peace-education/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "education",
+    "teaching",
+    "peace",
+    "community",
+    "leadership"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-promoting-the-effective-management-childrens-pain---part-2",
+   "category": "certificate",
+   "title": "Promoting the effective management of children’s pain – part 2",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How hospital teams can manage children's pain better by including parents and carers. Part 2 of a two-course series, useful if you're thinking about nursing or medicine. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/promoting-the-effective-management-childrens-pain---part-2/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "nursing",
+    "medicine",
+    "health",
+    "child care",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-psychology-around-the-world",
+   "category": "certificate",
+   "title": "Psychology around the world",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Do people think differently depending on where they grow up? Explore how culture shapes the way we see ourselves and others. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/psychology-around-the-world/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "psychology",
+    "culture",
+    "social studies",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "volunteer-smithsonian-transcription",
    "category": "volunteer",
    "title": "Smithsonian Digital Volunteer",
@@ -2609,6 +5971,1133 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "certificate-openlearn-social-psychology-sense-making-crises",
+   "category": "certificate",
+   "title": "Social psychology: sense-making in crises",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Explore how people make sense of the world in times of crisis, using the idea of 'frames' from social psychology. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/social-psychology-sense-making-crises/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "psychology",
+    "social studies",
+    "politics",
+    "law"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-sporting-women-the-media",
+   "category": "certificate",
+   "title": "Sporting women in the media",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How TV, news and the internet cover women's sports compared with men's, and how that coverage shapes what people think. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/sporting-women-the-media/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 8 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "sports",
+    "media",
+    "journalism",
+    "social studies",
+    "health",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-start-writing-fiction",
+   "category": "certificate",
+   "title": "Start writing fiction",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Start writing your own stories: learn how authors build characters and settings and try out different fiction genres. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/history-the-arts/creative-writing/start-writing-fiction/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "writing",
+    "creative writing",
+    "english",
+    "art",
+    "history",
+    "arts"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-studying-mammals-plant-predators",
+   "category": "certificate",
+   "title": "Studying mammals: Plant predators",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Find out how plant-eating mammals, from tiny deer to elephants, digest leaves, and how plants fight back against being eaten. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/nature-environment/natural-history/studying-mammals-plant-predators/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 10 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "biology",
+    "animals",
+    "science",
+    "nature",
+    "environment"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-supporting-adult-learners-positive-mental-health",
+   "category": "certificate",
+   "title": "Supporting adult learners’ positive mental health",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Written for teachers of adults, but open to anyone: how mental health affects learning and practical ways to support students who are struggling. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/education-development/supporting-adult-learners-positive-mental-health/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "mental health",
+    "psychology",
+    "teaching",
+    "education"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-supporting-babies-and-toddlers",
+   "category": "certificate",
+   "title": "Supporting babies and toddlers",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How babies and toddlers grow and learn in their first two years, and how childcare workers can support them. Great if you babysit or want to work with kids. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/early-years/supporting-babies-and-toddlers/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "child care",
+    "education",
+    "teaching",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-supporting-childrens-learning-primary-education-today",
+   "category": "certificate",
+   "title": "Supporting children’s learning in primary education today",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How young kids learn in elementary school and how teachers and helpers support them. A good start if you tutor or want to become a teacher. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/supporting-childrens-learning-primary-education-today/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "teaching",
+    "education",
+    "tutoring",
+    "child care"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-supporting-university-students-mental-health-condition",
+   "category": "certificate",
+   "title": "Supporting university students with a mental health condition",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Written for college staff, but useful for anyone interested in psychology or teaching: how schools can support students' mental health. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/supporting-university-students-mental-health-condition/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 2 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "psychology",
+    "mental health",
+    "education",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-sustainable-chemistry",
+   "category": "certificate",
+   "title": "Sustainable chemistry",
+   "org": "The Open University (OpenLearn)",
+   "summary": "See how chemists help the planet: green chemistry, recycling rare elements from old phones, and working out a reaction's atom economy. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/sustainable-chemistry/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "chemistry",
+    "science",
+    "environment",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-the-formation-exoplanets",
+   "category": "certificate",
+   "title": "The formation of exoplanets",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How planets form around other stars, and why some, like 'hot Jupiters' and 'super-Earths', are so different from the planets in our solar system. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/the-formation-exoplanets/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "astronomy",
+    "space",
+    "physics",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-the-gut-microbiome-balancing-the-body",
+   "category": "certificate",
+   "title": "The gut microbiome: balancing the body",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Meet the trillions of microbes living in your gut and learn how they affect digestion, the immune system and even your mood. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/the-gut-microbiome-balancing-the-body/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "biology",
+    "health",
+    "medicine",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-the-metagenomics-revolution-introduction",
+   "category": "certificate",
+   "title": "The metagenomics revolution: an introduction",
+   "org": "The Open University (OpenLearn)",
+   "summary": "An intro to metagenomics: reading DNA straight from soil, water or body samples to study microbes, diagnose disease and protect wildlife. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/the-metagenomics-revolution-introduction/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "biology",
+    "genetics",
+    "science",
+    "medicine",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-training-speed-and-power-sport-and-fitness",
+   "category": "certificate",
+   "title": "Training for speed and power in sport and fitness",
+   "org": "The Open University (OpenLearn)",
+   "summary": "The science of getting faster and more powerful in sport, and the training methods coaches use to build speed and power. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/training-speed-and-power-sport-and-fitness/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "sports",
+    "fitness",
+    "biology",
+    "health",
+    "psychology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-transport-and-sustainability",
+   "category": "certificate",
+   "title": "Transport and Sustainability",
+   "org": "The Open University (OpenLearn)",
+   "summary": "How cars, planes and public transport affect the planet, and how new technology and changes in how we travel can cut their impact. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/transport-and-sustainability/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "environment",
+    "engineering",
+    "technology",
+    "climate",
+    "science",
+    "math"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-understanding-dyslexia",
+   "category": "certificate",
+   "title": "Understanding dyslexia",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn what dyslexia is, the challenges and strengths that come with it, and how to support people with dyslexia at school and work. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/understanding-dyslexia/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "psychology",
+    "education",
+    "health",
+    "neurodiversity",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-understanding-systems-thinking-practice-stip",
+   "category": "certificate",
+   "title": "Understanding systems thinking in practice (STiP)",
+   "org": "The Open University (OpenLearn)",
+   "summary": "What systems thinking is and why it helps with big, tangled problems like the environment and the economy, where fixing one part affects the rest. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/understanding-systems-thinking-practice-stip/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 16 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "systems thinking",
+    "environment",
+    "engineering",
+    "problem solving",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-unlocking-innovation-using-creative-methods-research",
+   "category": "certificate",
+   "title": "Unlocking innovation: using creative methods in research",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn how researchers use art, storytelling, poetry and movement to study people's experiences, and try these creative methods yourself. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/health-sports-psychology/unlocking-innovation-using-creative-methods-research/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 12 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "research",
+    "art",
+    "writing",
+    "psychology",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-unsolved-problems-cosmology",
+   "category": "certificate",
+   "title": "Unsolved problems in cosmology",
+   "org": "The Open University (OpenLearn)",
+   "summary": "The biggest open questions about the universe, like dark matter and dark energy, and what scientists know and don't know yet. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/unsolved-problems-cosmology/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "astronomy",
+    "space",
+    "physics",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-using-turnitin-effectively-building-integrity-your-writing",
+   "category": "certificate",
+   "title": "Using Turnitin effectively: building integrity into your writing",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Learn what academic integrity means and how to use Turnitin reports to improve your own writing and avoid plagiarism. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/education-development/using-turnitin-effectively-building-integrity-your-writing/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 4 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "writing",
+    "study skills",
+    "english",
+    "education"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-what-can-philosophy-tell-us-about-race",
+   "category": "certificate",
+   "title": "What can philosophy tell us about race?",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Use philosophy to ask hard questions about race: what it is, where the idea came from, and how it shapes people's lives and identities. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/history-the-arts/what-can-philosophy-tell-us-about-race/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 9 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "philosophy",
+    "history",
+    "social studies",
+    "arts"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-white-dwarfs-and-neutron-stars",
+   "category": "certificate",
+   "title": "White dwarfs and neutron stars",
+   "org": "The Open University (OpenLearn)",
+   "summary": "What happens when stars die: how they collapse into white dwarfs and neutron stars, and the physics of these strange objects. Level 3: Advanced, written at a university level. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/science-maths-technology/white-dwarfs-and-neutron-stars/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "astronomy",
+    "space",
+    "physics",
+    "science",
+    "math",
+    "technology"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-who-gets-be-human-religion-colonial-histories-and-indigenous-resista",
+   "category": "certificate",
+   "title": "Who gets to be a human? Religion in colonial histories and Indigenous resistance",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Explore how ideas about religion were used to justify colonization, and how Indigenous communities have resisted. Level 2: Intermediate, a step up from beginner. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/history-the-arts/who-gets-be-human-religion-colonial-histories-and-indigenous-resistance/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "history",
+    "religion",
+    "social studies",
+    "arts"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-women-transforming-classical-music",
+   "category": "certificate",
+   "title": "Women transforming classical music",
+   "org": "The Open University (OpenLearn)",
+   "summary": "For musicians: discover music by women composers and how to add more of it to what you and your orchestra, band or choir play. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/history-the-arts/women-transforming-classical-music/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 6 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "music",
+    "classical music",
+    "history",
+    "arts"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-working-teams",
+   "category": "certificate",
+   "title": "Working in teams",
+   "org": "The Open University (OpenLearn)",
+   "summary": "Build the teamwork skills employers ask for, and learn how to describe your team experience in job applications. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation and an Open University digital badge.",
+   "url": "https://www.open.edu/openlearn/money-business/working-teams/content-section-overview",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 24 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "teamwork",
+    "careers",
+    "business",
+    "leadership",
+    "money"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-openlearn-you-and-your-world-introducing-the-social-sciences",
+   "category": "certificate",
+   "title": "You and your world: Introducing the social sciences",
+   "org": "The Open University (OpenLearn)",
+   "summary": "A first taste of the social sciences: think about your place in society and build critical thinking and problem-solving skills. Level 1: Introductory, made for beginners. Finish it to get a free Statement of Participation.",
+   "url": "https://www.open.edu/openlearn/society-politics-law/you-and-your-world-introducing-the-social-sciences/content-section-0",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free OpenLearn account to track your progress and get the Statement of Participation. The Open University is in the UK, so some courses use UK examples.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "online course",
+    "openlearn",
+    "social studies",
+    "psychology",
+    "politics",
+    "law"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
   }
  ]
 }
