@@ -20,9 +20,12 @@ import { CATEGORIES } from '../src/config.js';
 import { usProjection } from './lib/us-projection.mjs';
 import usajobs from './sources/usajobs.mjs';
 import microsoftLearn from './sources/microsoft-learn.mjs';
+import openLearn from './sources/openlearn.mjs';
+import greenhouse from './sources/greenhouse.mjs';
+import codeforces from './sources/codeforces.mjs';
 import { careerOneStop, volunteerMatch } from './sources/pending.mjs';
 
-const FEEDS = [usajobs, careerOneStop, volunteerMatch, microsoftLearn];
+const FEEDS = [usajobs, careerOneStop, volunteerMatch, microsoftLearn, openLearn, greenhouse, codeforces];
 const FORMATS = new Set(['remote', 'in-person', 'hybrid']);
 const REACH = new Set(['national', 'local']);
 const root = (p) => new URL(`../${p}`, import.meta.url);
