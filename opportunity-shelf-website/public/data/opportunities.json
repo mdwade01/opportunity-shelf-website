@@ -1,22 +1,30 @@
 {
- "generatedAt": "2026-12-16T17:21:15.162Z",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-17T13:22:43.312Z",
+ "today": "2026-12-17",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
    "id": "curated",
    "name": "Checked by Opportunity Shelf",
    "url": null,
-   "count": 14
+   "count": 17
   },
   {
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
    "count": 19
+  },
+  {
+   "id": "microsoft-learn",
+   "name": "Microsoft Learn",
+   "url": "https://learn.microsoft.com/credentials/",
+   "count": 9
   }
  ],
- "warnings": [],
+ "warnings": [
+  "curated/camp-mites-summer-2027: couldn't open https://mites.mit.edu/discover-mites/mites-summer (TimeoutError)"
+ ],
  "listings": [
   {
    "id": "usajobs-cedc-26-13118342-pi",
@@ -62,7 +70,7 @@
     "general student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-cedc-26-13118129-pi",
@@ -108,7 +116,7 @@
     "general student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-cedc-26-13118283-pi",
@@ -154,7 +162,7 @@
     "general student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-cahq-27-13120585-de-jmb",
@@ -200,7 +208,7 @@
     "miscellaneous general services and support work"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-char-27-13131754-pi",
@@ -246,7 +254,7 @@
     "engineering and architecture student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-char-27-13110975-pi",
@@ -292,7 +300,7 @@
     "engineering and architecture student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-char-27-13130636-pi",
@@ -338,7 +346,7 @@
     "engineering and architecture student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-char-27-13130949-pi",
@@ -384,7 +392,7 @@
     "engineering and architecture student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-char-27-13131108-pi",
@@ -430,7 +438,7 @@
     "social science student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-cbup-27-13135916-de-jmb",
@@ -531,7 +539,7 @@
     "business and industry student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-char-27-13137269-pi",
@@ -577,7 +585,7 @@
     "information and arts student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-char-27-13138251-pi",
@@ -623,7 +631,7 @@
     "information and arts student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "scholarship-courage-to-grow",
@@ -708,7 +716,7 @@
     "general student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-27-sdca-13129663-pp",
@@ -754,7 +762,7 @@
     "administration and office support student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "scholarship-scholastic-art-writing-2027",
@@ -895,7 +903,7 @@
     "general student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-cedc-26-13127128-pi",
@@ -956,7 +964,7 @@
     "general student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "internship-nih-sip-2027",
@@ -1310,7 +1318,7 @@
     "administration and office support student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-cedc-26-13128360-pi-s",
@@ -1381,7 +1389,7 @@
     "engineering and architecture student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "usajobs-cedc-26-1310254-pi-s",
@@ -1452,7 +1460,7 @@
     "physical science student trainee"
    ],
    "source": "usajobs",
-   "lastVerified": "2026-12-16"
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "certificate-cisco-netacad",
@@ -1636,6 +1644,526 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "microsoft-learn-github-foundations",
+   "category": "certificate",
+   "title": "GitHub Foundations",
+   "org": "Microsoft",
+   "summary": "Learn Git and GitHub, the tools programmers use to save and share code and work on projects together.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/github-foundations/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "The training is free on Microsoft Learn with a Microsoft account. Getting certified means passing a paid exam; Microsoft lists student exam discounts on its site.",
+   "cost": "Free training; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "coding",
+    "programming",
+    "git",
+    "technology",
+    "computer science"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-google-ai-essentials",
+   "category": "certificate",
+   "title": "Google AI Essentials",
+   "org": "Google",
+   "summary": "A short self-paced course from Google on using AI tools like Gemini well: writing good prompts, checking answers and using AI responsibly. Finish it to earn a certificate.",
+   "url": "https://grow.google/ai-essentials/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "No experience needed. The course runs on Coursera, so you may need a parent to help set up the account and payment.",
+   "cost": "Paid through Coursera (the page has the current price)",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, under 5 hours",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "ai",
+    "technology",
+    "computer science",
+    "writing"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-google-career-certificates",
+   "category": "certificate",
+   "title": "Google Career Certificates",
+   "org": "Google",
+   "summary": "Job-training programs from Google in fields like cybersecurity, data analytics, IT support and UX design. No experience needed, and many people finish in three to six months.",
+   "url": "https://grow.google/certificates/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11,
+    12,
+    13
+   ],
+   "eligibility": "No experience needed. The programs run on Coursera, so you may need a parent to help set up the account and payment.",
+   "cost": "$49 a month on Coursera after a 7-day free trial (U.S. and Canada)",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced, about 3 to 6 months",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "cybersecurity",
+    "data",
+    "it",
+    "design",
+    "technology",
+    "business",
+    "project management"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "certificate-google-skills",
+   "category": "certificate",
+   "title": "Google Skills",
+   "org": "Google",
+   "summary": "Google's learning site for AI and Google Cloud, with hands-on labs. Finish a certificate path or a set of courses to earn a shareable badge.",
+   "url": "https://www.skills.google/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Many labs run on Google Cloud, which is built for adults. If you're under 18, ask a parent to help you sign up.",
+   "cost": "Many courses free; some labs and the official certification exams cost money",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "ai",
+    "cloud",
+    "technology",
+    "computer science",
+    "coding"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "microsoft-learn-azure-ai-fundamentals",
+   "category": "certificate",
+   "title": "Microsoft Certified: Azure AI Fundamentals",
+   "org": "Microsoft",
+   "summary": "Learn the basics of artificial intelligence and machine learning, and what Azure AI tools can do. No coding needed for the AI-900 exam.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "The training is free on Microsoft Learn with a Microsoft account. Getting certified means passing a paid exam; Microsoft lists student exam discounts on its site.",
+   "cost": "Free training; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "ai",
+    "machine learning",
+    "technology",
+    "computer science"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "microsoft-learn-azure-data-fundamentals",
+   "category": "certificate",
+   "title": "Microsoft Certified: Azure Data Fundamentals",
+   "org": "Microsoft",
+   "summary": "Learn how databases and data analytics work, from tables to dashboards, and prove it with the DP-900 exam.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "The training is free on Microsoft Learn with a Microsoft account. Getting certified means passing a paid exam; Microsoft lists student exam discounts on its site.",
+   "cost": "Free training; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "data",
+    "databases",
+    "technology",
+    "math"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "microsoft-learn-azure-fundamentals",
+   "category": "certificate",
+   "title": "Microsoft Certified: Azure Fundamentals",
+   "org": "Microsoft",
+   "summary": "Learn what cloud computing is and how Microsoft Azure works, then take the AZ-900 exam. A common first step toward IT and cloud jobs.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "The training is free on Microsoft Learn with a Microsoft account. Getting certified means passing a paid exam; Microsoft lists student exam discounts on its site.",
+   "cost": "Free training; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "cloud",
+    "it",
+    "technology",
+    "computer science"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "microsoft-learn-power-platform-fundamentals",
+   "category": "certificate",
+   "title": "Microsoft Certified: Power Platform Fundamentals",
+   "org": "Microsoft",
+   "summary": "Build simple apps, automations and dashboards without much code using Microsoft Power Platform, then take the PL-900 exam.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "The training is free on Microsoft Learn with a Microsoft account. Getting certified means passing a paid exam; Microsoft lists student exam discounts on its site.",
+   "cost": "Free training; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "apps",
+    "no-code",
+    "business",
+    "technology"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "microsoft-learn-security-compliance-and-identity-fundamentals",
+   "category": "certificate",
+   "title": "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
+   "org": "Microsoft",
+   "summary": "Learn how companies keep accounts and data safe: passwords, sign-in, threats and privacy rules. Ends with the SC-900 exam.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "The training is free on Microsoft Learn with a Microsoft account. Getting certified means passing a paid exam; Microsoft lists student exam discounts on its site.",
+   "cost": "Free training; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "cybersecurity",
+    "it",
+    "technology",
+    "privacy"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "microsoft-learn-mos-excel-associate-m365-apps",
+   "category": "certificate",
+   "title": "Microsoft Office Specialist: Excel Associate (Microsoft 365 Apps)",
+   "org": "Microsoft",
+   "summary": "Show you can organize data in Microsoft Excel with formulas, charts and tables. Useful for school projects and almost any job.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Exams are given through Certiport, often at schools and testing centers. Ask your school if it offers them.",
+   "cost": "Free practice; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "microsoft office",
+    "excel",
+    "spreadsheets",
+    "math",
+    "business",
+    "data"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "microsoft-learn-mos-powerpoint-associate-365-apps",
+   "category": "certificate",
+   "title": "Microsoft Office Specialist: PowerPoint Associate (Microsoft 365 Apps)",
+   "org": "Microsoft",
+   "summary": "Show you can make clear, good-looking presentations in Microsoft PowerPoint with slides, media and transitions.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-powerpoint-associate-m365-apps/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Exams are given through Certiport, often at schools and testing centers. Ask your school if it offers them.",
+   "cost": "Free practice; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "microsoft office",
+    "powerpoint",
+    "presentations",
+    "design",
+    "business"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "microsoft-learn-mos-word-associate-m365-apps",
+   "category": "certificate",
+   "title": "Microsoft Office Specialist: Word Associate (Microsoft 365 Apps)",
+   "org": "Microsoft",
+   "summary": "Show you can build polished documents in Microsoft Word: formatting, tables, references and more.",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-word-associate-m365-apps/?WT.mc_id=api_CatalogApi",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Exams are given through Certiport, often at schools and testing centers. Ask your school if it offers them.",
+   "cost": "Free practice; the exam has a fee",
+   "free": false,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "microsoft",
+    "microsoft office",
+    "word",
+    "writing",
+    "business"
+   ],
+   "source": "microsoft-learn",
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "volunteer-smithsonian-transcription",
