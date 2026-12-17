@@ -25,12 +25,3 @@ export const volunteerMatch = {
   // Their terms ask for a "Powered by VolunteerMatch" credit on every listing: the shelf shows it from `source`.
   fetch: notYet('VolunteerMatch'),
 };
-
-export const microsoftLearn = {
-  id: 'microsoft-learn',
-  name: 'Microsoft Learn',
-  url: 'https://learn.microsoft.com/',
-  ready: (env) => Boolean(env.MS_LEARN_CLIENT_ID && env.MS_LEARN_CLIENT_SECRET && env.MS_LEARN_TENANT_ID),
-  needs: 'MS_LEARN_CLIENT_ID, MS_LEARN_CLIENT_SECRET and MS_LEARN_TENANT_ID',
-  fetch: notYet('Microsoft Learn'),
-};
