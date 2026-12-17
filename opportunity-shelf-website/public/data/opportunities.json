@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T16:39:21.770Z",
+ "generatedAt": "2026-12-17T18:42:47.278Z",
  "today": "2026-12-17",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -13,16 +13,30 @@
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 18
+   "count": 19
   },
   {
    "id": "microsoft-learn",
    "name": "Microsoft Learn",
    "url": "https://learn.microsoft.com/credentials/",
    "count": 9
+  },
+  {
+   "id": "greenhouse",
+   "name": "Employer job boards on Greenhouse",
+   "url": "https://www.greenhouse.com/",
+   "count": 1
+  },
+  {
+   "id": "codeforces",
+   "name": "Codeforces",
+   "url": "https://codeforces.com/",
+   "count": 7
   }
  ],
- "warnings": [],
+ "warnings": [
+  "OpenLearn (The Open University): OpenLearn answered 403"
+ ],
  "listings": [
   {
    "id": "usajobs-cedc-26-13118342-pi",
@@ -206,6 +220,102 @@
     "miscellaneous general services and support work"
    ],
    "source": "usajobs",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "codeforces-2303",
+   "category": "competition",
+   "title": "Codeforces Round 1142 (Div. 2)",
+   "org": "Codeforces",
+   "summary": "An online programming contest for students who have practiced a few contests already. You get 3 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
+   "url": "https://codeforces.com/contests/2303",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Starts Tue, Dec 22, 9:35 AM Eastern. Register before then.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Tue, Dec 22, 9:35 AM ET, 3 hours",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "math",
+    "competition",
+    "technology"
+   ],
+   "source": "codeforces",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "codeforces-2304",
+   "category": "competition",
+   "title": "Codeforces Round 1142 (Div. 3)",
+   "org": "Codeforces",
+   "summary": "A beginner-friendly online programming contest. You get 3 hours to solve as many problems as you can, in Python, C++, Java or another language, and you get a rating after your first contest.",
+   "url": "https://codeforces.com/contests/2304",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Starts Tue, Dec 22, 9:35 AM Eastern. Register before then.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Tue, Dec 22, 9:35 AM ET, 3 hours",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "math",
+    "competition",
+    "technology"
+   ],
+   "source": "codeforces",
    "lastVerified": "2026-12-17"
   },
   {
@@ -439,6 +549,102 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "codeforces-2305",
+   "category": "competition",
+   "title": "Codeforces Round 1143 (Div. 3)",
+   "org": "Codeforces",
+   "summary": "A beginner-friendly online programming contest. You get 2.5 hours to solve as many problems as you can, in Python, C++, Java or another language, and you get a rating after your first contest.",
+   "url": "https://codeforces.com/contests/2305",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-24",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Starts Thu, Dec 24, 9:35 AM Eastern. Register before then.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Thu, Dec 24, 9:35 AM ET, 2.5 hours",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "math",
+    "competition",
+    "technology"
+   ],
+   "source": "codeforces",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "codeforces-2300",
+   "category": "competition",
+   "title": "Codeforces Round 1144 (Div. 2)",
+   "org": "Codeforces",
+   "summary": "An online programming contest for students who have practiced a few contests already. You get 2 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
+   "url": "https://codeforces.com/contests/2300",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-26",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Starts Sat, Dec 26, 9:35 AM Eastern. Register before then.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Sat, Dec 26, 9:35 AM ET, 2 hours",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "math",
+    "competition",
+    "technology"
+   ],
+   "source": "codeforces",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "usajobs-cbup-27-13135916-de-jmb",
    "category": "internship",
    "title": "Student Trainee (Realty)",
@@ -537,6 +743,54 @@
     "business and industry student trainee"
    ],
    "source": "usajobs",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "codeforces-2301",
+   "category": "competition",
+   "title": "Good Bye 2026",
+   "org": "Codeforces",
+   "summary": "An online programming contest for students who have practiced a few contests already. You get 3 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
+   "url": "https://codeforces.com/contests/2301",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-29",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Starts Tue, Dec 29, 9:35 AM Eastern. Register before then.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Tue, Dec 29, 9:35 AM ET, 3 hours",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "math",
+    "competition",
+    "technology"
+   ],
+   "source": "codeforces",
    "lastVerified": "2026-12-17"
   },
   {
@@ -763,6 +1017,54 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "codeforces-2306",
+   "category": "competition",
+   "title": "Hello 2027",
+   "org": "Codeforces",
+   "summary": "An online programming contest for students who have practiced a few contests already. You get 3 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
+   "url": "https://codeforces.com/contests/2306",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-05",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Starts Tue, Jan 5, 9:35 AM Eastern. Register before then.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Tue, Jan 5, 9:35 AM ET, 3 hours",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "math",
+    "competition",
+    "technology"
+   ],
+   "source": "codeforces",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "scholarship-scholastic-art-writing-2027",
    "category": "scholarship",
    "title": "Scholastic Art & Writing Awards",
@@ -812,6 +1114,54 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "codeforces-2307",
+   "category": "competition",
+   "title": "Codeforces Round (Div. 2)",
+   "org": "Codeforces",
+   "summary": "An online programming contest for students who have practiced a few contests already. You get 2 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
+   "url": "https://codeforces.com/contests/2307",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-07",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Starts Thu, Jan 7, 9:35 AM Eastern. Register before then.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Thu, Jan 7, 9:35 AM ET, 2 hours",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "math",
+    "competition",
+    "technology"
+   ],
+   "source": "codeforces",
+   "lastVerified": "2026-12-17"
   },
   {
    "id": "scholarship-jfk-profile-in-courage-2027",
@@ -1319,6 +1669,77 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "usajobs-cedc-26-13128360-pi-s",
+   "category": "internship",
+   "title": "Student Trainee (Engineering and Architecture)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/895494100",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cedar Rapids, Iowa",
+     "x": 591.8,
+     "y": 224.6
+    },
+    {
+     "label": "Johnston, Iowa",
+     "x": 560.4,
+     "y": 232.2
+    },
+    {
+     "label": "Knoxville, Iowa",
+     "x": 570.2,
+     "y": 239.3
+    },
+    {
+     "label": "Joliet, Illinois",
+     "x": 648.2,
+     "y": 230.6
+    },
+    {
+     "label": "Peoria, Illinois",
+     "x": 626,
+     "y": 249.9
+    },
+    {
+     "label": "Rock Island, Illinois",
+     "x": 609.4,
+     "y": 233.6
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-06-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Full time-Summer Part time school year",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-17"
+  },
+  {
    "id": "usajobs-cedc-26-1310254-pi-s",
    "category": "internship",
    "title": "Student Trainee (Physical Science)",
@@ -1740,6 +2161,58 @@
     "coding"
    ],
    "source": "curated",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "greenhouse-stripe-8241260",
+   "category": "internship",
+   "title": "High School Internship, Software Engineering (Summer 2027)",
+   "org": "Stripe",
+   "summary": "Stripe is hiring high school students for this internship in software engineering. Read the posting for the dates, pay and what they want to see in your application.",
+   "url": "https://stripe.com/jobs/search?gh_jid=8241260",
+   "format": "in-person",
+   "reach": "local",
+   "where": "San Francisco, CA or Seattle, WA",
+   "places": [
+    {
+     "label": "San Francisco, CA",
+     "x": 95.8,
+     "y": 255.4
+    },
+    {
+     "label": "Seattle, WA",
+     "x": 153.9,
+     "y": 55.8
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Check the posting for age, grade and work permit rules.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": false,
+   "deadlineNote": "No deadline is posted. Companies often close internships once they have enough applicants, so apply early.",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Summer 2027",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "internship",
+    "job",
+    "software",
+    "engineering"
+   ],
+   "source": "greenhouse",
    "lastVerified": "2026-12-17"
   },
   {
