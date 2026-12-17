@@ -64,3 +64,20 @@ test('college students can pick College and only see listings open past high sch
   const old = await page.evaluate(async () => (await import('/src/opportunities.js')).gradeNumber('Not in school'));
   expect(old).toBe(13);
 });
+
+test('College and Not in school are separate: a listing can be for just one of them', async ({ page }) => {
+  await openRoom(page, '/#/mirror');
+  const r = await page.evaluate(async () => {
+    const m = await import('/src/opportunities.js');
+    const l = { id: 'x', category: 'certificate', title: 'X', grades: [13], outOnly: 'not-in-school', format: 'remote', reach: 'national', places: [], goals: [], tags: [], days: null };
+    const both = { ...l, outOnly: undefined };
+    const fit = (grade, listing) => m.matchOne(listing, { grade }, null, 1).fits;
+    return {
+      notInSchool: fit('Not in school', l), college: fit('College', l),
+      bothCollege: fit('College', both), bothNot: fit('Not in school', both),
+      reason: m.matchOne(l, { grade: 'College' }, null, 1).reason,
+      label: m.gradesLabel([13], 'not-in-school'),
+    };
+  });
+  expect(r).toEqual({ notInSchool: true, college: false, bothCollege: true, bothNot: true, reason: 'For people not in school', label: 'People not in school' });
+});
