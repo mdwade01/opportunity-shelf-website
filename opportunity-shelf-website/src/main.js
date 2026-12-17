@@ -1,4 +1,5 @@
 import './styles.css';
+import './mobile.css';
 import * as THREE from 'three';
 import { createStage } from './scene.js';
 import { loadRoom } from './room.js';

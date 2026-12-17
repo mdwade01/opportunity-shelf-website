@@ -131,6 +131,9 @@ export function showCursorTip() {
   const touch = noHover();
   text.textContent = touch ? TIP_TEXT_TOUCH : TIP_TEXT;
   tip.classList.toggle('is-fixed', touch);
+  // On a phone the room is a menu at the bottom: sit just above it, pointing at the map and mirror.
+  const menu = document.getElementById('hotspots')?.getBoundingClientRect();
+  tip.style.bottom = touch && menu?.height > 40 ? `${Math.round(innerHeight - menu.top + 12)}px` : '';
   tip.hidden = false;
 
   // Start just below the middle of the screen until the mouse moves.
