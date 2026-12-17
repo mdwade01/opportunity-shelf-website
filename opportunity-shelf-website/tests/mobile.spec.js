@@ -45,3 +45,10 @@ test('bookcase category on a phone: every category book is on screen', async ({ 
     expect(box.width).toBeGreaterThanOrEqual(44);
   }
 });
+
+test('room on a phone: no set-up box, the menu keeps its descriptions', async ({ page }) => {
+  await openRoom(page, '/');
+  await page.getByRole('link', { name: /The bookcase/ }).click(); // locked until setup: on desktop this opens the set-up box
+  await expect(page.locator('#nudge')).toBeHidden();
+  await expect(page.locator('#hotspots a').first()).toContainText('Browse opportunities');
+});
