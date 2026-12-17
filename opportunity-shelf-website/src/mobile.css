@@ -31,6 +31,9 @@
   /* Room: OPPORTUNITY SHELF sits under the Log in button instead of running into it. */
   .masthead { padding-top: 66px; }
 
+  /* No set-up help box on phones (Marcus, 2026-12-17): the menu's own descriptions say what each object does. */
+  .nudge { display: none !important; }
+
   /* Privacy, Terms and MW Enterprises get their own row under the menu. */
   .hotspots { bottom: 46px; gap: 8px; }
   .home-legal { left: 0; right: 0; bottom: 0; justify-content: center; gap: 18px; }
