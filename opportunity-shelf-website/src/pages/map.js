@@ -21,6 +21,34 @@ export function createMap(ctx) {
   const radius = document.getElementById('radius');
   const panels = [...ui.querySelectorAll('.float-panel')];
 
+  // On computers the ZIP box sits just left of the map board and the distance box just right of it,
+  // instead of in the far corners of the screen (Marcus, 2026-12-17). Measured from the map view's own
+  // framing, so it stays put while the camera zooms in on a ZIP code.
+  const radiusPanel = ui.querySelector('.radius-panel');
+  const roomy = matchMedia('(min-width: 761px) and (min-height: 501px)');
+  function placePanels() {
+    for (const el of [form, radiusPanel]) { el.style.left = el.style.top = el.style.right = el.style.bottom = ''; }
+    if (!roomy.matches) return;
+    const v = VIEWS.map, view = stage.camera.clone();
+    view.position.set(...v.pos); view.zoom = 1; view.aspect = innerWidth / innerHeight;
+    view.lookAt(new THREE.Vector3(...v.target)); view.updateProjectionMatrix(); view.updateMatrixWorld();
+    const board = world.zones.map.filter((m) => !/^Part/.test(m.name)); // the map itself, not its easel legs
+    const r = screenRect(board.length ? board : world.zones.map, view, stage.renderer.domElement);
+    const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
+    const gap = 28, lift = innerHeight * 0.1; // the ZIP box sits a little above the map's top edge (Marcus)
+    const z = form.getBoundingClientRect(), d = radiusPanel.getBoundingClientRect();
+    Object.assign(form.style, {
+      left: `${Math.round(clamp(r.left - gap - z.width, 20, innerWidth - z.width - 20))}px`,
+      top: `${Math.round(clamp(r.top - lift, 92, innerHeight - z.height - 20))}px`,
+    });
+    Object.assign(radiusPanel.style, {
+      left: `${Math.round(clamp(r.right + gap, 20, innerWidth - d.width - 20))}px`,
+      top: `${Math.round(clamp(r.bottom - d.height, 92, innerHeight - d.height - 24))}px`,
+      right: 'auto', bottom: 'auto',
+    });
+  }
+  addEventListener('resize', () => { if (active) placePanels(); });
+
   const go = document.getElementById('map-go');
   function updateNext() {
     const s = setupStatus();
@@ -205,6 +233,7 @@ export function createMap(ctx) {
       const loaded = await loading;
       ui.hidden = false;
       updateNext();
+      placePanels();
       const mapMeshes = world.zones.map;
       await growFrom(panels, screenRect(mapMeshes, stage.camera, stage.renderer.domElement), { stagger: 120 });
       if (!loaded) { showError(LOAD_FAILED); return; }
