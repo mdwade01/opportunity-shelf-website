@@ -5,6 +5,7 @@ import { CATEGORIES, RADII } from '../config.js';
 import { shelfFor, gradesLabel, formatLabel, whereLabel, stamp, longDate } from '../opportunities.js';
 import { store } from '../store.js';
 import { screenRect, morphIn, morphOut, growFrom, shrinkInto } from '../morph.js';
+import { buildGroups, applyFilters, optionCounts, filtersHtml, updateFiltersUi } from '../shelf-filters.js';
 
 const STATUS_FLOW = { undefined: 'saved', saved: 'progress', progress: 'applied', applied: undefined };
 // Stored keys stay saved / progress / applied; people see them as Saved / Applied / Submitted (the account panel uses the same words).
@@ -22,6 +23,11 @@ export function createShelf(ctx) {
   const tweens = new Map(); // book -> { from, to, t }
   let hovered = null;
   let openCat = null;
+  const filterState = {}; // category -> { group id: Set of picked option ids }, kept while the page is open
+  // A click outside an open filter list closes it.
+  document.addEventListener('pointerdown', (e) => {
+    if (!e.target.closest?.('.filter-group')) page.querySelectorAll('.filter-group[open]').forEach((d) => { d.open = false; });
+  });
 
   list.innerHTML = CATEGORIES.map((c) => `<li><a href="#/shelf/${c.id}" data-cat="${c.id}" style="--c:${c.color}">${c.plural}</a></li>`).join('');
   const listLinks = [...list.querySelectorAll('a')];
@@ -97,7 +103,14 @@ export function createShelf(ctx) {
     const shelf = await loadShelf(cat);
     if (cat !== renderingFor) return; // the visitor already switched to another book
     const shown = showAll ? [...shelf.fits, ...shelf.others] : shelf.fits;
-    const cards = shown.map((m, i) => card(m, c, i, tracker, shelf.today)).join('');
+    const listings = shown.map((m) => m.listing);
+    const groups = buildGroups(listings, shelf.today);
+    const state = (filterState[cat] ??= {});
+    // Forget picks for options this shelf no longer has (for example after "Show only listings that fit me").
+    for (const g of Object.keys(state)) {
+      const ids = new Set(groups.find((x) => x.id === g)?.options.map((o) => o.id) ?? []);
+      for (const id of state[g]) if (!ids.has(id)) state[g].delete(id);
+    }
 
     const counts = store.counts();
     page.innerHTML = `<div class="cat-wrap">
@@ -112,7 +125,9 @@ export function createShelf(ctx) {
       <div class="matched"><span>Matched to</span>${matchedChips()}<span class="links"><a href="#/mirror">Edit in the mirror</a><a href="#/map">Change location</a></span></div>
       ${shelf.error ? `<p class="shelf-empty" role="status">${shelf.error}</p>` : ''}
       ${!shelf.error && !shelf.fits.length ? `<p class="shelf-empty" role="status">Nothing on this shelf fits your answers yet.${shelf.others.length ? ` There ${shelf.others.length === 1 ? 'is 1 listing' : `are ${shelf.others.length} listings`} for other grades, places or interests.` : ' New listings are added as they open, so check back soon.'}</p>` : ''}
-      <div class="cards">${cards}</div>
+      ${shown.length > 1 && groups.length ? filtersHtml(groups, state, optionCounts(listings, groups, state)) : ''}
+      <p class="shelf-empty filter-empty" role="status" hidden>No listings match these filters. Clear a filter to see more.</p>
+      <div class="cards"></div>
       ${shelf.others.length ? `<button type="button" class="show-all" aria-pressed="${showAll}">${showAll ? 'Show only listings that fit me' : `Show ${shelf.fits.length ? `${shelf.others.length} more that don't fit my answers` : `all ${shelf.others.length} on this shelf`}`}</button>` : ''}
       ${shelf.data ? `<p class="shelf-note">Updated ${longDate(shelf.data.today)}. Dates and rules can change, so check the official site before you apply. Never pay money to apply for a scholarship. Listings come from ${sourceList(shelf.data.sources)}.</p>` : ''}
     </div>`;
@@ -125,7 +140,7 @@ export function createShelf(ctx) {
       page.querySelector('.show-all')?.focus({ preventScroll: true });
     });
 
-    page.querySelectorAll('.status-btn').forEach((btn) => btn.addEventListener('click', () => {
+    const bindStatus = () => page.querySelectorAll('.cards .status-btn').forEach((btn) => btn.addEventListener('click', () => {
       const id = btn.dataset.id;
       const next = STATUS_FLOW[store.get().tracker[id]];
       store.setStatus(id, next);
@@ -134,6 +149,44 @@ export function createShelf(ctx) {
       const k = store.counts();
       page.querySelector('.tracker').innerHTML = `<span><b>${k.saved}</b> saved</span><span><b>${k.progress}</b> applied</span><span><b>${k.applied}</b> submitted</span>`;
     }));
+
+    // Cards, drawn again whenever a filter changes. The filter panel stays put so focus doesn't jump.
+    const cardsEl = page.querySelector('.cards');
+    const filtersEl = page.querySelector('.filters');
+    const draw = () => {
+      const visible = applyFilters(shown, groups, state, (m) => m.listing);
+      const now = store.get().tracker;
+      cardsEl.innerHTML = visible.map((m, i) => card(m, c, i, now, shelf.today)).join('');
+      bindStatus();
+      page.querySelector('.filter-empty').hidden = !(shown.length && !visible.length);
+      if (filtersEl) updateFiltersUi(filtersEl, groups, state, optionCounts(listings, groups, state), visible.length, shown.length);
+    };
+    draw();
+    if (filtersEl) {
+      filtersEl.addEventListener('change', (e) => {
+        const box = e.target.closest('input[data-group]');
+        if (!box) return;
+        const set = (state[box.dataset.group] ??= new Set());
+        if (box.checked) set.add(box.dataset.opt); else set.delete(box.dataset.opt);
+        draw();
+      });
+      filtersEl.querySelector('.filter-clear').addEventListener('click', () => {
+        for (const k of Object.keys(state)) delete state[k];
+        filtersEl.querySelectorAll('input[data-group]').forEach((b) => { b.checked = false; });
+        filtersEl.querySelectorAll('.filter-group[open]').forEach((d) => { d.open = false; });
+        draw();
+        filtersEl.querySelector('summary')?.focus({ preventScroll: true });
+      });
+      // One list open at a time; Escape closes it and puts focus back on its button.
+      filtersEl.querySelectorAll('.filter-group').forEach((d) => d.addEventListener('toggle', () => {
+        if (d.open) filtersEl.querySelectorAll('.filter-group[open]').forEach((o) => { if (o !== d) o.open = false; });
+      }));
+      filtersEl.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        const open = filtersEl.querySelector('.filter-group[open]');
+        if (open) { open.open = false; open.querySelector('summary').focus(); e.stopPropagation(); }
+      });
+    }
   }
 
   async function goToShelfView() {
