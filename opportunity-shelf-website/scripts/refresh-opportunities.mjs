@@ -30,9 +30,11 @@ import microsoftLearn from './sources/microsoft-learn.mjs';
 import openLearn from './sources/openlearn.mjs';
 import greenhouse from './sources/greenhouse.mjs';
 import codeforces from './sources/codeforces.mjs';
+import lever from './sources/lever.mjs';
+import ashby from './sources/ashby.mjs';
 import { careerOneStop, volunteerMatch } from './sources/pending.mjs';
 
-const FEEDS = [usajobs, careerOneStop, volunteerMatch, microsoftLearn, openLearn, greenhouse, codeforces];
+const FEEDS = [usajobs, careerOneStop, volunteerMatch, microsoftLearn, openLearn, greenhouse, lever, ashby, codeforces];
 const root = (p) => new URL(`../${p}`, import.meta.url);
 
 const args = Object.fromEntries(process.argv.slice(2).map((a) => a.replace(/^--/, '').split('=')).map(([k, v]) => [k, v ?? true]));
