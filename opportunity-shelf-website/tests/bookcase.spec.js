@@ -83,3 +83,27 @@ test('competitions only fit when they match an interest you picked', async ({ pa
   await openRoom(page, '/#/shelf/competition', { ...READY, interests: [] });
   await expect(page.locator('#page-category .lib-card[data-id="test-competition"]')).toBeVisible();
 });
+
+test('careers to explore match the interests and credit O*NET', async ({ page }) => {
+  const careers = { credit: { name: 'O*NET Web Services', url: 'https://services.onetcenter.org/' }, careers: [
+    { code: '53-2011.00', title: 'Airline Pilots, Copilots, & Flight Engineers', bright: true, also: ['Captain'], terms: ['aircraft'] },
+    { code: '27-1013.00', title: 'Fine Artists, Including Painters, Sculptors, & Illustrators', bright: false, also: ['Artist'], terms: [] },
+    { code: '15-1252.00', title: 'Software Developers', bright: true, also: ['Programmer'], terms: ['code'] },
+  ] };
+  await page.route('**/data/careers.json', (route) => route.fulfill({ contentType: 'application/json', body: JSON.stringify(careers) }));
+  await openRoom(page, '/#/shelf/internship', { ...READY, interests: ['pilot', 'artist'] });
+  const box = page.locator('#careers');
+  await expect(box.getByRole('heading', { name: 'Careers to explore' })).toBeVisible();
+  await expect(box.locator('li a')).toHaveText(['Airline Pilots, Copilots, & Flight Engineers', 'Fine Artists, Including Painters, Sculptors, & Illustrators']);
+  await expect(box.locator('li a').first()).toHaveAttribute('href', 'https://www.mynextmove.org/profile/summary/53-2011.00');
+  await expect(box.locator('.bright')).toHaveCount(1);
+  await expect(box.locator('.careers-credit a')).toHaveAttribute('href', 'https://services.onetcenter.org/');
+});
+
+test('no careers box without a careers file', async ({ page }) => {
+  await page.route('**/data/careers.json', (route) => route.fulfill({ status: 404, body: '' }));
+  await openRoom(page, '/#/shelf/internship', { ...READY, interests: ['pilot'] });
+  await expect(page.locator('#page-category .cat-about h3')).toHaveText('Internship');
+  await page.waitForTimeout(500);
+  await expect(page.locator('#careers')).toBeHidden();
+});

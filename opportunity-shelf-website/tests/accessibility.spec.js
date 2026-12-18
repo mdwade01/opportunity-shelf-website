@@ -9,6 +9,9 @@ test.use({ reducedMotion: 'reduce' });
 test('every page passes the automated accessibility check (WCAG 2.2 AA)', async ({ page }) => {
   test.setTimeout(400_000);
   await page.route('**/data/opportunities.json', (route) => route.fulfill({ contentType: 'application/json', body: FIXTURE }));
+  // A small careers file so the "Careers to explore" box (it matches "Football") is checked too.
+  const careers = { credit: { url: 'https://services.onetcenter.org/' }, careers: [{ code: '27-2022.00', title: 'Coaches & Scouts', bright: true, also: ['Football Coach'], terms: [] }] };
+  await page.route('**/data/careers.json', (route) => route.fulfill({ contentType: 'application/json', body: JSON.stringify(careers) }));
   await page.addInitScript((s) => {
     localStorage.setItem('open-shelf:v1', JSON.stringify(s));
     localStorage.setItem('open-shelf:save-warning', '1'); // the warning has its own check in save-warning.spec.js
