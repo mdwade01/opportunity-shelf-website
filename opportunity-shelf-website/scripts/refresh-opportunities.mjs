@@ -33,6 +33,7 @@ import codeforces from './sources/codeforces.mjs';
 import lever from './sources/lever.mjs';
 import ashby from './sources/ashby.mjs';
 import { careerOneStop, volunteerMatch } from './sources/pending.mjs';
+import { buildCareers } from './sources/onet.mjs';
 
 const FEEDS = [usajobs, careerOneStop, volunteerMatch, microsoftLearn, openLearn, greenhouse, lever, ashby, codeforces];
 const root = (p) => new URL(`../${p}`, import.meta.url);
@@ -142,6 +143,28 @@ const out = { generatedAt: new Date().toISOString(), today, unitsPerMile, source
 writeFileSync(root('public/data/opportunities.json'), JSON.stringify(out, null, 1) + '\n');
 const byCat = Object.fromEntries(CATEGORIES.map((c) => [c.id, listings.filter((l) => l.category === c.id).length]));
 console.log(`Wrote ${listings.length} listings for ${today}:`, byCat);
+
+// ---- 6. careers (O*NET), for "Careers to explore" on the bookcase ----
+// Skipped without the ONET_API_KEY secret. A failed morning keeps yesterday's file.
+{
+  const file = root('public/data/careers.json');
+  let before = null;
+  try { before = JSON.parse(readFileSync(file)); } catch { /* first run */ }
+  try {
+    const got = await buildCareers(env, before, { today });
+    if (!got) console.log('- O*NET careers: off (needs ONET_API_KEY)');
+    else {
+      // One career per line, so the daily commit check (which skips the generatedAt line) sees real changes.
+      const { careers, ...head } = got.doc;
+      writeFileSync(file, `${JSON.stringify(head).slice(0, -1)},\n"careers":[\n${careers.map((c) => JSON.stringify(c)).join(',\n')}\n]}\n`);
+      console.log(`- O*NET careers: ${got.doc.careers.length} careers (${got.fetched} re-read today${got.failed ? `, ${got.failed} failed` : ''})`);
+      if (got.failed) warnings.push(`O*NET careers: ${got.failed} career pages didn't load (kept their old details)`);
+    }
+  } catch (err) {
+    warnings.push(`O*NET careers: ${err.message} (kept the last careers file)`);
+    console.warn(`! O*NET careers: ${err.message}`);
+  }
+}
 if (warnings.length) console.log(`${warnings.length} warning(s):\n  ${warnings.join('\n  ')}`);
 report(previous.listings ?? [], listings);
 
