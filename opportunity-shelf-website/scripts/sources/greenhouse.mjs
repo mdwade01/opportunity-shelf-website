@@ -16,6 +16,8 @@ export const BOARDS = [
 ];
 
 const FOR_HS = /\bhigh[ -]?school\b/i;
+// Programs for high school seniors and new graduates ("graduating high school students").
+const GRADUATING = /\b(graduating high[ -]?school (students|seniors)|high[ -]?school seniors)\b/i;
 const NOT_FOR_HS = /\b(teacher|instructor|counselor|recruiter|manager|director)\b/i; // jobs *working with* high schoolers
 
 // Cities that boards often list without a state.
@@ -60,8 +62,10 @@ export default {
 
 export function toListing(job, board, today) {
   const title = String(job?.title ?? '').trim();
-  const text = plainText(job?.content ?? '').slice(0, 600);
-  const forHs = FOR_HS.test(title) || /\b(for|open to) (current )?high[ -]?school students\b/i.test(text);
+  const fullText = plainText(job?.content ?? '');
+  const text = fullText.slice(0, 600);
+  const seniors = GRADUATING.test(fullText) || GRADUATING.test(title);
+  const forHs = FOR_HS.test(title) || /\b(for|open to) (current )?high[ -]?school students\b/i.test(text) || seniors;
   if (!title || !forHs || NOT_FOR_HS.test(title)) return null;
   const url = String(job.absolute_url ?? '');
   if (!/^https:\/\//.test(url)) return null;
@@ -73,22 +77,23 @@ export function toListing(job, board, today) {
   const places = remote ? [] : placesFor(job);
   if (!remote && !places.length) return null; // can't tell where it is, so we can't match it to anyone
   const summer = title.match(/\bsummer\s+(20\d\d)\b/i);
-  const kind = /intern/i.test(title) ? 'internship' : 'job';
+  const kind = /intern/i.test(title) ? 'internship' : /fellow/i.test(title) ? 'fellowship' : 'job';
   const field = title.replace(/\(.*?\)/g, '').replace(/high[ -]?school/ig, '').replace(/\b(internship|intern)\b/ig, '').replace(/[,\-–]+/g, ' ').replace(/\s+/g, ' ').trim();
 
+  const source = job.source ?? 'greenhouse';
   return {
-    id: `greenhouse-${board}-${job.id}`.toLowerCase().replace(/[^a-z0-9-]/g, '-'),
+    id: `${source}-${board}-${job.id}`.toLowerCase().replace(/[^a-z0-9-]/g, '-'),
     category: 'internship',
     title,
     org,
-    summary: `${org} is hiring high school students for this ${kind}${field ? ` in ${field.toLowerCase()}` : ''}. Read the posting for the dates, pay and what they want to see in your application.`,
+    summary: `${org} is ${seniors ? 'looking for graduating high school seniors' : 'hiring high school students'} for ${kind === 'fellowship' ? `its ${title}` : `this ${kind}${field ? ` in ${field.toLowerCase()}` : ''}`}. Read the posting for the dates, pay and what they want to see in your application.`,
     url,
     format: remote ? 'remote' : 'in-person',
     reach: remote ? 'national' : 'local',
     where: remote ? 'Remote' : places.map((p) => p.label).join(' or '),
     places,
     localMiles: 50,
-    grades: [9, 10, 11, 12],
+    grades: seniors ? [12, 13] : [9, 10, 11, 12],
     eligibility: 'Check the posting for age, grade and work permit rules.',
     cost: 'Free to apply',
     free: true,
