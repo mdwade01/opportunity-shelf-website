@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:17:22.821Z",
+ "generatedAt": "2026-12-18T13:19:50.311Z",
  "today": "2026-12-18",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -6231,6 +6231,7 @@
     12,
     13
    ],
+   "outOnly": "not-in-school",
    "eligibility": "Check the posting for age, grade and work permit rules.",
    "cost": "Free to apply",
    "free": true,
