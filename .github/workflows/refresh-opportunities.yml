@@ -21,7 +21,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25 # the first O*NET run reads about 900 careers, 4 a second
     permissions:
       contents: write # only the last step uses it, to push the refreshed files
     defaults:
@@ -43,6 +43,7 @@ jobs:
         env:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          ONET_API_KEY: ${{ secrets.ONET_API_KEY }} # careers for "Careers to explore" (public/data/careers.json)
           # Add a feed's secrets here only once its code exists in scripts/sources/ (see docs/data-sources.md).
       - name: Check the file before saving it
         run: npm run validate
@@ -52,14 +53,15 @@ jobs:
         run: |
           # generatedAt and today change every run. Unchanged listings keep their lastVerified date,
           # so a day with no real changes has nothing to commit.
-          if git diff --quiet -I'"generatedAt"' -I'"today"' -- public/data/opportunities.json data/; then
+          git add public/data/opportunities.json data/curated.json data/standby.json data/expired.json
+          if [ -f public/data/careers.json ]; then git add public/data/careers.json; fi # only once O*NET has answered
+          if git diff --cached --quiet -I'"generatedAt"' -I'"today"'; then
             echo "No listing changes today."
             exit 0
           fi
           # Saved under the site owner's GitHub account: Vercel's free plan only publishes the owner's commits.
           git config user.name "mdwade01"
           git config user.email "291584674+mdwade01@users.noreply.github.com"
-          git add public/data/opportunities.json data/curated.json data/standby.json data/expired.json
           git commit -m "Refresh opportunities ($(date -u +%Y-%m-%d))"
           git remote set-url origin "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git pull --rebase
