@@ -4,6 +4,7 @@ import { facing } from '../rig.js';
 import { CATEGORIES, RADII } from '../config.js';
 import { shelfFor, gradesLabel, formatLabel, whereLabel, stamp, longDate } from '../opportunities.js';
 import { store } from '../store.js';
+import { loadCareers, careersFor, careerUrl } from '../careers.js';
 import { screenRect, morphIn, morphOut, growFrom, shrinkInto } from '../morph.js';
 import { buildGroups, applyFilters, optionCounts, filtersHtml, updateFiltersUi } from '../shelf-filters.js';
 
@@ -88,6 +89,24 @@ export function createShelf(ctx) {
     catch { return { fits: [], others: [], today: '', data: null, error: "The listings didn't load. Check your connection and open this book again." }; }
   }
 
+  // "Careers to explore" under the Matched to bar: O*NET careers that fit the visitor's interests.
+  // Shown only when there are interests and the careers file loads; otherwise the page looks as before.
+  async function showCareers(cat) {
+    const box = page.querySelector('#careers');
+    const interests = store.get().prefs.interests;
+    if (!box || !interests.length) return;
+    let doc;
+    try { doc = await loadCareers(); } catch { return; }
+    if (cat !== renderingFor || !box.isConnected) return;
+    const picks = careersFor(doc, interests);
+    if (!picks.length) return;
+    box.innerHTML = `<h3 id="careers-title">Careers to explore</h3>
+      <p class="careers-why">Jobs that use your interests in ${escapeHtml(interests.slice(0, 3).join(', '))}. Each link opens the career on My Next Move.</p>
+      <ul>${picks.map((p) => `<li><a href="${careerUrl(p.code)}" target="_blank" rel="noopener">${escapeHtml(p.title)}</a>${p.bright ? '<span class="bright" title="Lots of job openings are expected">Bright outlook</span>' : ''}</li>`).join('')}</ul>
+      <p class="careers-credit">This site incorporates information from <a href="${doc.credit?.url ?? 'https://services.onetcenter.org/'}" target="_blank" rel="noopener">O*NET Web Services</a> by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). O*NET&reg; is a trademark of USDOL/ETA.</p>`;
+    box.hidden = false;
+  }
+
   async function renderCategory(cat) {
     renderingFor = cat;
     const c = CATEGORIES.find((x) => x.id === cat);
@@ -123,6 +142,7 @@ export function createShelf(ctx) {
         <div class="cat-about"><h3>${c.label}</h3><p>${c.blurb}</p></div>
       </div>
       <div class="matched"><span>Matched to</span>${matchedChips()}<span class="links"><a href="#/mirror">Edit in the mirror</a><a href="#/map">Change location</a></span></div>
+      <section class="careers" id="careers" aria-labelledby="careers-title" hidden></section>
       ${shelf.error ? `<p class="shelf-empty" role="status">${shelf.error}</p>` : ''}
       ${!shelf.error && !shelf.fits.length ? `<p class="shelf-empty" role="status">Nothing on this shelf fits your answers yet.${shelf.others.length ? ` There ${shelf.others.length === 1 ? 'is 1 listing' : `are ${shelf.others.length} listings`} for other grades, places or interests.` : ' New listings are added as they open, so check back soon.'}</p>` : ''}
       ${shown.length > 1 && groups.length ? filtersHtml(groups, state, optionCounts(listings, groups, state)) : ''}
@@ -131,6 +151,8 @@ export function createShelf(ctx) {
       ${shelf.others.length ? `<button type="button" class="show-all" aria-pressed="${showAll}">${showAll ? 'Show only listings that fit me' : `Show ${shelf.fits.length ? `${shelf.others.length} more that don't fit my answers` : `all ${shelf.others.length} on this shelf`}`}</button>` : ''}
       ${shelf.data ? `<p class="shelf-note">Updated ${longDate(shelf.data.today)}. Dates and rules can change, so check the official site before you apply. Never pay money to apply for a scholarship. Listings come from ${sourceList(shelf.data.sources)}.</p>` : ''}
     </div>`;
+
+    showCareers(cat);
 
     page.querySelector('.show-all')?.addEventListener('click', async () => {
       showAll = !showAll;
