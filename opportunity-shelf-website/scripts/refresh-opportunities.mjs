@@ -198,7 +198,8 @@ async function checkLinks(list) {
   await eachLimit([...list], 8, async (l) => {
     try {
       let res = await fetch(l.url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(15_000) });
-      if (res.status === 405 || res.status === 403) {
+      // Some sites (Kaggle) answer HEAD with 404 but serve the page to a normal GET, so retry those with GET too.
+      if ([403, 404, 405, 410].includes(res.status)) {
         await res.body?.cancel();
         res = await fetch(l.url, { redirect: 'follow', signal: AbortSignal.timeout(15_000) });
       }
