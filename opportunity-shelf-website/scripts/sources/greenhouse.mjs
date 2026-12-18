@@ -94,6 +94,8 @@ export function toListing(job, board, today) {
     places,
     localMiles: 50,
     grades: seniors ? [12, 13] : [9, 10, 11, 12],
+    // Seniors' programs are for new grads instead of college, so not for people already in college.
+    ...(seniors ? { outOnly: 'not-in-school' } : {}),
     eligibility: 'Check the posting for age, grade and work permit rules.',
     cost: 'Free to apply',
     free: true,
