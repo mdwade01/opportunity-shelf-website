@@ -391,6 +391,17 @@ body:not([data-page="home"]) .hotspots { display: none; }
 .matched .links { margin-left: auto; display: flex; gap: 16px; }
 .matched a { color: var(--ink); font-weight: 700; }
 
+/* Careers to explore (O*NET), under the Matched to bar. */
+.careers { margin-top: 14px; background: var(--t-blue); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); border: var(--edge); border-radius: var(--radius); padding: 16px 20px; }
+.careers h3 { font-size: var(--s2); color: var(--f-blue); margin-bottom: 4px; }
+.careers-why { margin-bottom: 10px; }
+.careers ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 10px; padding: 0; margin: 0 0 10px; }
+.careers li { display: inline-flex; align-items: center; gap: 6px; background: #fff; border-radius: var(--r-in); padding: 6px 12px; }
+.careers li a { color: var(--f-blue); font-weight: 700; }
+.careers .bright { font-size: var(--s-1); font-weight: 700; color: var(--f-green); background: var(--t-green); border-radius: var(--r-in); padding: 2px 8px; }
+.careers-credit { font-size: var(--s-1); }
+.careers-credit a { color: var(--ink); font-weight: 700; }
+
 /* Library checkout cards, set down by hand: deliberately not a uniform grid. */
 /* Listings sit straight in an even grid; each card's buttons line up along the bottom of its row. */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 26px; margin-top: 34px; align-items: stretch; }
