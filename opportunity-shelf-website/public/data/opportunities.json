@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T23:53:29.652Z",
- "today": "2026-12-17",
+ "generatedAt": "2026-12-18T13:17:22.821Z",
+ "today": "2026-12-18",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
@@ -26,6 +26,18 @@
    "name": "Employer job boards on Greenhouse",
    "url": "https://www.greenhouse.com/",
    "count": 1
+  },
+  {
+   "id": "lever",
+   "name": "Employer job boards on Lever",
+   "url": "https://www.lever.co/",
+   "count": 1
+  },
+  {
+   "id": "ashby",
+   "name": "Employer job boards on Ashby",
+   "url": "https://www.ashbyhq.com/",
+   "count": 0
   },
   {
    "id": "codeforces",
@@ -6194,6 +6206,53 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "lever-palantir-7fa0ceca-c30e-48de-9b27-f98469c374f3",
+   "category": "internship",
+   "title": "Meritocracy Fellowship",
+   "org": "Palantir",
+   "summary": "Palantir is looking for graduating high school seniors for its Meritocracy Fellowship. Read the posting for the dates, pay and what they want to see in your application.",
+   "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3",
+   "format": "in-person",
+   "reach": "local",
+   "where": "New York, NY",
+   "places": [
+    {
+     "label": "New York, NY",
+     "x": 869.1,
+     "y": 212.1,
+     "lat": 40.7484,
+     "lng": -73.9967
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "Check the posting for age, grade and work permit rules.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": false,
+   "deadlineNote": "No deadline is posted. Companies often close internships once they have enough applicants, so apply early.",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "internship",
+    "job",
+    "meritocracy",
+    "fellowship"
+   ],
+   "source": "lever",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "microsoft-learn-azure-ai-fundamentals",
