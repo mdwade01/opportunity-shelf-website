@@ -12,7 +12,7 @@ The bookcase reads `public/data/opportunities.json`. `scripts/refresh-opportunit
 | OpenLearn (The Open University) RSS feed `https://www.open.edu/openlearn/rss/content` | Certificates | On: newest 12 free Introductory courses (`scripts/sources/openlearn.mjs`). Each gives a free Statement of Participation. Text is CC BY-NC-SA, so we keep facts only, write our own summary and credit The Open University | None |
 | Greenhouse Job Board API (employers' public job boards) | Internships | On: only postings that say they're for high school students, from the boards listed in `BOARDS` in `scripts/sources/greenhouse.mjs`. No key, account or fee | None |
 | Codeforces API | Competitions | On: Div. 2/3/4, Educational and holiday rounds starting in the next 6 weeks (`scripts/sources/codeforces.mjs`). Limit is 1 request every 2 seconds; we make 1 a day | None |
-| O*NET Web Services | (career info for the Mirror and Study tool) | Key requested. Free; must show a link to O*NET next to its data; 50,000 requests a day | to be named when the key arrives |
+| O*NET Web Services (My Next Move careers) | "Careers to explore" box on every shelf page | On: the daily refresh saves about 900 careers (title, other names, keywords, Bright Outlook) to `public/data/careers.json` (`scripts/sources/onet.mjs`); each career is re-read about once a month. Visitors' interests are matched in their browser, and each career links to My Next Move. Terms: show the O*NET credit and link next to the data, keep O*NET's wording, under 5 requests a second and 50,000 a day | `ONET_API_KEY` |
 | Adzuna | Internships | Not planned until there is a filter for high-school-only listings | |
 
 ## Rules every feed follows
