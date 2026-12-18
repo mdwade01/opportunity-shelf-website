@@ -17,6 +17,7 @@ test('a Lever program for graduating seniors becomes a listing for 12th grade an
   assert.equal(l.id, 'lever-palantir-abc-123');
   assert.equal(l.org, 'Palantir');
   assert.deepEqual(l.grades, [12, 13]);
+  assert.equal(l.outOnly, 'not-in-school');
   assert.equal(l.places[0].label, 'New York, NY');
   assert.match(l.summary, /graduating high school seniors for its Meritocracy Fellowship/);
 });
