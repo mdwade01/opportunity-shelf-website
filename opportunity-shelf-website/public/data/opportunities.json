@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:19:50.311Z",
+ "generatedAt": "2026-12-18T16:10:24.782Z",
  "today": "2026-12-18",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -13,7 +13,7 @@
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 20
+   "count": 21
   },
   {
    "id": "microsoft-learn",
@@ -793,6 +793,54 @@
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "usajobs-deca-27-13149381-pw-de",
+   "category": "internship",
+   "title": "Student Trainee (Sales Store Checker)",
+   "org": "Defense Commissary Agency",
+   "summary": "HOLIDAY SEASON EMPLOYMENT OPPORTUNITIES FOR STUDENTS AT LEAST 16 YEARS OF AGE This is a temporary appointment not to exceed 90 days to perform labor-intensive tasks during the holiday season.",
+   "url": "https://www.usajobs.gov:443/job/897278100",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Fort Knox, Kentucky",
+     "x": 690.3,
+     "y": 303.8,
+     "lat": 37.898,
+     "lng": -85.9023
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-28",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "May be subject to shift work and irregular tours of duty including nightds, weekends, and/or holdiays.   The work schedule cannot interfere with academic schedule.",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "supply student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "codeforces-2301",
