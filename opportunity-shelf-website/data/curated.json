@@ -5233,44 +5233,6 @@
         "exhibit"
       ],
       "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "competition-gama-aviation-design-challenge-2027",
-      "category": "competition",
-      "title": "GAMA Aviation Design Challenge",
-      "org": "General Aviation Manufacturers Association",
-      "summary": "A high school class or club learns aircraft design with free flight-simulator lessons, then changes a plane's design and flies it in the simulator to compete.",
-      "url": "https://gama.aero/?p=131",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        9,
-        10,
-        11,
-        12
-      ],
-      "eligibility": "U.S. high schools, one team per school, at least 3 students. The first 150 schools to register get in, so ask a teacher to sign up.",
-      "cost": "Free curriculum and simulator for registered schools",
-      "free": true,
-      "award": "1st place: a trip for 4 students and a teacher to see aircraft being built; other prizes include a STEM lab day",
-      "deadline": "2026-12-18",
-      "deadlineConfirmed": true,
-      "deadlineNote": "This is the school registration deadline. Designs are due in April 2027.",
-      "goals": [
-        "resume"
-      ],
-      "tags": [
-        "aviation",
-        "planes",
-        "airplanes",
-        "pilot",
-        "flying",
-        "flight",
-        "engineering",
-        "aerospace",
-        "design"
-      ],
-      "lastVerified": "2026-12-17"
     }
   ]
 }

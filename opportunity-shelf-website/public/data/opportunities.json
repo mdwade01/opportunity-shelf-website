@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-18T16:10:24.782Z",
- "today": "2026-12-18",
+ "generatedAt": "2026-12-19T15:29:55.613Z",
+ "today": "2026-12-19",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
    "id": "curated",
    "name": "Checked by Opportunity Shelf",
    "url": null,
-   "count": 137
+   "count": 136
   },
   {
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 21
+   "count": 20
   },
   {
    "id": "microsoft-learn",
@@ -47,148 +47,6 @@
   }
  ],
  "listings": [
-  {
-   "id": "competition-gama-aviation-design-challenge-2027",
-   "category": "competition",
-   "title": "GAMA Aviation Design Challenge",
-   "org": "General Aviation Manufacturers Association",
-   "summary": "A high school class or club learns aircraft design with free flight-simulator lessons, then changes a plane's design and flies it in the simulator to compete.",
-   "url": "https://gama.aero/?p=131",
-   "format": "remote",
-   "reach": "national",
-   "where": "",
-   "places": [],
-   "localMiles": null,
-   "grades": [
-    9,
-    10,
-    11,
-    12
-   ],
-   "eligibility": "U.S. high schools, one team per school, at least 3 students. The first 150 schools to register get in, so ask a teacher to sign up.",
-   "cost": "Free curriculum and simulator for registered schools",
-   "free": true,
-   "award": "1st place: a trip for 4 students and a teacher to see aircraft being built; other prizes include a STEM lab day",
-   "deadline": "2026-12-18",
-   "deadlineConfirmed": true,
-   "deadlineNote": "This is the school registration deadline. Designs are due in April 2027.",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "aviation",
-    "planes",
-    "airplanes",
-    "pilot",
-    "flying",
-    "flight",
-    "engineering",
-    "aerospace",
-    "design"
-   ],
-   "source": "curated",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-cedc-26-13118342-pi",
-   "category": "internship",
-   "title": "Student Trainee (General)",
-   "org": "U.S. Army Corps of Engineers",
-   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
-   "url": "https://www.usajobs.gov:443/job/893569200",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Johnston, Iowa",
-     "x": 560.4,
-     "y": 232.2,
-     "lat": 41.6721,
-     "lng": -93.7122
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-18",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "general student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-cedc-26-13118129-pi",
-   "category": "internship",
-   "title": "Student Trainee (General)",
-   "org": "U.S. Army Corps of Engineers",
-   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
-   "url": "https://www.usajobs.gov:443/job/893570000",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Knoxville, Iowa",
-     "x": 570.2,
-     "y": 239.3,
-     "lat": 41.3203,
-     "lng": -93.0999
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-18",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "general student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
   {
    "id": "usajobs-cahq-27-13120585-de-jmb",
    "category": "internship",
@@ -1452,6 +1310,54 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "usajobs-27-vae-eb-13145057-de",
+   "category": "internship",
+   "title": "Non-Law Student Volunteer",
+   "org": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "summary": "Please see the required documents and how to apply section.",
+   "url": "https://www.usajobs.gov:443/job/897384700",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Alexandria, Virginia",
+     "x": 830.2,
+     "y": 262.8,
+     "lat": 38.8046,
+     "lng": -77.0431
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "See posting",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-15",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-19"
   },
   {
    "id": "competition-cspan-studentcam-2027",
