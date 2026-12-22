@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T15:29:55.613Z",
- "today": "2026-12-19",
+ "generatedAt": "2026-12-22T17:36:19.980Z",
+ "today": "2026-12-22",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
@@ -43,154 +43,10 @@
    "id": "codeforces",
    "name": "Codeforces",
    "url": "https://codeforces.com/",
-   "count": 7
+   "count": 5
   }
  ],
  "listings": [
-  {
-   "id": "usajobs-cahq-27-13120585-de-jmb",
-   "category": "internship",
-   "title": "Student Trainee (Laborer-Trails)",
-   "org": "National Park Service",
-   "summary": "This is a temporary seasonal appointment, under the Pathways Intern Program, with National Park Service, limited to 1,039 hours.",
-   "url": "https://www.usajobs.gov:443/job/895315900",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Empire, Michigan",
-     "x": 672.5,
-     "y": 158.6,
-     "lat": 44.8105,
-     "lng": -86.0584
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-21",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "miscellaneous general services and support work"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "codeforces-2303",
-   "category": "competition",
-   "title": "Codeforces Round 1142 (Div. 2)",
-   "org": "Codeforces",
-   "summary": "An online programming contest for students who have practiced a few contests already. You get 3 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
-   "url": "https://codeforces.com/contests/2303",
-   "format": "remote",
-   "reach": "national",
-   "where": "",
-   "places": [],
-   "localMiles": null,
-   "grades": [
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
-   "cost": "Free",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-22",
-   "deadlineConfirmed": true,
-   "deadlineNote": "Starts Tue, Dec 22, 9:35 AM Eastern. Register before then.",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "Tue, Dec 22, 9:35 AM ET, 3 hours",
-   "days": null,
-   "goals": [
-    "resume",
-    "dream-college"
-   ],
-   "tags": [
-    "coding",
-    "programming",
-    "computer science",
-    "math",
-    "competition",
-    "technology"
-   ],
-   "source": "codeforces",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "codeforces-2304",
-   "category": "competition",
-   "title": "Codeforces Round 1142 (Div. 3)",
-   "org": "Codeforces",
-   "summary": "A beginner-friendly online programming contest. You get 3 hours to solve as many problems as you can, in Python, C++, Java or another language, and you get a rating after your first contest.",
-   "url": "https://codeforces.com/contests/2304",
-   "format": "remote",
-   "reach": "national",
-   "where": "",
-   "places": [],
-   "localMiles": null,
-   "grades": [
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
-   "cost": "Free",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-22",
-   "deadlineConfirmed": true,
-   "deadlineNote": "Starts Tue, Dec 22, 9:35 AM Eastern. Register before then.",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "Tue, Dec 22, 9:35 AM ET, 3 hours",
-   "days": null,
-   "goals": [
-    "resume",
-    "dream-college"
-   ],
-   "tags": [
-    "coding",
-    "programming",
-    "computer science",
-    "math",
-    "competition",
-    "technology"
-   ],
-   "source": "codeforces",
-   "lastVerified": "2026-12-17"
-  },
   {
    "id": "usajobs-char-27-13131754-pi",
    "category": "internship",
@@ -1613,6 +1469,75 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "usajobs-27-ndtx-13149943-vnls",
+   "category": "internship",
+   "title": "Summer College Interns (Student Non-Law Volunteer)",
+   "org": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "summary": "Applications will only be accepted until 01/29/2027, no late applications will be accepted.",
+   "url": "https://www.usajobs.gov:443/job/897646200",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Abilene, Texas",
+     "x": 458.8,
+     "y": 426.8,
+     "lat": 32.4492,
+     "lng": -99.7414
+    },
+    {
+     "label": "Amarillo, Texas",
+     "x": 425.5,
+     "y": 366.7,
+     "lat": 35.2073,
+     "lng": -101.8339
+    },
+    {
+     "label": "Fort Worth, Texas",
+     "x": 501.4,
+     "y": 421.6,
+     "lat": 32.7486,
+     "lng": -97.3292
+    },
+    {
+     "label": "Lubbock, Texas",
+     "x": 423,
+     "y": 400.8,
+     "lat": 33.5923,
+     "lng": -101.8559
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "See posting",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-29",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-22"
   },
   {
    "id": "camp-mites-summer-2027",
