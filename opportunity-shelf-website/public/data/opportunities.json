@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T17:36:19.980Z",
- "today": "2026-12-22",
+ "generatedAt": "2026-12-23T17:25:00.201Z",
+ "today": "2026-12-23",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
@@ -13,7 +13,7 @@
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 20
+   "count": 21
   },
   {
    "id": "microsoft-learn",
@@ -47,246 +47,6 @@
   }
  ],
  "listings": [
-  {
-   "id": "usajobs-char-27-13131754-pi",
-   "category": "internship",
-   "title": "Student Trainee (Engineering & Architecture)",
-   "org": "US Army Civilian Human Resources Agency",
-   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
-   "url": "https://www.usajobs.gov:443/job/895103600",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Fort Polk, Louisiana",
-     "x": 574.6,
-     "y": 456.9,
-     "lat": 31.053,
-     "lng": -93.2208
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-22",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "engineering and architecture student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-char-27-13110975-pi",
-   "category": "internship",
-   "title": "Student Trainee (Engineering & Architecture)",
-   "org": "US Army Civilian Human Resources Agency",
-   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
-   "url": "https://www.usajobs.gov:443/job/895110600",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Fort Jackson, South Carolina",
-     "x": 785.8,
-     "y": 373.6,
-     "lat": 34.0411,
-     "lng": -80.833
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-22",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "engineering and architecture student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-char-27-13130636-pi",
-   "category": "internship",
-   "title": "Student Trainee (Engineering & Architecture)",
-   "org": "US Army Civilian Human Resources Agency",
-   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
-   "url": "https://www.usajobs.gov:443/job/895119100",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "West Point, New York",
-     "x": 866.5,
-     "y": 198.6,
-     "lat": 41.3952,
-     "lng": -73.9551
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-22",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "engineering and architecture student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-char-27-13130949-pi",
-   "category": "internship",
-   "title": "Student Trainee (Engineering & Architecture)",
-   "org": "US Army Civilian Human Resources Agency",
-   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
-   "url": "https://www.usajobs.gov:443/job/895122000",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Texarkana, Texas",
-     "x": 558.8,
-     "y": 407.1,
-     "lat": 33.4256,
-     "lng": -94.0483
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-22",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "engineering and architecture student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-char-27-13131108-pi",
-   "category": "internship",
-   "title": "Student Trainee (Geography)",
-   "org": "US Army Civilian Human Resources Agency",
-   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
-   "url": "https://www.usajobs.gov:443/job/895152600",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Fort Jackson, South Carolina",
-     "x": 785.8,
-     "y": 373.6,
-     "lat": 34.0411,
-     "lng": -80.833
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-22",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "social science student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
   {
    "id": "codeforces-2305",
    "category": "competition",
@@ -1123,6 +883,102 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "usajobs-cedc-27-13151069-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897828800",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Wappapello, Missouri",
+     "x": 620,
+     "y": 330.2,
+     "lat": 36.9336,
+     "lng": -90.2713
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-13",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-23"
+  },
+  {
+   "id": "usajobs-cedc-27-13151489-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897830900",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Modoc, Illinois",
+     "x": 622.5,
+     "y": 306.3,
+     "lat": 38.0496,
+     "lng": -90.0355
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-13",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-23"
+  },
+  {
    "id": "competition-diamond-challenge-2027",
    "category": "competition",
    "title": "Diamond Challenge",
@@ -1216,6 +1072,54 @@
    "lastVerified": "2026-12-19"
   },
   {
+   "id": "usajobs-cedc-27-13147839-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897833500",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Carlyle, Illinois",
+     "x": 632.5,
+     "y": 293.8,
+     "lat": 38.6102,
+     "lng": -89.3722
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-15",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-23"
+  },
+  {
    "id": "competition-cspan-studentcam-2027",
    "category": "competition",
    "title": "C-SPAN StudentCam Documentary Competition",
@@ -1264,6 +1168,54 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "usajobs-cedc-27-13149613-pi",
+   "category": "internship",
+   "title": "Student Trainee (Engineering and Architecture)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897824100",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Saint Louis, Missouri",
+     "x": 619,
+     "y": 294.3,
+     "lat": 38.6277,
+     "lng": -90.1995
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-20",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "engineering and architecture student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-23"
   },
   {
    "id": "usajobs-cedc-26-13127128-pi",
@@ -1333,6 +1285,102 @@
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "usajobs-cedc-27-13150761-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897842700",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Shelbyville, Illinois",
+     "x": 640.5,
+     "y": 276.2,
+     "lat": 39.4066,
+     "lng": -88.8001
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-23"
+  },
+  {
+   "id": "usajobs-cedc-27-13147393-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897736400",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Monroe City, Missouri",
+     "x": 593.1,
+     "y": 273.9,
+     "lat": 39.6507,
+     "lng": -91.7347
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-24",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-23"
   },
   {
    "id": "competition-musical-theater-songwriting-2027",
