@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T17:25:00.201Z",
- "today": "2026-12-23",
+ "generatedAt": "2026-12-24T17:19:33.215Z",
+ "today": "2026-12-24",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
@@ -43,58 +43,10 @@
    "id": "codeforces",
    "name": "Codeforces",
    "url": "https://codeforces.com/",
-   "count": 5
+   "count": 4
   }
  ],
  "listings": [
-  {
-   "id": "codeforces-2305",
-   "category": "competition",
-   "title": "Codeforces Round 1143 (Div. 3)",
-   "org": "Codeforces",
-   "summary": "A beginner-friendly online programming contest. You get 2.5 hours to solve as many problems as you can, in Python, C++, Java or another language, and you get a rating after your first contest.",
-   "url": "https://codeforces.com/contests/2305",
-   "format": "remote",
-   "reach": "national",
-   "where": "",
-   "places": [],
-   "localMiles": null,
-   "grades": [
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
-   "cost": "Free",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-24",
-   "deadlineConfirmed": true,
-   "deadlineNote": "Starts Thu, Dec 24, 9:35 AM Eastern. Register before then.",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "Thu, Dec 24, 9:35 AM ET, 2.5 hours",
-   "days": null,
-   "goals": [
-    "resume",
-    "dream-college"
-   ],
-   "tags": [
-    "coding",
-    "programming",
-    "computer science",
-    "math",
-    "competition",
-    "technology"
-   ],
-   "source": "codeforces",
-   "lastVerified": "2026-12-17"
-  },
   {
    "id": "codeforces-2300",
    "category": "competition",
@@ -141,131 +93,6 @@
     "technology"
    ],
    "source": "codeforces",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-cbup-27-13135916-de-jmb",
-   "category": "internship",
-   "title": "Student Trainee (Realty)",
-   "org": "Bureau of Land Management",
-   "summary": "This Pathways Internship with the Bureau of Land Management offers paid training and potential for permanent employment.",
-   "url": "https://www.usajobs.gov:443/job/896498100",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Salt Lake City, Utah",
-     "x": 275.1,
-     "y": 231,
-     "lat": 40.7595,
-     "lng": -111.8882
-    },
-    {
-     "label": "Seattle, Washington",
-     "x": 153.9,
-     "y": 56,
-     "lat": 47.6036,
-     "lng": -122.3294
-    },
-    {
-     "label": "Phoenix, Arizona",
-     "x": 246.1,
-     "y": 383.4,
-     "lat": 33.4483,
-     "lng": -112.0758
-    },
-    {
-     "label": "Los Angeles, California",
-     "x": 143.8,
-     "y": 349.4,
-     "lat": 34.0535,
-     "lng": -118.245
-    },
-    {
-     "label": "San Francisco, California",
-     "x": 95.7,
-     "y": 255.2,
-     "lat": 37.7771,
-     "lng": -122.4196
-    },
-    {
-     "label": "Denver, Colorado",
-     "x": 381,
-     "y": 266.7,
-     "lat": 39.74,
-     "lng": -104.9923
-    },
-    {
-     "label": "Washington, District of Columbia",
-     "x": 830.1,
-     "y": 261,
-     "lat": 38.8904,
-     "lng": -77.032
-    },
-    {
-     "label": "Miami, Florida",
-     "x": 824.8,
-     "y": 544.2,
-     "lat": 25.729,
-     "lng": -80.2374
-    },
-    {
-     "label": "Atlanta, Georgia",
-     "x": 725.7,
-     "y": 388.3,
-     "lat": 33.7483,
-     "lng": -84.3911
-    },
-    {
-     "label": "Chicago, Illinois",
-     "x": 654.6,
-     "y": 222.4,
-     "lat": 41.8842,
-     "lng": -87.6324
-    },
-    {
-     "label": "Indianapolis, Indiana",
-     "x": 682.1,
-     "y": 264.8,
-     "lat": 39.7669,
-     "lng": -86.15
-    },
-    {
-     "label": "New Orleans, Louisiana",
-     "x": 632.4,
-     "y": 477.4,
-     "lat": 29.9537,
-     "lng": -90.0777
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-28",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "Approximately 30 hours per week",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "business and industry student trainee"
-   ],
-   "source": "usajobs",
    "lastVerified": "2026-12-17"
   },
   {
@@ -1381,6 +1208,54 @@
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-23"
+  },
+  {
+   "id": "usajobs-cedc-27-13151365-pi",
+   "category": "internship",
+   "title": "Student Trainee (General)",
+   "org": "U.S. Army Corps of Engineers",
+   "summary": "Position(s) will be filled under the Department of the Army Pathways Intern Program.",
+   "url": "https://www.usajobs.gov:443/job/897910600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Benton, Illinois",
+     "x": 640.8,
+     "y": 306.2,
+     "lat": 37.9968,
+     "lng": -88.9214
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-24",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-24"
   },
   {
    "id": "competition-musical-theater-songwriting-2027",
