@@ -1,4 +1,4 @@
-{"generatedAt":"2026-12-24T17:19:36.616Z","today":"2026-12-24","credit":{"name":"O*NET Web Services","url":"https://services.onetcenter.org/"},
+{"generatedAt":"2026-12-26T16:28:17.336Z","today":"2026-12-26","credit":{"name":"O*NET Web Services","url":"https://services.onetcenter.org/"},
 "careers":[
 {"code":"13-2011.00","title":"Accountants & Auditors","bright":true,"also":["Accountant","Accounting Officer","Audit Partner","Auditor","Cost Accountant","CPA (Certified Public Accountant)","Financial Auditor","Financial Reporting Accountant"],"terms":["conventional interests","report","budgetary data","information","accounting record","advice","accounting system","legal proceeding","accountant","financial information"],"fetchedOn":"2026-12-18"},
 {"code":"27-2011.00","title":"Actors","bright":false,"also":["Actress","Comedian","Community Theater Actor","Entertainer","Film Actor","Motion Capture Actor","Role Player","Tour Actor"],"terms":["audience","body movement","script","gesture","role","television","audition for roles","artistic","action"],"fetchedOn":"2026-12-18"},

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-24T17:19:33.215Z",
- "today": "2026-12-24",
+ "generatedAt": "2026-12-26T16:28:14.270Z",
+ "today": "2026-12-26",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
@@ -43,58 +43,10 @@
    "id": "codeforces",
    "name": "Codeforces",
    "url": "https://codeforces.com/",
-   "count": 4
+   "count": 3
   }
  ],
  "listings": [
-  {
-   "id": "codeforces-2300",
-   "category": "competition",
-   "title": "Codeforces Round 1144 (Div. 2)",
-   "org": "Codeforces",
-   "summary": "An online programming contest for students who have practiced a few contests already. You get 2 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
-   "url": "https://codeforces.com/contests/2300",
-   "format": "remote",
-   "reach": "national",
-   "where": "",
-   "places": [],
-   "localMiles": null,
-   "grades": [
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
-   "cost": "Free",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-26",
-   "deadlineConfirmed": true,
-   "deadlineNote": "Starts Sat, Dec 26, 9:35 AM Eastern. Register before then.",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "Sat, Dec 26, 9:35 AM ET, 2 hours",
-   "days": null,
-   "goals": [
-    "resume",
-    "dream-college"
-   ],
-   "tags": [
-    "coding",
-    "programming",
-    "computer science",
-    "math",
-    "competition",
-    "technology"
-   ],
-   "source": "codeforces",
-   "lastVerified": "2026-12-17"
-  },
   {
    "id": "usajobs-deca-27-13149381-pw-de",
    "category": "internship",
