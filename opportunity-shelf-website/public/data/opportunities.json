@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T16:28:14.270Z",
- "today": "2026-12-26",
+ "generatedAt": "2026-12-29T18:06:52.168Z",
+ "today": "2026-12-29",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
@@ -13,7 +13,7 @@
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 21
+   "count": 18
   },
   {
    "id": "microsoft-learn",
@@ -47,198 +47,6 @@
   }
  ],
  "listings": [
-  {
-   "id": "usajobs-deca-27-13149381-pw-de",
-   "category": "internship",
-   "title": "Student Trainee (Sales Store Checker)",
-   "org": "Defense Commissary Agency",
-   "summary": "HOLIDAY SEASON EMPLOYMENT OPPORTUNITIES FOR STUDENTS AT LEAST 16 YEARS OF AGE This is a temporary appointment not to exceed 90 days to perform labor-intensive tasks during the holiday season.",
-   "url": "https://www.usajobs.gov:443/job/897278100",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Fort Knox, Kentucky",
-     "x": 690.3,
-     "y": 303.8,
-     "lat": 37.898,
-     "lng": -85.9023
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-28",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "May be subject to shift work and irregular tours of duty including nightds, weekends, and/or holdiays.   The work schedule cannot interfere with academic schedule.",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "supply student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-18"
-  },
-  {
-   "id": "codeforces-2301",
-   "category": "competition",
-   "title": "Good Bye 2026",
-   "org": "Codeforces",
-   "summary": "An online programming contest for students who have practiced a few contests already. You get 3 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
-   "url": "https://codeforces.com/contests/2301",
-   "format": "remote",
-   "reach": "national",
-   "where": "",
-   "places": [],
-   "localMiles": null,
-   "grades": [
-    6,
-    7,
-    8,
-    9,
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
-   "cost": "Free",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-29",
-   "deadlineConfirmed": true,
-   "deadlineNote": "Starts Tue, Dec 29, 9:35 AM Eastern. Register before then.",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "Tue, Dec 29, 9:35 AM ET, 3 hours",
-   "days": null,
-   "goals": [
-    "resume",
-    "dream-college"
-   ],
-   "tags": [
-    "coding",
-    "programming",
-    "computer science",
-    "math",
-    "competition",
-    "technology"
-   ],
-   "source": "codeforces",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-char-27-13137269-pi",
-   "category": "internship",
-   "title": "Student Trainee (Public Affairs)",
-   "org": "US Army Civilian Human Resources Agency",
-   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
-   "url": "https://www.usajobs.gov:443/job/896373600",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Fort Shafter, Hawaii",
-     "x": 310.1,
-     "y": 520.9,
-     "lat": 21.35,
-     "lng": -157.89
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-30",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "information and arts student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
-   "id": "usajobs-char-27-13138251-pi",
-   "category": "internship",
-   "title": "Student Trainee (Public Affairs)",
-   "org": "US Army Civilian Human Resources Agency",
-   "summary": "The Student Intern Program provides selectees an exciting opportunity to embark on a training and development path for a successful career as an Army Civilian employee.",
-   "url": "https://www.usajobs.gov:443/job/896380200",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Sacramento, California",
-     "x": 114.9,
-     "y": 242.9,
-     "lat": 38.5791,
-     "lng": -121.491
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "Paid",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-30",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "information and arts student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
   {
    "id": "scholarship-courage-to-grow",
    "category": "scholarship",
@@ -524,7 +332,7 @@
   {
    "id": "codeforces-2307",
    "category": "competition",
-   "title": "Codeforces Round (Div. 2)",
+   "title": "Codeforces Round 1145 (Div. 2)",
    "org": "Codeforces",
    "summary": "An online programming contest for students who have practiced a few contests already. You get 2 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
    "url": "https://codeforces.com/contests/2307",
@@ -567,7 +375,7 @@
     "technology"
    ],
    "source": "codeforces",
-   "lastVerified": "2026-12-17"
+   "lastVerified": "2026-12-29"
   },
   {
    "id": "scholarship-jfk-profile-in-courage-2027",
@@ -660,6 +468,54 @@
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "codeforces-2308",
+   "category": "competition",
+   "title": "Educational Codeforces Round 198 (Rated for Div. 2)",
+   "org": "Codeforces",
+   "summary": "An online programming contest for students who have practiced a few contests already. You get 2 hours to solve problems that get harder as you go, in Python, C++, Java or another language.",
+   "url": "https://codeforces.com/contests/2308",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Free. Make a free Codeforces account and register on the contest page before it starts.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-12",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Starts Tue, Jan 12, 9:35 AM Eastern. Register before then.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Tue, Jan 12, 9:35 AM ET, 2 hours",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "programming",
+    "computer science",
+    "math",
+    "competition",
+    "technology"
+   ],
+   "source": "codeforces",
+   "lastVerified": "2026-12-29"
   },
   {
    "id": "usajobs-cedc-27-13151069-pi",
