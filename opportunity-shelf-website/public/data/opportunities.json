@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T18:06:52.168Z",
- "today": "2026-12-29",
+ "generatedAt": "2026-12-30T22:45:13.723Z",
+ "today": "2026-12-30",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
@@ -13,7 +13,7 @@
    "id": "usajobs",
    "name": "USAJOBS",
    "url": "https://www.usajobs.gov/",
-   "count": 18
+   "count": 19
   },
   {
    "id": "microsoft-learn",
@@ -1200,6 +1200,54 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "usajobs-27-ndtx-13153356-vnls",
+   "category": "internship",
+   "title": "Summer College Interns - Civil Division (Student Non-Law Volunteer)",
+   "org": "Executive Office for U.S. Attorneys and the Office of the U.S. Attorneys",
+   "summary": "Applications will only be accepted until 01/29/2027, no late applications will be accepted.",
+   "url": "https://www.usajobs.gov:443/job/898171600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Dallas, Texas",
+     "x": 510.8,
+     "y": 421.1,
+     "lat": 32.7782,
+     "lng": -96.7954
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "See posting",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-29",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "general student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2026-12-30"
   },
   {
    "id": "usajobs-27-ndtx-13149943-vnls",
