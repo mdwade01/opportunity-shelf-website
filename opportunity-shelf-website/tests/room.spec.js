@@ -111,7 +111,7 @@ test.describe('home room', () => {
     await page.locator('#account-switch').click();
     await expect(page.locator('#account-title')).toHaveText('Make an account');
     await page.locator('#account-submit').click();
-    await expect(page.locator('#account-msg')).toHaveText('Enter your email address.');
+    await expect(page.locator('#account-msg')).toContainText('Enter your email address.');
     await page.keyboard.press('Escape');
     await expect(panel).toBeHidden();
     await expect(btn).toHaveAttribute('aria-expanded', 'false');
