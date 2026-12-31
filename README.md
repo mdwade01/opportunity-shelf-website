@@ -2,7 +2,7 @@
 
 A 3D website where students find volunteering, internships, camps, scholarships and certificates that fit them.
 
-Live site: https://opportunityshelf.vercel.app
+Live site: https://opportunityshelf.com
 
 By Morgan Wade, MW Enterprises.
 
