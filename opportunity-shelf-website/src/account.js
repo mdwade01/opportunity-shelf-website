@@ -29,6 +29,7 @@ const COPY = {
   login: { title: 'Welcome back', sub: 'Log into your Opportunity Shelf account', submit: 'Log in', pitch: 'sign up to keep track of your saved opportunities and preferences', other: 'Sign up' },
   signup: { title: 'Make an account', sub: 'Save your opportunities and preferences', submit: 'Sign up', pitch: 'already have an account?', other: 'Log in' },
   verify: { title: 'Check your email', sub: 'We sent you a 6-digit code', submit: 'Confirm', pitch: 'wrong email?', other: 'Start over' },
+  'login-code': { title: 'Check your email', sub: 'New device, so we sent a 6-digit code', submit: 'Confirm', pitch: 'wrong account?', other: 'Start over' },
   'reset-request': { title: 'Reset password', sub: 'We’ll email you a code', submit: 'Send code', pitch: 'remembered it?', other: 'Log in' },
   google: { title: 'Almost done', sub: 'Finish your account to use Google', submit: 'Finish', pitch: 'rather use your email?', other: 'Log in' },
   'google-age': { title: 'Continue with Google', sub: 'First, your birth month and year', submit: 'Continue with Google', pitch: 'rather use your email?', other: 'Log in' },
@@ -542,7 +543,7 @@ export function setupAccount() {
     }
     if (['login', 'signup', 'reset-request'].includes(mode) && (!email.value.trim() || !email.checkValidity())) return say('Enter your email address.', email);
     if (['login', 'signup', 'reset'].includes(mode) && !pass.value) return say(mode === 'reset' ? 'Enter a new password.' : 'Enter your password.', pass);
-    if (['verify', 'reset'].includes(mode) && !/^\d{6}$/.test(code.value.trim())) return say('Enter the 6-digit code from your email.', code);
+    if (['verify', 'login-code', 'reset'].includes(mode) && !/^\d{6}$/.test(code.value.trim())) return say('Enter the 6-digit code from your email.', code);
     if (mode === 'reset' && !newPasswordPasses(mode)) return;
 
     if (mode === 'google-age') { if (ageCheckPasses()) await startGoogle({ ageVerified: true }); return; }
@@ -561,7 +562,12 @@ export function setupAccount() {
       if (mode === 'login') {
         const res = await c.client.signIn.create({ identifier: email.value.trim(), password: pass.value });
         if (res.status === 'complete') { justSignedIn = true; await c.setActive({ session: res.createdSessionId }); pass.value = ''; return; }
-        say('Check your email for a sign-in step, then try again.');
+        if (await askLoginCode(res)) return;
+        say('That didn’t finish. Try logging in again.');
+      } else if (mode === 'login-code') {
+        const res = await pending.attemptSecondFactor({ strategy: 'email_code', code: code.value.trim() });
+        if (res.status === 'complete') { justSignedIn = true; await c.setActive({ session: res.createdSessionId }); pending = null; return; }
+        say('That didn’t finish. Check the code and try again.', code);
       } else if (mode === 'signup') {
         // The birth date isn't stored: only that the person confirmed 13+ and when they agreed.
         pending = await c.client.signUp.create({
@@ -584,6 +590,7 @@ export function setupAccount() {
       } else if (mode === 'reset') {
         const res = await pending.attemptFirstFactor({ strategy: 'reset_password_email_code', code: code.value.trim(), password: pass.value });
         if (res.status === 'complete') { justSignedIn = true; await c.setActive({ session: res.createdSessionId }); pending = null; pass.value = ''; return; }
+        if (await askLoginCode(res)) return;
         setMode('login');
         say('Password saved. Log in with your new password.');
       }
@@ -594,6 +601,20 @@ export function setupAccount() {
     } finally {
       submitBtn.disabled = false;
     }
+  }
+
+  // Clerk's Device Trust: a right password on a device it hasn't seen also needs a code from the account's email.
+  // Sends the code and shows the box for it. False when this sign-in doesn't need (or can't use) an email code.
+  async function askLoginCode(res) {
+    if (!['needs_client_trust', 'needs_second_factor'].includes(res.status)) return false;
+    const factor = res.supportedSecondFactors?.find((f) => f.strategy === 'email_code');
+    if (!factor) return false;
+    await res.prepareSecondFactor({ strategy: 'email_code', emailAddressId: factor.emailAddressId });
+    pending = res;
+    pass.value = '';
+    code.value = '';
+    setMode('login-code'); code.focus();
+    return true;
   }
 
   btn.addEventListener('click', () => (panel.hidden ? open() : close()));
@@ -635,7 +656,7 @@ export function setupAccount() {
   // Development-only hook so tests can show the signed-in look without a live Clerk session.
   if (import.meta.env.DEV) {
     window.__account = {
-      preview(user, client) { previewing = true; clerk = { user, client, signOut: async () => {}, addListener() {} }; renderButton(); },
+      preview(user, client, setActive) { previewing = true; clerk = { user, client, setActive, signOut: async () => {}, addListener() {} }; renderButton(); },
       welcome,
       finishGoogle,
     };
