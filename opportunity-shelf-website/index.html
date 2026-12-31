@@ -51,7 +51,7 @@
           <input id="acc-username" name="username" autocomplete="username" minlength="4" maxlength="24" pattern="[A-Za-z0-9_\-]{4,24}" aria-describedby="acc-username-hint">
           <p class="acc-hint" id="acc-username-hint">4 to 24 letters, numbers, - or _. Don't use your real name.</p>
         </div>
-        <div class="acc-field" data-modes="verify reset">
+        <div class="acc-field" data-modes="verify login-code reset">
           <label for="acc-code">Code from your email</label>
           <input id="acc-code" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6">
         </div>
@@ -80,7 +80,7 @@
           <p class="account-hand acc-opps">Opportunities</p>
           <ul class="acc-list" id="acc-list" hidden></ul>
         </div>
-        <button type="submit" class="account-submit" id="account-submit" data-modes="login signup verify reset-request reset google google-age">Log in</button>
+        <button type="submit" class="account-submit" id="account-submit" data-modes="login signup verify login-code reset-request reset google google-age">Log in</button>
         <p class="account-msg" id="account-msg" role="status"></p>
         <p class="account-legal" data-modes="login">By logging in, you agree to our <a href="legal.html" target="_blank" rel="noopener">Terms and Privacy</a>.</p>
         <div class="account-actions" data-modes="account">
@@ -88,9 +88,9 @@
           <button type="button" class="account-delete" id="account-delete">Delete my account</button>
         </div>
       </form>
-      <hr class="account-rule" data-modes="login signup verify reset-request reset google google-age">
-      <p class="account-hand account-pitch" id="account-pitch" data-modes="login signup verify reset-request reset google google-age">sign up to keep track of your saved opportunities and preferences</p>
-      <button type="button" class="account-switch" id="account-switch" data-modes="login signup verify reset-request reset google google-age">Sign up</button>
+      <hr class="account-rule" data-modes="login signup verify login-code reset-request reset google google-age">
+      <p class="account-hand account-pitch" id="account-pitch" data-modes="login signup verify login-code reset-request reset google google-age">sign up to keep track of your saved opportunities and preferences</p>
+      <button type="button" class="account-switch" id="account-switch" data-modes="login signup verify login-code reset-request reset google google-age">Sign up</button>
     </section>
   </header>
 
