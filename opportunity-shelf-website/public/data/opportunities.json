@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:30:37.351Z",
+ "generatedAt": "2026-12-31T14:42:40.122Z",
  "today": "2026-12-31",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -7,7 +7,7 @@
    "id": "curated",
    "name": "Checked by Opportunity Shelf",
    "url": null,
-   "count": 158
+   "count": 165
   },
   {
    "id": "usajobs",
@@ -585,6 +585,47 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "scholarship-amazon-future-engineer-2027",
+   "category": "scholarship",
+   "title": "Amazon Future Engineer Scholarship",
+   "org": "Amazon Future Engineer (run by Scholarship America)",
+   "summary": "Up to $40,000 for seniors heading into software or automation engineering degrees, plus mentoring and a chance at a paid Amazon internship.",
+   "url": "https://www.amazonfutureengineer.com/scholarships",
+   "applyUrl": "https://scholarshipamerica.org/scholarship/amazonfutureengineer/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "U.S. high school seniors with financial need and at least a 2.3 GPA who have taken a computer science, engineering or robotics class (or take Amazon's assessment), are authorized to work in the U.S., and plan a bachelor's in computer science, engineering or a related field.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Up to $10,000 a year for 4 years ($40,000), plus an internship offer chance",
+   "deadline": "2027-01-05",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Application due January 5, 2027; teacher recommendation due January 8.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "computer science",
+    "coding",
+    "engineering",
+    "robotics",
+    "technology",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "codeforces-2306",
    "category": "competition",
    "title": "Hello 2027",
@@ -639,6 +680,7 @@
    "org": "Taco Bell Foundation",
    "summary": "Tell the story of your passion, your community and the impact you want to have, in a short video or an essay.",
    "url": "https://tacobellfoundation.org/live-mas-scholarship/",
+   "applyUrl": "https://apply.mykaleidoscope.com/program/livemas2027",
    "format": "remote",
    "reach": "national",
    "where": "",
@@ -682,6 +724,7 @@
    "org": "North Carolina School of Science and Mathematics",
    "summary": "A free, state-funded summer of science and math research on a North Carolina university campus, with housing and meals included.",
    "url": "https://www.ncssm.edu/summerventures",
+   "applyUrl": "https://www.ncssm.edu/admissions/apply",
    "format": "in-person",
    "reach": "local",
    "where": "",
@@ -752,6 +795,7 @@
    "org": "Girls Who Code",
    "summary": "A free online coding program you do at your own pace over six to seven weeks, with live events to meet people working in tech. No coding experience needed.",
    "url": "https://girlswhocode.com/programs/pathways",
+   "applyUrl": "https://girlswhocode.com/summerapply",
    "format": "remote",
    "reach": "national",
    "where": "",
@@ -951,6 +995,7 @@
    "org": "Ronald Reagan Presidential Foundation and Institute",
    "summary": "A renewable college scholarship for seniors who show leadership, drive, integrity and citizenship. The award repeats each year of college.",
    "url": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
+   "applyUrl": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
    "format": "remote",
    "reach": "national",
    "where": "",
@@ -1679,6 +1724,7 @@
    "org": "Asian & Pacific Islander American Scholars",
    "summary": "College scholarships for students with high financial need, with a focus on Asian American and Pacific Islander communities. Open to students of any background.",
    "url": "https://apiascholars.org/scholarships/application-support/faq/",
+   "applyUrl": "https://apiascholars.scholarshipapps.org/",
    "format": "remote",
    "reach": "national",
    "where": "",
@@ -1921,7 +1967,7 @@
    "where": "",
    "places": [
     {
-     "label": "https://maps.app.goo.gl/5JfPf1abX5c5QdUj6, Fort Dupont Park",
+     "label": "Fort Dupont Park",
      "x": 831.3,
      "y": 261,
      "lat": 38.8806,
@@ -3279,6 +3325,44 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "scholarship-horatio-alger-seniors-2027",
+   "category": "scholarship",
+   "title": "Horatio Alger State and Partner Scholarships (for Seniors)",
+   "org": "Horatio Alger Association",
+   "summary": "One application puts seniors with financial need in the running for dozens of Horatio Alger scholarships by state and by college, from $10,000 up.",
+   "url": "https://horatioalger.org/scholarships-and-services/undergraduate-scholarships/",
+   "applyUrl": "https://horatioalger.org/scholarship-eligibility/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "High school seniors starting a bachelor's degree in fall 2027 who have financial need. Some awards are only for certain states or colleges; the site's quiz shows which fit you.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Many awards, most $10,000 to $25,000",
+   "deadline": "2027-02-15",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Senior application period: December 1, 2026 to February 15, 2027.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "financial need",
+    "perseverance",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "scholarship-hsf-2027",
    "category": "scholarship",
    "title": "HSF Scholarship",
@@ -3410,6 +3494,45 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "scholarship-horatio-alger-national-juniors-2027",
+   "category": "scholarship",
+   "title": "Horatio Alger National Scholarship (for Juniors)",
+   "org": "Horatio Alger Association",
+   "summary": "A $25,000 college scholarship for juniors who have worked through hard times and have financial need. One application also covers Horatio Alger's state and partner scholarships.",
+   "url": "https://horatioalger.org/scholarships/",
+   "applyUrl": "https://horatioalger.org/scholarship-eligibility/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11
+   ],
+   "eligibility": "Current high school juniors planning to start a bachelor's degree in fall 2028, with financial need. Start with the eligibility quiz on their site.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "105 scholarships of $25,000",
+   "deadline": "2027-03-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Junior application period: December 1, 2026 to March 1, 2027.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "financial need",
+    "perseverance",
+    "community service",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "internship-nasa-ostem-summer-2027",
    "category": "internship",
    "title": "NASA OSTEM Internship, Summer 2027",
@@ -3506,6 +3629,45 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "scholarship-army-rotc-2027",
+   "category": "scholarship",
+   "title": "Army ROTC Four-Year Scholarship",
+   "org": "U.S. Army ROTC",
+   "summary": "Covers college tuition and fees, plus $420 a month and $1,200 a year for books, for students who join Army ROTC in college and serve as officers afterward.",
+   "url": "https://www.goarmy.com/careers-and-jobs/find-your-path/army-officers/rotc/scholarships",
+   "applyUrl": "https://www.goarmy.com/apply",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "U.S. citizens who have finished junior year, with at least a 2.50 unweighted GPA, an SAT or ACT score, and who pass the Army fitness test. Taking the scholarship means agreeing to serve in the Army, Army Reserve or National Guard after college.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Full tuition and fees, plus living and book money",
+   "deadline": "2027-03-08",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Round 2 is due January 18, 2027. The last round is due March 8, 2027, and you must start the application by March 4.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "military",
+    "leadership",
+    "government",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "camp-simons-nyu-science-explorations-2027",
    "category": "camp",
    "title": "Simons-NYU Science Explorations Program",
@@ -3556,6 +3718,7 @@
    "org": "Stossel in the Classroom",
    "summary": "Pick one of four current-events topics, like presidential powers or digital privacy, and write an essay. There are separate middle school and high school prizes.",
    "url": "https://stosselintheclassroom.org/essay-contest",
+   "applyUrl": "https://stosselintheclassroom.org/submit-essay-student",
    "format": "remote",
    "reach": "national",
    "where": "",
@@ -3642,6 +3805,44 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "scholarship-swe-first-year-2027",
+   "category": "scholarship",
+   "title": "SWE Emerging First Year Scholarships",
+   "org": "Society of Women Engineers",
+   "summary": "One application covers many Society of Women Engineers scholarships for students starting an engineering or tech degree. Applications open February 8, 2027.",
+   "url": "https://swe.org/scholarships-overview/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "Current high school seniors who will start their first year of an undergraduate engineering or technology degree in fall 2027.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Amounts vary by scholarship",
+   "deadline": "2027-03-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Opens February 8, 2027; due March 31, 2027.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "engineering",
+    "technology",
+    "women in stem",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "scholarship-barron-prize-2027",
@@ -4508,6 +4709,44 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "scholarship-bigfuture-2028",
+   "category": "scholarship",
+   "title": "BigFuture Scholarships",
+   "org": "College Board",
+   "summary": "Earn entries into $500 and $40,000 scholarship drawings by doing college-planning steps on your free BigFuture dashboard. No essay or minimum GPA.",
+   "url": "https://bigfuture.collegeboard.org/pay-for-college/bigfuture-scholarships",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    10,
+    11
+   ],
+   "eligibility": "Sophomores (class of 2029) and juniors (class of 2028) with a free College Board account. Each step has its own deadline for your class year, and finishing early earns more chances. Students whose families earn under $60,000 a year get extra chances.",
+   "cost": "Free",
+   "free": true,
+   "award": "$500 and $40,000 scholarships",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "college planning",
+    "no essay",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "certificate-openlearn-blood-and-the-respiratory-system",
@@ -7674,6 +7913,49 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "camp-kode-with-klossy-explore-ai",
+   "category": "camp",
+   "title": "Kode With Klossy: Explore AI Workshop",
+   "org": "Kode With Klossy",
+   "summary": "A free two-day workshop where you learn how AI models work and build your own image classifier. No coding experience needed. Summer camp applications open in February 2027.",
+   "url": "https://www.kodewithklossy.com/programs",
+   "format": "hybrid",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Young women and gender-expansive teens ages 13 to 18. Virtual, or in person in Oakland, Chicago and St. Louis.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "artificial intelligence",
+    "coding",
+    "computer science",
+    "technology",
+    "women in stem"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "certificate-openlearn-language-professional-life",
