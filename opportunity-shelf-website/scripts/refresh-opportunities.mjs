@@ -190,6 +190,17 @@ function report(before, after) {
   if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `## Opportunity Shelf, ${today}\n\n${text}\n`);
 }
 
+async function linkStatus(url) {
+  let res = await fetch(url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(15_000) });
+  // Some sites (Kaggle) answer HEAD with 404 but serve the page to a normal GET, so retry those with GET too.
+  if ([403, 404, 405, 410].includes(res.status)) {
+    await res.body?.cancel();
+    res = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(15_000) });
+  }
+  await res.body?.cancel();
+  return res.status;
+}
+
 // A listing whose page is gone (404/410) is dropped if it came from a feed; hand-checked ones stay
 // but get a warning so they can be fixed in data/curated.json.
 // Eight at a time, so a long list doesn't open hundreds of connections at once.
@@ -197,20 +208,20 @@ async function checkLinks(list) {
   const gone = new Set();
   await eachLimit([...list], 8, async (l) => {
     try {
-      let res = await fetch(l.url, { method: 'HEAD', redirect: 'follow', signal: AbortSignal.timeout(15_000) });
-      // Some sites (Kaggle) answer HEAD with 404 but serve the page to a normal GET, so retry those with GET too.
-      if ([403, 404, 405, 410].includes(res.status)) {
-        await res.body?.cancel();
-        res = await fetch(l.url, { redirect: 'follow', signal: AbortSignal.timeout(15_000) });
-      }
-      await res.body?.cancel();
-      if (res.status === 404 || res.status === 410) {
-        warnings.push(`${l.source}/${l.id}: link is gone (${res.status}) ${l.url}`);
+      const status = await linkStatus(l.url);
+      if (status === 404 || status === 410) {
+        warnings.push(`${l.source}/${l.id}: link is gone (${status}) ${l.url}`);
         if (l.source !== 'curated') gone.add(l);
       }
     } catch (err) {
       warnings.push(`${l.source}/${l.id}: couldn't open ${l.url} (${err.name})`);
     }
+    // An application page that's gone: Apply? goes to the official page instead until it's fixed.
+    if (!l.applyUrl) return;
+    const applyStatus = await linkStatus(l.applyUrl).catch(() => 0);
+    if (applyStatus !== 404 && applyStatus !== 410) return;
+    warnings.push(`${l.source}/${l.id}: application link is gone (${applyStatus}) ${l.applyUrl}`);
+    delete l.applyUrl;
   });
   for (let i = list.length - 1; i >= 0; i--) if (gone.has(list[i])) list.splice(i, 1);
 }
