@@ -58,6 +58,8 @@
         <div class="acc-field" data-modes="login signup reset">
           <label for="acc-pass" id="acc-pass-label">Password</label>
           <input id="acc-pass" name="password" type="password" autocomplete="current-password" minlength="8">
+          <!-- Ticks off each password rule while typing (src/password.js). Hidden when logging in. -->
+          <ul class="acc-rules" id="acc-rules" aria-label="Your password needs" data-modes="signup reset"></ul>
         </div>
         <p class="account-hand account-forgot" data-modes="login">Forgot your password? <button type="button" class="account-reset" id="account-reset">Reset</button></p>
         <!-- Sign-up (and Google, before it opens): a neutral age question (nothing pre-picked), and agreement to the terms. -->
