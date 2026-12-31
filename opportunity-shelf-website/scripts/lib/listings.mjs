@@ -27,6 +27,7 @@ export function makeNormalizer({ zips, project, today, warnings }) {
     if (!FORMATS.has(l.format)) problems.push(`format must be ${[...FORMATS].join(', ')}`);
     if (!REACH.has(l.reach)) problems.push('reach must be national or local');
     if (!Array.isArray(l.grades) || !l.grades.length) problems.push('grades must list at least one grade (6-12, 13 = out of high school)');
+    if (l.applyUrl && !/^https:\/\//.test(l.applyUrl)) warnings.push(`${where}: applyUrl ignored, it must start with https://`);
     if (problems.length) { warnings.push(`${where} skipped: ${problems.join('; ')}`); return null; }
 
     let deadline = l.deadline ?? null;
@@ -54,6 +55,8 @@ export function makeNormalizer({ zips, project, today, warnings }) {
 
     return {
       id: l.id, category: l.category, title: l.title.trim(), org: l.org.trim(), summary: l.summary.trim(), url: l.url,
+      // applyUrl: where the Apply? button goes, when the application has its own page.
+      ...(/^https:\/\//.test(l.applyUrl ?? '') ? { applyUrl: l.applyUrl } : {}),
       format: l.format, reach: l.reach, where: l.where ?? '', places, localMiles: l.localMiles ?? null,
       grades: [...new Set(l.grades.map(Number))].sort((a, b) => a - b),
       // 13 = out of high school (College and Not in school). outOnly narrows it to one of them.
