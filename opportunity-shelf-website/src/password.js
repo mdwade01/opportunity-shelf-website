@@ -33,6 +33,12 @@ export function passwordProblem(password, { email = '', username = '' } = {}) {
   return parts.join(' ');
 }
 
+// What to say under the password box. The checklist beside it covers the plain rules, so this is only the rest.
+export function passwordNote(password, problem) {
+  if (!password || PASSWORD_RULES.every((r) => r.ok(password))) return password ? problem : '';
+  return problem.match(/Spaces, emoji.*?symbols\./)?.[0] ?? '';
+}
+
 export function usernameProblem(value) {
   const name = value.trim();
   if (!name) return 'Pick a username.';
@@ -65,6 +71,13 @@ const TAKEN = {
   username: 'That username is taken. Try another one.',
   email_address: 'An account already uses that email. Log in instead.',
 };
+
+// Which box Clerk's first complaint is about: 'email', 'username', 'password' or '' when it's none of them.
+export function errorField(err) {
+  const e = err?.errors?.[0];
+  const about = `${e?.code ?? ''} ${e?.meta?.paramName ?? e?.meta?.param_name ?? ''}`;
+  return about.match(/password|username|email/)?.[0] ?? '';
+}
 
 // Every reason Clerk gave, not just the first.
 export function explainErrors(err, fallback) {

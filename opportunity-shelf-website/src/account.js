@@ -9,7 +9,7 @@ import { store } from './store.js';
 import { CATEGORIES } from './config.js';
 import { loadOpportunities } from './opportunities.js';
 import { primeMusic, startOnboarding } from './onboarding.js';
-import { PASSWORD_RULES, explainErrors, passwordProblem, usernameProblem } from './password.js';
+import { PASSWORD_RULES, errorField, explainErrors, passwordNote, passwordProblem, usernameProblem } from './password.js';
 import './password.css';
 
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -109,10 +109,31 @@ export function setupAccount() {
       return li;
     }));
   }
-  let listing = false; // the message is a list of things to fix, so it shrinks as they're fixed
+  // Each sign-up box has its own note underneath for what's wrong with it, so nothing piles up under the button.
+  const notes = new Map([email, username, pass, month, year, agree].map((el) => [el, null]));
+  for (const [el, after] of [[email, email], [username, $('acc-username-hint')], [pass, rules], [month, month.parentElement], [agree, agree.closest('label')]]) {
+    const p = document.createElement('p');
+    p.className = 'acc-note';
+    p.id = `${el.id}-note`;
+    p.hidden = true;
+    after.after(p);
+    notes.set(el, p);
+  }
+  notes.set(year, notes.get(month)); // one note for the month and year together
+  function note(el, text) {
+    const p = notes.get(el);
+    p.textContent = text;
+    p.hidden = !text;
+    const ids = (el.getAttribute('aria-describedby') || '').split(' ').filter((id) => id && id !== p.id);
+    if (text) ids.push(p.id);
+    if (ids.length) el.setAttribute('aria-describedby', ids.join(' ')); else el.removeAttribute('aria-describedby');
+    if (text) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+  }
+  const clearNotes = () => notes.forEach((p, el) => note(el, ''));
+  let listing = false; // the notes are up after a try at signing up, so each goes away as its box is fixed
   form.addEventListener('input', (e) => {
     if (e.target === pass) showRules();
-    if (listing) showTodo(panel.dataset.mode);
+    if (listing) showTodo(panel.dataset.mode); else if (notes.has(e.target)) note(e.target, '');
   });
   form.addEventListener('reset', () => { listing = false; setTimeout(showRules); }); // the boxes empty just after this event
   // Sign up and New password: everything that needs fixing, all at once. Returns the first box to fix, if any.
@@ -129,8 +150,11 @@ export function setupAccount() {
       signup && !agree.checked && ['Check the box to agree to the Terms and Privacy.', agree],
     ].filter(Boolean);
     rules.classList.toggle('is-checked', Boolean(problem));
-    if (problem) pass.setAttribute('aria-invalid', 'true'); else pass.removeAttribute('aria-invalid');
-    msg.textContent = todo.map(([text]) => (todo.length > 1 ? `• ${text}` : text)).join('\n');
+    clearNotes();
+    msg.textContent = '';
+    // The checklist already shows which password rules are missing; its note only adds what the checklist can't.
+    todo.forEach(([text, el]) => note(el, el === pass ? passwordNote(pass.value, text) : text));
+    if (problem) pass.setAttribute('aria-invalid', 'true');
     listing = todo.length > 0;
     return todo[0]?.[1];
   }
@@ -154,7 +178,7 @@ export function setupAccount() {
     $('account-switch').textContent = c.other;
     $('acc-pass-label').textContent = mode === 'reset' ? 'New password' : 'Password';
     if (['signup', 'reset'].includes(mode)) pass.setAttribute('aria-describedby', 'acc-rules'); else pass.removeAttribute('aria-describedby');
-    pass.removeAttribute('aria-invalid');
+    clearNotes();
     rules.classList.remove('is-checked');
     listing = false;
     showRules();
@@ -370,7 +394,14 @@ export function setupAccount() {
   }
 
   // ---------- actions ----------
-  const say = (text, focusEl) => { msg.textContent = text; focusEl?.focus(); };
+  // Sign-up problems with one box go under that box; everything else goes under the button.
+  const say = (text, focusEl) => {
+    const beside = notes.has(focusEl) && ['signup', 'google', 'google-age', 'reset'].includes(panel.dataset.mode);
+    clearNotes();
+    msg.textContent = beside ? '' : text;
+    if (beside) note(focusEl, text);
+    focusEl?.focus();
+  };
   const notOn = () => say('Accounts aren’t switched on yet. Your saved opportunities stay on this device for now.');
   const signupMeta = () => ({ ageConfirmed13: true, termsVersion: TERMS_VERSION, agreedAt: new Date().toISOString() });
 
@@ -524,7 +555,9 @@ export function setupAccount() {
         say('Password saved. Log in with your new password.');
       }
     } catch (err) {
-      say(clerkError(err, 'Something went wrong. Try again in a moment.'));
+      const field = { email, username, password: pass }[errorField(err)];
+      listing = false;
+      say(clerkError(err, 'Something went wrong. Try again in a moment.'), field?.closest('.acc-field').hidden ? null : field);
     } finally {
       submitBtn.disabled = false;
     }
