@@ -6,8 +6,6 @@
 // Accounts are 13+ only: a neutral birth month/year question, asked before any account step,
 // Google included. The birth month and year are never sent or stored; only "confirmed 13+" is.
 import { store } from './store.js';
-import { CATEGORIES } from './config.js';
-import { loadOpportunities } from './opportunities.js';
 import { primeMusic, startOnboarding } from './onboarding.js';
 import { NUMBERS_ONLY, PASSWORD_RULES, errorField, explainErrors, passwordNote, passwordProblem, usernameProblem } from './password.js';
 import './password.css';
@@ -19,10 +17,9 @@ const AGE_BLOCK = 'open-shelf:age-block'; // localStorage: until when (ms) this 
 const AGE_BLOCK_DAYS = 30; // the block lifts on its own, so a wrong year or a birthday this month isn't permanent
 const AGE_OK = 'open-shelf:age-ok'; // sessionStorage: '1' once the age question was passed in this tab (no birth date kept)
 const SIGNED_IN = 'open-shelf:signed-in'; // localStorage: '1' while an account is signed in here, so Clerk loads on the next visit
-const TERMS_VERSION = '2026-12-17'; // the Effective date at the top of public/legal.html
+const TERMS_VERSION = '2026-12-31'; // the Effective date at the top of public/legal.html
 const GOOGLE_RETURN = 'open-shelf:google'; // sessionStorage: what to finish after Google sends the person back
 const AVATAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.6" r="4.4" fill="#FF7A1F"/><path d="M3.6 21.4c0-4.9 3.8-8.1 8.4-8.1s8.4 3.2 8.4 8.1z" fill="#FF7A1F"/></svg>';
-const LIST_EMPTY = { saved: 'Nothing saved yet.', progress: 'Nothing marked applied yet.' };
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 const COPY = {
@@ -34,7 +31,6 @@ const COPY = {
   google: { title: 'Almost done', sub: 'Finish your account to use Google', submit: 'Finish', pitch: 'rather use your email?', other: 'Log in' },
   'google-age': { title: 'Continue with Google', sub: 'First, your birth month and year', submit: 'Continue with Google', pitch: 'rather use your email?', other: 'Log in' },
   reset: { title: 'New password', sub: 'Enter the code and a new password', submit: 'Save password', pitch: 'remembered it?', other: 'Log in' },
-  account: { title: 'Your account', sub: '', submit: '', pitch: '', other: '' },
 };
 
 // Age in whole years, counted from the end of the birth month (rounds toward younger, so an under-13 never gets through).
@@ -71,7 +67,8 @@ function hadSession() {
 
 const clerkError = explainErrors;
 
-export function setupAccount() {
+// `goHome` settles once the room is showing: the log-in panel opens there after logging out.
+export function setupAccount({ goHome = async () => {} } = {}) {
   const $ = (id) => document.getElementById(id);
   const btn = $('account-btn');
   const panel = $('account-panel');
@@ -226,7 +223,8 @@ export function setupAccount() {
   // Signed in: what's saved with the account and what's saved on this device are merged (store.merge:
   // the further-along status of each opportunity wins, the account's answers win where both have one),
   // and from then on every change is sent to the account 0.8 s after it's made.
-  // What leaves the device: prefs (ZIP, distance, grade, goal, college, interests, days) and the tracker,
+  // What leaves the device: prefs (ZIP, distance, grade, goal, college, interests, days), the tracker,
+  // the "Did you get in?" answers and the names of those listings (store.forAccount),
   // in the account's unsafeMetadata.openShelf (see public/legal.html, "If you have an account").
   let unsub = null, saveTimer = null, linkedId = null, syncError = '';
   const SYNC_FAILED = 'Couldn’t save your latest changes to your account. They’re still on this device, and we’ll try again with your next change.';
@@ -243,14 +241,13 @@ export function setupAccount() {
     saveTimer = null;
     const user = clerk?.user;
     if (!user || !linkedId) return;
-    const { prefs, tracker } = store.get();
     try {
-      await user.update({ unsafeMetadata: { ...user.unsafeMetadata, openShelf: { prefs, tracker, savedAt: new Date().toISOString() } } });
-      if (syncError) { syncError = ''; if (panel.dataset.mode === 'account' && msg.textContent === SYNC_FAILED) msg.textContent = ''; }
+      await user.update({ unsafeMetadata: { ...user.unsafeMetadata, openShelf: { ...store.forAccount(), savedAt: new Date().toISOString() } } });
+      if (syncError) { syncError = ''; changed(); }
     } catch (err) {
       console.warn('Could not save to account', err);
       syncError = SYNC_FAILED;
-      if (!panel.hidden && panel.dataset.mode === 'account') msg.textContent = SYNC_FAILED;
+      changed();
     }
   }
   // Sends a change that's still waiting (the tab is closing, or the person is signing out).
@@ -264,44 +261,25 @@ export function setupAccount() {
 
   const displayName = (user) => user.username || (user.primaryEmailAddress?.emailAddress || '').split('@')[0] || 'friend';
 
+  const changed = () => dispatchEvent(new Event('account-change')); // the profile page redraws (src/pages/profile.js)
+
   function renderButton() {
     const signedIn = Boolean(clerk?.user);
     btn.classList.toggle('is-avatar', signedIn);
     btn.innerHTML = signedIn ? AVATAR : '<span>Log in /</span> <span>Sign up</span>';
-    if (signedIn) btn.setAttribute('aria-label', 'Your account'); else btn.removeAttribute('aria-label');
+    if (signedIn) {
+      btn.setAttribute('aria-label', 'Your profile');
+      btn.removeAttribute('aria-expanded'); btn.removeAttribute('aria-controls'); // it opens a page now, not the panel
+    } else {
+      btn.removeAttribute('aria-label');
+      btn.setAttribute('aria-expanded', String(!panel.hidden)); btn.setAttribute('aria-controls', 'account-panel');
+    }
     document.body.classList.toggle('signed-in', signedIn);
     document.querySelectorAll('[data-device-note]').forEach((el) => { el.hidden = signedIn; });
     dispatchEvent(new Event('resize')); // the mirror heading makes room for the profile icon
-    if (!panel.hidden && signedIn && !justSignedIn) showAccount();
+    if (!panel.hidden && signedIn && !justSignedIn) close({ refocus: false });
+    changed();
   }
-  function showAccount() {
-    setMode('account');
-    $('account-username').textContent = displayName(clerk.user);
-    $('account-email').textContent = clerk.user.primaryEmailAddress?.emailAddress || '';
-    if (syncError) msg.textContent = syncError;
-    showList(null);
-  }
-
-  // Saved / Applied: the opportunities in each tracker state (stored as saved / progress).
-  const list = $('acc-list');
-  async function showList(status) {
-    panel.querySelectorAll('.acc-lists button').forEach((b) => b.setAttribute('aria-expanded', String(b.dataset.list === status)));
-    list.hidden = !status;
-    if (!status) return;
-    const ids = Object.entries(store.get().tracker).filter(([, s]) => s === status).map(([id]) => id);
-    if (!ids.length) { list.innerHTML = `<li class="acc-empty">${LIST_EMPTY[status]}</li>`; return; }
-    const byId = new Map(((await loadOpportunities().catch(() => null))?.listings ?? []).map((l) => [l.id, l]));
-    list.innerHTML = ids.map((id) => {
-      const l = byId.get(id);
-      const c = CATEGORIES.find((x) => x.id === (l?.category ?? id.split('-')[0]));
-      if (!l) return `<li>${c ? `${c.label}: ` : ''}a listing that has closed or left the shelf</li>`;
-      return `<li><a href="#/shelf/${l.category}">${c.label}: ${escapeHtml(l.title)}</a>, ${escapeHtml(l.org)}</li>`;
-    }).join('');
-  }
-  panel.querySelectorAll('.acc-lists button').forEach((b) => b.addEventListener('click', () => {
-    showList(b.getAttribute('aria-expanded') === 'true' ? null : b.dataset.list);
-  }));
-
   // "Welcome, NAME!" typed into the speech bubble, held long enough to read, then slid off screen.
   let welcomeRun = 0;
   async function welcome(name) {
@@ -364,7 +342,8 @@ export function setupAccount() {
   async function open(mode = 'login') {
     if (!panel.hidden || busy) return;
     bubble.hidden = true;
-    if (clerk?.user) showAccount(); else setMode(['signup', 'google'].includes(mode) ? mode : 'login');
+    if (clerk?.user) { location.hash = '#/profile'; return; }
+    setMode(['signup', 'google'].includes(mode) ? mode : 'login');
     panel.hidden = false;
     place();
     btn.setAttribute('aria-expanded', 'true');
@@ -379,14 +358,14 @@ export function setupAccount() {
       ));
     }
     await busy; busy = null;
-    ({ account: $('account-logout'), google: username, 'google-age': month }[panel.dataset.mode] || email).focus({ preventScroll: true });
+    ({ google: username, 'google-age': month }[panel.dataset.mode] || email).focus({ preventScroll: true });
     // Opening Log in / Sign up is the first moment Clerk loads for a signed-out visitor; it warms up while they type.
     if (KEY && !clerk) getClerk().then(renderButton).catch((err) => console.warn('Accounts unavailable', err));
   }
 
   async function close({ refocus = true } = {}) {
     if (panel.hidden || busy) return;
-    btn.setAttribute('aria-expanded', 'false');
+    if (!clerk?.user) btn.setAttribute('aria-expanded', 'false');
     if (reducedMotion()) {
       busy = panel.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 150, fill: 'forwards' }).finished;
     } else {
@@ -627,26 +606,31 @@ export function setupAccount() {
   });
   $('account-reset').addEventListener('click', () => setMode('reset-request'));
   $('account-google').addEventListener('click', () => startGoogle());
-  $('account-logout').addEventListener('click', async () => {
+  async function logout() {
     await flush();
     unlink();
     write(localStorage, SIGNED_IN, null);
     store.clear(); // a logged-out device doesn't keep the account's answers (cleared first: signing out reloads the page)
+    await goHome();
     await clerk?.signOut();
-    setMode('login');
+    if (previewing) { clerk = null; renderButton(); }
+    await open('login');
     say('You’re logged out.');
-  });
-  $('account-delete').addEventListener('click', async () => {
+  }
+  // Returns what went wrong, or nothing when it's done or was called off.
+  async function deleteAccount() {
     if (!confirm('Delete your Opportunity Shelf account? Your email, answers and saved opportunities will be removed. This can’t be undone.')) return;
     try {
       await clerk.user.delete();
       unlink();
       write(localStorage, SIGNED_IN, null);
       store.clear();
-      setMode('login');
+      if (previewing) { clerk = null; renderButton(); }
+      await goHome();
+      await open('login');
       say('Your account is deleted.');
-    } catch (err) { say(clerkError(err, 'Couldn’t delete the account. Try again, or email us.')); }
-  });
+    } catch (err) { return clerkError(err, 'Couldn’t delete the account. Try again, or email us.'); }
+  }
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) close(); });
   addEventListener('pointerdown', (e) => {
     if (!panel.hidden && !panel.contains(e.target) && !btn.contains(e.target)) close({ refocus: false });
@@ -656,7 +640,7 @@ export function setupAccount() {
   // Development-only hook so tests can show the signed-in look without a live Clerk session.
   if (import.meta.env.DEV) {
     window.__account = {
-      preview(user, client, setActive) { previewing = true; clerk = { user, client, setActive, signOut: async () => {}, addListener() {} }; renderButton(); },
+      preview(user, client, setActive) { previewing = true; clerk = { user, client, setActive, signOut: async () => {}, addListener() {} }; if (user?.id) linkStore(user); renderButton(); },
       welcome,
       finishGoogle,
     };
@@ -670,8 +654,17 @@ export function setupAccount() {
   const ready = KEY && (returning || hadSession())
     ? getClerk().then(renderButton).catch((err) => console.warn('Accounts unavailable', err))
     : Promise.resolve();
+  let settled = false;
+  ready.finally(() => { settled = true; changed(); });
   if (KEY && returning) ready.then(finishGoogle);
-  return { open, close, ready };
+  return {
+    open, close, ready, logout, deleteAccount,
+    // For the profile page: who's signed in, whether we're still finding out, and a failed save to mention.
+    profile: () => ({
+      loading: !settled && !clerk?.user,
+      user: clerk?.user ? { name: displayName(clerk.user), email: clerk.user.primaryEmailAddress?.emailAddress || '' } : null,
+      error: syncError,
+    }),
+  };
 }
 
-const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));

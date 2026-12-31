@@ -1,0 +1,83 @@
+/* The profile page (src/pages/profile.js): two cards on the About page's wood. Marcus approved the mockup 2026-12-31. */
+body[data-page="profile"] .account-btn.is-avatar { opacity: 0; pointer-events: none; visibility: hidden; } /* already on it */
+.pf-wrap { position: relative; max-width: 1160px; margin: 0 auto; padding: 20px 24px 56px; color: var(--ink); }
+.pf-wrap :is(h2, h3) { font-family: 'Anton', 'Bebas Neue', var(--title); font-weight: 400; letter-spacing: 0; line-height: 1.15; }
+.pf-title { margin-left: max(0px, 84px - max(24px, (100vw - 1112px) / 2)); min-height: 54px; display: flex; align-items: center; font-size: 2.75rem; color: #DFF1D3; text-transform: uppercase; outline: none; }
+.pf-cols { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 22px; align-items: start; margin-top: 20px; }
+.pf-card, .pf-sheet { background: #FFFDF8; border-radius: var(--radius); min-width: 0; }
+.pf-card { overflow: hidden; }
+.pf-wrap a { color: var(--f-blue); text-underline-offset: 3px; }
+
+.pf-id { background: #2AA9E3; color: #10202B; padding: 20px 20px 0; display: flex; align-items: flex-end; gap: 16px; }
+.pf-id > div { min-width: 0; padding-bottom: 16px; }
+.pf-person { width: 104px; height: 100px; flex: none; display: block; }
+.pf-name { font-size: 1.9rem; overflow-wrap: anywhere; }
+.pf-id p { font-size: var(--s-1); font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
+.pf-body { padding: 14px 20px 14px; display: grid; gap: 14px; }
+.pf-body dl { margin: 0; }
+.pf-body dl div { display: grid; grid-template-columns: 62px minmax(0, 1fr); padding: 8px 0; border-bottom: 1px solid #B9D3E0; }
+.pf-body dt { font-weight: 700; }
+.pf-body dd { margin: 0; overflow-wrap: anywhere; }
+.pf-body h4 { margin: 0 0 8px; font: 700 var(--s0)/1.4 var(--body); }
+.pf-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pf-chips li { background: #E2F5E5; color: var(--f-green); font: 700 var(--s-1)/1.4 var(--body); border-radius: var(--r-in); padding: 5px 11px; overflow-wrap: anywhere; min-width: 0; }
+.pf-links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.pf-links a, .pf-more a { font-weight: 700; font-size: .94rem; min-height: 44px; display: inline-flex; align-items: center; }
+.pf-account { border-top: var(--edge); padding-top: 14px; display: grid; gap: 2px; }
+.pf-wrap button, .pf-apply { font: 700 .94rem/1.1 var(--body); min-height: 44px; border-radius: var(--r-in); border: 0; padding: 0 16px; cursor: pointer; }
+.pf-logout { color: var(--ink); background: #fff; border: 1px solid rgba(43, 26, 16, .5) !important; }
+.pf-logout:hover, .pf-no:hover { background: #F3ECDF; }
+.pf-login { color: #fff; background: var(--blue); }
+.pf-login:hover, .pf-apply:hover { background: #1b47b8; }
+.pf-wrap .pf-delete, .pf-wrap .pf-link { background: none; font-weight: 600; font-size: var(--s-1); text-decoration: underline; text-underline-offset: 3px; padding: 0 6px; }
+.pf-delete { color: #A3211A; }
+.pf-link { color: var(--ink); }
+.pf-error { color: #A3211A; font-weight: 600; font-size: var(--s-1); }
+.pf-error:empty { display: none; }
+
+.pf-sheet { padding: 22px 26px 10px; }
+.pf-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.pf-h { font-size: 1.9rem; color: #2F7D22; }
+.pf-tabs { display: flex; gap: 4px; background: #EFE6D8; border-radius: 12px; padding: 4px; }
+.pf-tabs button { font-size: 1rem; color: var(--ink); background: none; }
+.pf-tabs button[aria-pressed="true"] { background: #2F7D22; color: #fff; }
+.pf-hint { margin: 10px 0 8px; font-size: .94rem; min-height: 1.55em; }
+.pf-rows { list-style: none; margin: 0; padding: 0; }
+.pf-rows li { border-top: 1px solid #B9D3E0; padding: 16px 0; }
+.pf-rows li:not(.pf-empty) { display: grid; grid-template-columns: 88px minmax(0, 1fr) auto; gap: 10px 18px; align-items: center; }
+.pf-empty { font-weight: 600; padding: 26px 0 !important; }
+.pf-stamp { border: 2px solid #B3261E; color: #B3261E; border-radius: 4px; text-align: center; padding: 6px 4px; font: 800 1.05rem/1.2 var(--body); }
+.pf-stamp small { display: block; font-size: .75rem; font-weight: 700; }
+.pf-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font: 700 .82rem/1.4 var(--body); }
+.pf-tag { border-radius: var(--r-in); padding: 2px 9px; background: #EFE6D8; }
+.pf-tag[data-cat="volunteer"] { background: #FCE3D2; color: #8A3D0C; }
+.pf-tag[data-cat="internship"] { background: #D5E8F1; color: #155A7C; }
+.pf-tag[data-cat="camp"] { background: #FBF0C6; color: #665000; }
+.pf-tag[data-cat="scholarship"] { background: #D8ECDA; color: #1F5A26; }
+.pf-tag[data-cat="certificate"] { background: #F9DCDA; color: #8E1C14; }
+.pf-tag[data-cat="competition"] { background: #FFE0F2; color: #8F1561; }
+.pf-soon { color: #8E1C14; }
+.pf-what h4 { margin: 5px 0 2px; font: 800 1.19rem/1.25 var(--display); overflow-wrap: anywhere; }
+.pf-what h4 a { color: inherit; text-decoration: none; }
+.pf-what h4 a:hover { text-decoration: underline; }
+.pf-what p { line-height: 1.4; font-size: .94rem; }
+.pf-what .pf-tags { font-size: .82rem; }
+.pf-act { display: grid; justify-items: center; }
+.pf-wrap .pf-apply { color: #fff; background: var(--blue); text-decoration: none; min-width: 104px; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; }
+.pf-ask > span { display: block; font-weight: 700; font-size: .94rem; margin-bottom: 4px; }
+.pf-ask > div { display: flex; gap: 8px; }
+.pf-yes { color: #fff; background: #2F7D22; }
+.pf-yes:hover { background: #266819; }
+.pf-no { color: var(--ink); background: #fff; border: 1px solid rgba(43, 26, 16, .5) !important; }
+.pf-result { font-weight: 800; min-height: 44px; min-width: 104px; box-sizing: border-box; border-radius: var(--r-in); padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; background: #E6E3DE; color: #4A3A2E; }
+.pf-result[data-result="yes"] { background: #D8ECDA; color: #1F5A26; }
+.pf-more { border-top: 1px solid #B9D3E0; padding: 4px 0; }
+
+@media (max-width: 860px) { .pf-cols { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 620px) {
+  .pf-wrap { padding: 20px 14px 32px; }
+  .pf-title { margin-left: 70px; font-size: 2.1rem; }
+  .pf-sheet { padding: 18px 16px 8px; }
+  .pf-rows li:not(.pf-empty) { grid-template-columns: 80px minmax(0, 1fr); gap: 10px 14px; }
+  .pf-act { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; }
+}

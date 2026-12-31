@@ -12,6 +12,7 @@ import { createMap } from './pages/map.js';
 import { createMirror } from './pages/mirror.js';
 import { createAbout } from './pages/about.js';
 import { createMorgan } from './pages/morgan.js';
+import { createProfile } from './pages/profile.js';
 import { bookcaseOpen } from './progress.js';
 import { revealRoom } from './loader.js';
 import { setupAccount } from './account.js';
@@ -48,7 +49,7 @@ async function boot() {
 
   const ctx = { stage, world, rig, cam };
   const pages = { home: createHome(ctx), shelf: createShelf(ctx), map: createMap(ctx), mirror: createMirror(ctx), about: createAbout(),
-    morgan: createMorgan() };
+    morgan: createMorgan(), profile: createProfile({ account: () => account, goHome: () => app.go('#/') }) };
 
   // ---------- routing ----------
   let current = null;
@@ -126,7 +127,7 @@ async function boot() {
   };
 
   if (manual) { await app.go(location.hash || '#/'); frame(0); } else { requestAnimationFrame(tick); await route(); }
-  account = setupAccount();
+  account = setupAccount({ goHome: async () => { if (current !== 'home') await app.go('#/'); } });
   // Signed-out visitors get a heads-up that their answers stay on this device; its buttons open the log-in panel on the home page.
   setupSaveWarning({ accountReady: account.ready, openAccount: async (mode) => { if (current !== 'home') await app.go('#/'); account.open(mode); } });
   await revealRoom(document.body.dataset.page === 'home');

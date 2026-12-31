@@ -60,7 +60,7 @@ export async function shelfFor(category, prefs) {
   for (const raw of data.listings) {
     if (raw.category !== category) continue;
     // The file is rebuilt every morning, but in case a day was missed: hide closed listings, roll monthly ones on.
-    const l = raw.recurring === 'monthly' ? { ...raw, deadline: lastDayOfMonth(today) } : raw;
+    const l = current(raw, today);
     if (l.deadline && l.deadline < today) continue;
     const m = matchOne(l, prefs, home, data.unitsPerMile, { zipsFailed });
     (m.fits ? fits : others).push(m);
@@ -73,6 +73,9 @@ export async function shelfFor(category, prefs) {
 // Deadlines are U.S. Eastern dates, so "today" is too.
 export const todayET = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
 const lastDayOfMonth = (iso) => { const [y, m] = iso.split('-').map(Number); return new Date(Date.UTC(y, m, 0)).toISOString().slice(0, 10); };
+
+// Monthly listings always point at the end of this month.
+export const current = (l, today) => (l.recurring === 'monthly' ? { ...l, deadline: lastDayOfMonth(today) } : l);
 
 export function matchOne(l, prefs, home, unitsPerMile, { zipsFailed = false } = {}) {
   const why = [];
@@ -194,6 +197,7 @@ export function whereLabel(l, m) {
 
 const DATE = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const SHORT = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+export const shortDate = (iso) => SHORT.format(new Date(`${iso}T00:00:00Z`));
 export const longDate = (iso) => DATE.format(new Date(`${iso}T00:00:00Z`));
 
 // The red "Apply by" stamp.
