@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
 import { openRoom, expectRoute, READY } from './helpers.js';
 
@@ -40,7 +41,9 @@ test('save for later moves through the tracker and is remembered', async ({ page
   await expect(btn).toHaveText('Save for later');
   await btn.click();
   await expect(cat.locator('.tracker')).toContainText('1 saved');
-  await btn.click();
+  await expect(btn).toHaveText('Saved');
+  const [tab] = await Promise.all([page.waitForEvent('popup'), cat.locator('.apply-btn').first().click()]);
+  await tab.close();
   await expect(cat.locator('.tracker')).toContainText('1 applied');
   await btn.click();
   await expect(cat.locator('.tracker')).toContainText('1 submitted');
@@ -48,6 +51,48 @@ test('save for later moves through the tracker and is remembered', async ({ page
   await page.reload();
   await page.waitForFunction(() => window.__app?.ready);
   await expect(page.locator('#page-category .tracker')).toContainText('1 submitted');
+});
+
+test('Apply? shows up once saved, opens the application page and moves the listing to Applied', async ({ page, context }) => {
+  await context.route('https://example.org/**', (route) => route.fulfill({ contentType: 'text/html', body: '<title>Official</title>' }));
+  await openRoom(page, '/#/shelf/scholarship', READY);
+  // This listing has its own application page.
+  await page.route('**/data/opportunities.json', async (route) => {
+    const data = JSON.parse(readFileSync(new URL('./fixtures/opportunities.json', import.meta.url), 'utf8'));
+    data.listings.find((l) => l.id === 'test-scholarship').applyUrl = 'https://example.org/apply-here';
+    await route.fulfill({ contentType: 'application/json', body: JSON.stringify(data) });
+  });
+  await page.reload();
+  await page.waitForFunction(() => window.__app?.ready);
+  const card = page.locator('.lib-card[data-id="test-scholarship"]');
+  const status = () => page.evaluate(() => JSON.parse(localStorage.getItem('open-shelf:v1')).tracker['test-scholarship']);
+  await expect(card.locator('.apply-btn')).toHaveCount(0);
+  await card.locator('.status-btn').click();
+  await expect(card.locator('.status-btn')).toHaveText('Saved');
+  await expect(card.locator('.apply-btn')).toHaveText('Apply?');
+
+  const [tab] = await Promise.all([page.waitForEvent('popup'), card.locator('.apply-btn').click()]);
+  await expect(tab).toHaveURL('https://example.org/apply-here');
+  await tab.close();
+  await expect(card.locator('.status-btn')).toHaveText('Applied. Mark submitted');
+  await expect(card.locator('.status-btn')).toBeFocused();
+  await expect(card.locator('.apply-btn')).toHaveCount(0);
+  await expect(page.locator('#page-category .tracker')).toContainText('1 applied');
+  expect(await status()).toBe('progress');
+
+  // It's in the account panel's Applied list.
+  await page.evaluate(() => window.__account.preview({ username: 'shelf_fan', primaryEmailAddress: { emailAddress: 'fan@example.com' }, unsafeMetadata: {}, update: async () => {} }));
+  await page.locator('#account-btn').click();
+  await page.locator('.acc-lists button', { hasText: 'Applied' }).click();
+  await expect(page.locator('#acc-list')).toContainText('Test Football Scholarship');
+  await page.keyboard.press('Escape');
+
+  // Only looked at the form: one press puts it back. Pressing Saved takes it off the list.
+  await card.locator('.apply-undo').click();
+  expect(await status()).toBe('saved');
+  await card.locator('.status-btn').click();
+  await expect(card.locator('.status-btn')).toHaveText('Save for later');
+  expect(await status()).toBeUndefined();
 });
 
 test('spines on the category page switch categories', async ({ page }) => {
@@ -76,7 +121,7 @@ test('competitions only fit when they match an interest you picked', async ({ pa
   await openRoom(page, '/#/shelf/competition', { ...READY, interests: ['art', 'planes', 'pilot'] });
   const cat = page.locator('#page-category');
   await expect(cat.locator('.lib-card')).toHaveCount(0);
-  await expect(cat.locator('.shelf-empty')).toContainText('for other grades, places or interests');
+  await expect(cat.locator('.shelf-empty:not(.filter-empty)')).toContainText('for other grades, places or interests');
   await cat.getByRole('button', { name: 'Show all 1 on this shelf' }).click();
   await expect(cat.locator('.lib-card[data-id="test-competition"] .card-unfit')).toContainText('About coding, not your interests');
   // No interests picked yet: nothing to match against, so it shows.
