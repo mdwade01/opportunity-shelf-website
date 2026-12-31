@@ -61,7 +61,7 @@ test('sign-up says everything wrong with the password at once, and one fix gets 
   await expect(page.locator('#account-title')).toHaveText('Check your email');
 });
 
-test('each other reason sits under its own box, and a taken username is named', async ({ page }) => {
+test('unfinished boxes get a red outline without notes, and a taken username is named', async ({ page }) => {
   await openSignup(page);
   await page.locator('#acc-email').fill('student');
   await page.locator('#acc-username').fill('12345');
@@ -72,6 +72,9 @@ test('each other reason sits under its own box, and a taken username is named', 
   await expect(page.locator('#acc-month-note')).toContainText('birth month and year');
   await expect(page.locator('#acc-agree-note')).toContainText('agree to the Terms');
   await expect(page.locator('#acc-pass-note')).toBeHidden();
+  for (const id of ['email', 'month', 'year', 'agree']) await expect(page.locator(`#acc-${id}`)).toHaveAttribute('aria-invalid', 'true');
+  for (const id of ['email', 'month', 'agree']) await expect(page.locator(`#acc-${id}-note`)).toHaveClass(/is-quiet/); // screen readers only
+  await expect(page.locator('#acc-username-note')).not.toHaveClass(/is-quiet/); // nothing else on the form says why
   await expect(msg(page)).toBeEmpty();
   expect((await new AxeBuilder({ page }).include('#account-panel').analyze()).violations.map((v) => v.id)).toEqual([]);
   await page.locator('#acc-agree').check(); // each note goes away once its box is fixed
@@ -80,10 +83,11 @@ test('each other reason sits under its own box, and a taken username is named', 
   await fillRest(page, 'taken_name');
   await page.locator('#account-submit').click();
   await expect(page.locator('#acc-username-note')).toHaveText('That username is taken. Try another one.');
+  await expect(page.locator('#acc-username-note')).not.toHaveClass(/is-quiet/);
   await expect(msg(page)).toBeEmpty();
   await page.locator('#acc-pass').fill('Soccer 27');
   await page.locator('#account-submit').click();
-  await expect(page.locator('#acc-pass-note')).toContainText('Spaces');
+  await expect(page.locator('#acc-rules [data-rule="special"]')).toContainText('still needed');
 });
 
 // Google sign-up: the age question comes before Google, and isn't repeated afterwards.
@@ -103,8 +107,10 @@ async function throughGoogle(page, age) {
     await page.locator('#acc-year').selectOption(String(new Date().getFullYear() - age));
     await page.locator('#account-submit').click();
   }
-  await page.keyboard.press('Escape');
-  await expect(page.locator('#account-panel')).toBeHidden();
+  await expect(async () => { // Escape is ignored while the panel is still opening
+    await page.keyboard.press('Escape');
+    await expect(page.locator('#account-panel')).toBeHidden({ timeout: 1000 });
+  }).toPass();
   await page.evaluate(() => { history.replaceState(null, '', '/?google=1'); return window.__account.finishGoogle(); });
 }
 
