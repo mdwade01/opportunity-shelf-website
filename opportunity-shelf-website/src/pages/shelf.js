@@ -9,7 +9,7 @@ import { screenRect, morphIn, morphOut, growFrom, shrinkInto } from '../morph.js
 import { buildGroups, applyFilters, optionCounts, filtersHtml, updateFiltersUi } from '../shelf-filters.js';
 
 // Pressing the status button saves a listing or takes it back off. Saved moves to Applied with the Apply? link beside it.
-// Stored keys are saved / progress; people see them as Saved / Applied (the account panel uses the same words).
+// Stored keys are saved / progress; people see them as Saved / Applied (the profile page uses the same words).
 const STATUS_LABEL = { undefined: 'Save for later', saved: 'Saved', progress: 'Applied' };
 const trackerHtml = (c) => `<span><b>${c.saved}</b> saved</span><span><b>${c.progress}</b> applied</span>`;
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -86,7 +86,11 @@ export function createShelf(ctx) {
   let renderingFor = null;
 
   async function loadShelf(cat) {
-    try { return await shelfFor(cat, store.get().prefs); }
+    try {
+      const shelf = await shelfFor(cat, store.get().prefs);
+      store.remember(shelf.data.listings);
+      return shelf;
+    }
     catch { return { fits: [], others: [], today: '', data: null, error: "The listings didn't load. Check your connection and open this book again." }; }
   }
 
@@ -166,6 +170,7 @@ export function createShelf(ctx) {
     // Moves one listing to a new status and redraws only that card's buttons.
     const setStatus = (id, next) => {
       store.setStatus(id, next);
+      store.remember(listings.filter((l) => l.id === id));
       const actions = [...page.querySelectorAll('.cards .lib-card')].find((el) => el.dataset.id === id)?.querySelector('.card-actions');
       if (actions) {
         actions.innerHTML = actionsHtml(listings.find((l) => l.id === id), next);
