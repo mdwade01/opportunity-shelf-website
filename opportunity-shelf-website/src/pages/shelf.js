@@ -8,10 +8,10 @@ import { loadCareers, careersFor, careerUrl } from '../careers.js';
 import { screenRect, morphIn, morphOut, growFrom, shrinkInto } from '../morph.js';
 import { buildGroups, applyFilters, optionCounts, filtersHtml, updateFiltersUi } from '../shelf-filters.js';
 
-// Pressing the status button: save it, take it back off, or move it along. Saved moves to Applied with the Apply? link beside it.
-const STATUS_FLOW = { undefined: 'saved', saved: undefined, progress: 'applied', applied: undefined };
-// Stored keys stay saved / progress / applied; people see them as Saved / Applied / Submitted (the account panel uses the same words).
-const STATUS_LABEL = { undefined: 'Save for later', saved: 'Saved', progress: 'Applied. Mark submitted', applied: 'Submitted. Clear' };
+// Pressing the status button saves a listing or takes it back off. Saved moves to Applied with the Apply? link beside it.
+// Stored keys are saved / progress; people see them as Saved / Applied (the account panel uses the same words).
+const STATUS_LABEL = { undefined: 'Save for later', saved: 'Saved', progress: 'Applied' };
+const trackerHtml = (c) => `<span><b>${c.saved}</b> saved</span><span><b>${c.progress}</b> applied</span>`;
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 export function createShelf(ctx) {
@@ -65,7 +65,7 @@ export function createShelf(ctx) {
 
   function trackerLine() {
     const c = store.counts();
-    return `Tracker: ${c.saved} saved, ${c.progress} applied, ${c.applied} submitted`;
+    return `Tracker: ${c.saved} saved, ${c.progress} applied`;
   }
 
   function matchedChips() {
@@ -136,7 +136,7 @@ export function createShelf(ctx) {
     page.innerHTML = `<div class="cat-wrap">
       <div class="cat-top">
         <h2 class="cat-title" id="cat-title">Bookshelf of Opportunities</h2>
-        <p class="tracker" aria-label="Your tracker"><span><b>${counts.saved}</b> saved</span><span><b>${counts.progress}</b> applied</span><span><b>${counts.applied}</b> submitted</span></p>
+        <p class="tracker" aria-label="Your tracker">${trackerHtml(counts)}</p>
       </div>
       <div class="cat-shelf-row">
         <nav class="mini-shelf" aria-label="Switch category">${spines}</nav>
@@ -169,22 +169,21 @@ export function createShelf(ctx) {
       const actions = [...page.querySelectorAll('.cards .lib-card')].find((el) => el.dataset.id === id)?.querySelector('.card-actions');
       if (actions) {
         actions.innerHTML = actionsHtml(listings.find((l) => l.id === id), next);
-        actions.querySelector('.status-btn').focus({ preventScroll: true });
+        actions.querySelector('button').focus({ preventScroll: true });
       }
-      const k = store.counts();
-      page.querySelector('.tracker').innerHTML = `<span><b>${k.saved}</b> saved</span><span><b>${k.progress}</b> applied</span><span><b>${k.applied}</b> submitted</span>`;
+      page.querySelector('.tracker').innerHTML = trackerHtml(store.counts());
     };
 
     // Cards, drawn again whenever a filter changes. The filter panel stays put so focus doesn't jump.
     const cardsEl = page.querySelector('.cards');
     const filtersEl = page.querySelector('.filters');
     const onAction = (e) => {
-      const el = e.target.closest('.status-btn, .apply-btn, .apply-undo');
+      const el = e.target.closest('button.status-btn, .apply-btn, .apply-undo');
       if (!el) return;
       const { id } = el.closest('.lib-card').dataset;
       // Opening the application counts as applying. The link itself opens the new tab, so wait until it has.
       if (el.matches('.apply-btn')) { if (e.button < 2) setTimeout(() => setStatus(id, 'progress')); }
-      else if (e.type === 'click') setStatus(id, el.matches('.apply-undo') ? 'saved' : STATUS_FLOW[store.get().tracker[id]]);
+      else if (e.type === 'click') setStatus(id, el.matches('.apply-undo') || !store.get().tracker[id] ? 'saved' : undefined);
     };
     cardsEl.addEventListener('click', onAction);
     cardsEl.addEventListener('auxclick', onAction); // a middle click opens the link too
@@ -326,7 +325,10 @@ const escapeHtml = (s) => s.replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&
 // application page (applyUrl, or the official page when there's no separate one) and marks the listing applied.
 function actionsHtml(l, status) {
   const title = escapeHtml(l.title);
-  return `<button class="status-btn" type="button" data-id="${escapeHtml(l.id)}" data-status="${status ?? ''}"${status === 'saved' ? ` aria-label="Saved. Remove ${title} from your saved list"` : ''}>${STATUS_LABEL[status]}</button>
+  const badge = status === 'progress'
+    ? `<span class="status-btn" data-status="progress">${STATUS_LABEL.progress}</span>`
+    : `<button class="status-btn" type="button" data-id="${escapeHtml(l.id)}" data-status="${status ?? ''}"${status === 'saved' ? ` aria-label="Saved. Remove ${title} from your saved list"` : ''}>${STATUS_LABEL[status]}</button>`;
+  return `${badge}
       ${status === 'saved' ? `<a class="apply-btn" href="${escapeHtml(l.applyUrl || l.url)}" target="_blank" rel="noopener" aria-label="Apply? Opens the application for ${title} in a new tab and marks it applied">Apply?</a>` : ''}
       <a class="source-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener" aria-label="Official site for ${title} (opens in a new tab)">Official site</a>
       ${status === 'progress' ? `<p class="apply-note">Didn’t apply yet? <button type="button" class="apply-undo" aria-label="Move ${title} back to Saved">Move back to Saved</button></p>` : ''}`;
