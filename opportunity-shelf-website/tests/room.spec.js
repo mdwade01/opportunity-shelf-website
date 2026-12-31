@@ -111,7 +111,7 @@ test.describe('home room', () => {
     await page.locator('#account-switch').click();
     await expect(page.locator('#account-title')).toHaveText('Make an account');
     await page.locator('#account-submit').click();
-    await expect(page.locator('#account-msg')).toContainText('Enter your email address.');
+    await expect(page.locator('#acc-email-note')).toContainText('Enter your email address.');
     await page.keyboard.press('Escape');
     await expect(panel).toBeHidden();
     await expect(btn).toHaveAttribute('aria-expanded', 'false');
@@ -131,7 +131,7 @@ test.describe('home room', () => {
       expect(or.y).toBeLessThan(first.y);
     }
     await google.click();
-    await expect(page.locator('#account-msg')).toContainText('Pick a username');
+    await expect(page.locator('#acc-username-note')).toContainText('Pick a username');
   });
 
   test('Terms and Privacy open in a new tab; sign-up screens age and asks for agreement', async ({ page, context }) => {
@@ -153,7 +153,7 @@ test.describe('home room', () => {
     await page.locator('#acc-month').selectOption('1');
     await page.locator('#acc-year').selectOption(String(y - 17));
     await page.locator('#account-submit').click();
-    await expect(page.locator('#account-msg')).toContainText('agree');
+    await expect(page.locator('#acc-agree-note')).toContainText('agree');
     await page.locator('#acc-email').fill('kid@example.com');
     await page.locator('#acc-pass').fill('pass1234word');
     await page.locator('#acc-month').selectOption('6');

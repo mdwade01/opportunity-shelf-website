@@ -53,7 +53,7 @@ test('the age block lifts after 30 days, and an old-style block starts a fresh 3
   await page.locator('#acc-email').fill('student@example.com');
   await page.locator('#acc-pass').fill('pass1234word');
   await page.locator('#account-submit').click();
-  await expect(page.locator('#account-msg')).toContainText('birth month and year'); // block expired: the form asks normally
+  await expect(page.locator('#acc-month-note')).toContainText('birth month and year'); // block expired: the form asks normally
   expect(await page.evaluate(() => localStorage.getItem('open-shelf:age-block'))).toBeNull();
   await page.evaluate(() => localStorage.setItem('open-shelf:age-block', '1'));
   await page.locator('#account-submit').click();

@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
 import { openRoom } from './helpers.js';
 
 // A stand-in for Clerk that applies this site's password rules and, like Clerk, refuses taken names.
@@ -48,7 +49,9 @@ test('sign-up says everything wrong with the password at once, and one fix gets 
   await fillRest(page);
   await page.locator('#acc-pass').fill('soccer');
   await page.locator('#account-submit').click();
-  await expect(msg(page)).toHaveText('Your password needs at least 2 more characters, a capital letter, a number and a symbol like ! ? @ # or $.');
+  await expect(msg(page)).toBeEmpty(); // nothing piles up under the button
+  await expect(page.locator('#acc-rules')).toHaveClass(/is-checked/);
+  for (const rule of ['length', 'upper', 'number', 'special']) await expect(page.locator(`#acc-rules [data-rule="${rule}"]`)).toContainText('still needed');
   await expect(page.locator('#acc-pass')).toHaveAttribute('aria-invalid', 'true');
   await expect(page.locator('#acc-pass')).toBeFocused();
   expect(await page.evaluate(() => window.__sent)).toEqual([]); // a password that can't work is never sent
@@ -58,20 +61,29 @@ test('sign-up says everything wrong with the password at once, and one fix gets 
   await expect(page.locator('#account-title')).toHaveText('Check your email');
 });
 
-test('every other reason is listed together, and a taken username is named', async ({ page }) => {
+test('each other reason sits under its own box, and a taken username is named', async ({ page }) => {
   await openSignup(page);
   await page.locator('#acc-email').fill('student');
   await page.locator('#acc-username').fill('12345');
   await page.locator('#acc-pass').fill('Soccer27!');
   await page.locator('#account-submit').click();
-  for (const text of ['full email address', 'at least one letter', 'birth month and year', 'agree to the Terms']) await expect(msg(page)).toContainText(text);
-  await expect(msg(page)).not.toContainText('password');
-  await page.locator('#acc-agree').check(); // the list shrinks as things get fixed
-  await expect(msg(page)).not.toContainText('agree to the Terms');
-  await expect(msg(page)).toContainText('at least one letter');
+  await expect(page.locator('#acc-email-note')).toContainText('full email address');
+  await expect(page.locator('#acc-username-note')).toContainText('at least one letter');
+  await expect(page.locator('#acc-month-note')).toContainText('birth month and year');
+  await expect(page.locator('#acc-agree-note')).toContainText('agree to the Terms');
+  await expect(page.locator('#acc-pass-note')).toBeHidden();
+  await expect(msg(page)).toBeEmpty();
+  expect((await new AxeBuilder({ page }).include('#account-panel').analyze()).violations.map((v) => v.id)).toEqual([]);
+  await page.locator('#acc-agree').check(); // each note goes away once its box is fixed
+  await expect(page.locator('#acc-agree-note')).toBeHidden();
+  await expect(page.locator('#acc-username-note')).toBeVisible();
   await fillRest(page, 'taken_name');
   await page.locator('#account-submit').click();
-  await expect(msg(page)).toHaveText('That username is taken. Try another one.');
+  await expect(page.locator('#acc-username-note')).toHaveText('That username is taken. Try another one.');
+  await expect(msg(page)).toBeEmpty();
+  await page.locator('#acc-pass').fill('Soccer 27');
+  await page.locator('#account-submit').click();
+  await expect(page.locator('#acc-pass-note')).toContainText('Spaces');
 });
 
 // Google sign-up: the age question comes before Google, and isn't repeated afterwards.
@@ -112,7 +124,7 @@ test('coming back from Google without an age answer still asks, and under 13 is 
   await page.locator('#acc-username').fill('shelf_fan');
   await page.locator('#acc-agree').check();
   await page.locator('#account-submit').click();
-  await expect(msg(page)).toContainText('birth month and year');
+  await expect(page.locator('#acc-month-note')).toContainText('birth month and year');
   await page.locator('#acc-month').selectOption('1');
   await page.locator('#acc-year').selectOption(String(new Date().getFullYear() - 10));
   await page.locator('#account-submit').click();
