@@ -8,9 +8,10 @@ import { loadCareers, careersFor, careerUrl } from '../careers.js';
 import { screenRect, morphIn, morphOut, growFrom, shrinkInto } from '../morph.js';
 import { buildGroups, applyFilters, optionCounts, filtersHtml, updateFiltersUi } from '../shelf-filters.js';
 
-const STATUS_FLOW = { undefined: 'saved', saved: 'progress', progress: 'applied', applied: undefined };
+// Pressing the status button: save it, take it back off, or move it along. Saved moves to Applied with the Apply? link beside it.
+const STATUS_FLOW = { undefined: 'saved', saved: undefined, progress: 'applied', applied: undefined };
 // Stored keys stay saved / progress / applied; people see them as Saved / Applied / Submitted (the account panel uses the same words).
-const STATUS_LABEL = { undefined: 'Save for later', saved: 'Saved. Mark applied', progress: 'Applied. Mark submitted', applied: 'Submitted. Clear' };
+const STATUS_LABEL = { undefined: 'Save for later', saved: 'Saved', progress: 'Applied. Mark submitted', applied: 'Submitted. Clear' };
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 export function createShelf(ctx) {
@@ -162,24 +163,35 @@ export function createShelf(ctx) {
       page.querySelector('.show-all')?.focus({ preventScroll: true });
     });
 
-    const bindStatus = () => page.querySelectorAll('.cards .status-btn').forEach((btn) => btn.addEventListener('click', () => {
-      const id = btn.dataset.id;
-      const next = STATUS_FLOW[store.get().tracker[id]];
+    // Moves one listing to a new status and redraws only that card's buttons.
+    const setStatus = (id, next) => {
       store.setStatus(id, next);
-      btn.dataset.status = next ?? '';
-      btn.textContent = STATUS_LABEL[next];
+      const actions = [...page.querySelectorAll('.cards .lib-card')].find((el) => el.dataset.id === id)?.querySelector('.card-actions');
+      if (actions) {
+        actions.innerHTML = actionsHtml(listings.find((l) => l.id === id), next);
+        actions.querySelector('.status-btn').focus({ preventScroll: true });
+      }
       const k = store.counts();
       page.querySelector('.tracker').innerHTML = `<span><b>${k.saved}</b> saved</span><span><b>${k.progress}</b> applied</span><span><b>${k.applied}</b> submitted</span>`;
-    }));
+    };
 
     // Cards, drawn again whenever a filter changes. The filter panel stays put so focus doesn't jump.
     const cardsEl = page.querySelector('.cards');
     const filtersEl = page.querySelector('.filters');
+    const onAction = (e) => {
+      const el = e.target.closest('.status-btn, .apply-btn, .apply-undo');
+      if (!el) return;
+      const { id } = el.closest('.lib-card').dataset;
+      // Opening the application counts as applying. The link itself opens the new tab, so wait until it has.
+      if (el.matches('.apply-btn')) { if (e.button < 2) setTimeout(() => setStatus(id, 'progress')); }
+      else if (e.type === 'click') setStatus(id, el.matches('.apply-undo') ? 'saved' : STATUS_FLOW[store.get().tracker[id]]);
+    };
+    cardsEl.addEventListener('click', onAction);
+    cardsEl.addEventListener('auxclick', onAction); // a middle click opens the link too
     const draw = () => {
       const visible = applyFilters(shown, groups, state, (m) => m.listing);
       const now = store.get().tracker;
       cardsEl.innerHTML = visible.map((m, i) => card(m, c, i, now, shelf.today)).join('');
-      bindStatus();
       page.querySelector('.filter-empty').hidden = !(shown.length && !visible.length);
       if (filtersEl) updateFiltersUi(filtersEl, groups, state, optionCounts(listings, groups, state), visible.length, shown.length);
     };
@@ -310,6 +322,16 @@ const catColor = (id) => CATEGORIES.find((c) => c.id === id).color;
 const goalLabel = (id) => ({ 'dream-college': 'dream college', resume: 'more resume experience', scores: 'higher scores' }[id] ?? id);
 const escapeHtml = (s) => s.replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
+// The buttons at the bottom of a card. Once a listing is saved, Apply? shows up beside Saved: it opens the
+// application page (applyUrl, or the official page when there's no separate one) and marks the listing applied.
+function actionsHtml(l, status) {
+  const title = escapeHtml(l.title);
+  return `<button class="status-btn" type="button" data-id="${escapeHtml(l.id)}" data-status="${status ?? ''}"${status === 'saved' ? ` aria-label="Saved. Remove ${title} from your saved list"` : ''}>${STATUS_LABEL[status]}</button>
+      ${status === 'saved' ? `<a class="apply-btn" href="${escapeHtml(l.applyUrl || l.url)}" target="_blank" rel="noopener" aria-label="Apply? Opens the application for ${title} in a new tab and marks it applied">Apply?</a>` : ''}
+      <a class="source-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener" aria-label="Official site for ${title} (opens in a new tab)">Official site</a>
+      ${status === 'progress' ? `<p class="apply-note">Didn’t apply yet? <button type="button" class="apply-undo" aria-label="Move ${title} back to Saved">Move back to Saved</button></p>` : ''}`;
+}
+
 // One library card for a listing. `m` comes from matchOne(): it says whether it fits and why.
 function card(m, c, i, tracker, today) {
   const l = m.listing;
@@ -337,8 +359,7 @@ function card(m, c, i, tracker, today) {
     ${l.eligibility ? `<p class="card-rules">${escapeHtml(l.eligibility)}</p>` : ''}
     ${l.deadlineNote ? `<p class="card-rules">${escapeHtml(l.deadlineNote)}</p>` : ''}
     <div class="card-actions">
-      <button class="status-btn" type="button" data-id="${escapeHtml(l.id)}" data-status="${status ?? ''}">${STATUS_LABEL[status]}</button>
-      <a class="source-link" href="${escapeHtml(l.url)}" target="_blank" rel="noopener" aria-label="Official site for ${escapeHtml(l.title)} (opens in a new tab)">Official site</a>
+      ${actionsHtml(l, status)}
     </div>
     <p class="verified">${source}</p>
   </article>`;
