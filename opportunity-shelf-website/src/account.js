@@ -9,7 +9,7 @@ import { store } from './store.js';
 import { CATEGORIES } from './config.js';
 import { loadOpportunities } from './opportunities.js';
 import { primeMusic, startOnboarding } from './onboarding.js';
-import { PASSWORD_RULES, errorField, explainErrors, passwordNote, passwordProblem, usernameProblem } from './password.js';
+import { NUMBERS_ONLY, PASSWORD_RULES, errorField, explainErrors, passwordNote, passwordProblem, usernameProblem } from './password.js';
 import './password.css';
 
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -109,7 +109,8 @@ export function setupAccount() {
       return li;
     }));
   }
-  // Each sign-up box has its own note underneath for what's wrong with it, so nothing piles up under the button.
+  // A box that needs something gets a red outline. The reason is read out by screen readers, and only shows as a
+  // note under the box when nothing else on the form explains it (a taken username, for example).
   const notes = new Map([email, username, pass, month, year, agree].map((el) => [el, null]));
   for (const [el, after] of [[email, email], [username, $('acc-username-hint')], [pass, rules], [month, month.parentElement], [agree, agree.closest('label')]]) {
     const p = document.createElement('p');
@@ -120,14 +121,16 @@ export function setupAccount() {
     notes.set(el, p);
   }
   notes.set(year, notes.get(month)); // one note for the month and year together
-  function note(el, text) {
+  function note(el, text, show = false) {
     const p = notes.get(el);
     p.textContent = text;
     p.hidden = !text;
+    p.classList.toggle('is-quiet', !show);
     const ids = (el.getAttribute('aria-describedby') || '').split(' ').filter((id) => id && id !== p.id);
     if (text) ids.push(p.id);
     if (ids.length) el.setAttribute('aria-describedby', ids.join(' ')); else el.removeAttribute('aria-describedby');
     if (text) el.setAttribute('aria-invalid', 'true'); else el.removeAttribute('aria-invalid');
+    if (text && p === notes.get(month)) [month, year].forEach((s) => { if (!s.value) s.setAttribute('aria-invalid', 'true'); });
   }
   const clearNotes = () => notes.forEach((p, el) => note(el, ''));
   let listing = false; // the notes are up after a try at signing up, so each goes away as its box is fixed
@@ -153,7 +156,7 @@ export function setupAccount() {
     clearNotes();
     msg.textContent = '';
     // The checklist already shows which password rules are missing; its note only adds what the checklist can't.
-    todo.forEach(([text, el]) => note(el, el === pass ? passwordNote(pass.value, text) : text));
+    todo.forEach(([text, el]) => (el === pass ? note(el, passwordNote(pass.value, text), true) : note(el, text, text === NUMBERS_ONLY)));
     if (problem) pass.setAttribute('aria-invalid', 'true');
     listing = todo.length > 0;
     return todo[0]?.[1];
@@ -395,11 +398,11 @@ export function setupAccount() {
 
   // ---------- actions ----------
   // Sign-up problems with one box go under that box; everything else goes under the button.
-  const say = (text, focusEl) => {
+  const say = (text, focusEl, show = text === NUMBERS_ONLY) => {
     const beside = notes.has(focusEl) && ['signup', 'google', 'google-age', 'reset'].includes(panel.dataset.mode);
     clearNotes();
     msg.textContent = beside ? '' : text;
-    if (beside) note(focusEl, text);
+    if (beside) note(focusEl, text, show);
     focusEl?.focus();
   };
   const notOn = () => say('Accounts aren’t switched on yet. Your saved opportunities stay on this device for now.');
@@ -557,7 +560,7 @@ export function setupAccount() {
     } catch (err) {
       const field = { email, username, password: pass }[errorField(err)];
       listing = false;
-      say(clerkError(err, 'Something went wrong. Try again in a moment.'), field?.closest('.acc-field').hidden ? null : field);
+      say(clerkError(err, 'Something went wrong. Try again in a moment.'), field?.closest('.acc-field').hidden ? null : field, true);
     } finally {
       submitBtn.disabled = false;
     }

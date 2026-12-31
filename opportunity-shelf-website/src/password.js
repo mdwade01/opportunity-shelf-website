@@ -35,17 +35,17 @@ export function passwordProblem(password, { email = '', username = '' } = {}) {
 
 // What to say under the password box. The checklist beside it covers the plain rules, so this is only the rest.
 export function passwordNote(password, problem) {
-  if (!password || PASSWORD_RULES.every((r) => r.ok(password))) return password ? problem : '';
-  return problem.match(/Spaces, emoji.*?symbols\./)?.[0] ?? '';
+  return PASSWORD_RULES.every((r) => r.ok(password)) ? problem : '';
 }
 
+export const NUMBERS_ONLY = 'Your username needs at least one letter.';
 export function usernameProblem(value) {
   const name = value.trim();
   if (!name) return 'Pick a username.';
   if (/[^A-Za-z0-9_-]/.test(name)) return 'Your username can only use letters, numbers, - and _ (no spaces).';
   if (name.length < 4) return 'Your username is too short. Use at least 4 characters.';
   if (name.length > 24) return 'Your username is too long. Use 24 characters or fewer.';
-  if (/^[0-9]+$/.test(name)) return 'Your username needs at least one letter.';
+  if (/^[0-9]+$/.test(name)) return NUMBERS_ONLY;
   return '';
 }
 
