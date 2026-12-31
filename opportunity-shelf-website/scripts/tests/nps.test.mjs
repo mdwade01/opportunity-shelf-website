@@ -33,6 +33,7 @@ test('an event with no map point uses its park; one with no future date or place
   assert.equal(toListing(noPoint, '2026-12-31'), null);
   const l = toListing(noPoint, '2026-12-31', { latitude: '41.26', longitude: '-81.57', fullName: 'Cuyahoga Valley National Park' });
   assert.equal(l.places[0].lat, 41.26);
+  assert.equal(toListing({ ...base, location: 'https://maps.app.goo.gl/abc' }, '2026-12-31').places[0].label, 'Cuyahoga Valley National Park');
   assert.equal(toListing({ ...base, dates: ['2026-12-01'], date: '2026-12-01' }, '2026-12-31'), null);
 });
 
