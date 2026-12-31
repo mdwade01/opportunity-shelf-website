@@ -5258,6 +5258,7 @@
       "org": "Ronald Reagan Presidential Foundation and Institute",
       "summary": "A renewable college scholarship for seniors who show leadership, drive, integrity and citizenship. The award repeats each year of college.",
       "url": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
+      "applyUrl": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -5288,6 +5289,7 @@
       "org": "Taco Bell Foundation",
       "summary": "Tell the story of your passion, your community and the impact you want to have, in a short video or an essay.",
       "url": "https://tacobellfoundation.org/live-mas-scholarship/",
+      "applyUrl": "https://apply.mykaleidoscope.com/program/livemas2027",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -5457,6 +5459,7 @@
       "org": "Asian & Pacific Islander American Scholars",
       "summary": "College scholarships for students with high financial need, with a focus on Asian American and Pacific Islander communities. Open to students of any background.",
       "url": "https://apiascholars.org/scholarships/application-support/faq/",
+      "applyUrl": "https://apiascholars.scholarshipapps.org/",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -5519,6 +5522,7 @@
       "org": "Stossel in the Classroom",
       "summary": "Pick one of four current-events topics, like presidential powers or digital privacy, and write an essay. There are separate middle school and high school prizes.",
       "url": "https://stosselintheclassroom.org/essay-contest",
+      "applyUrl": "https://stosselintheclassroom.org/submit-essay-student",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -5694,6 +5698,7 @@
       "org": "North Carolina School of Science and Mathematics",
       "summary": "A free, state-funded summer of science and math research on a North Carolina university campus, with housing and meals included.",
       "url": "https://www.ncssm.edu/summerventures",
+      "applyUrl": "https://www.ncssm.edu/admissions/apply",
       "format": "in-person",
       "reach": "local",
       "places": [
@@ -5746,6 +5751,7 @@
       "org": "Girls Who Code",
       "summary": "A free online coding program you do at your own pace over six to seven weeks, with live events to meet people working in tech. No coding experience needed.",
       "url": "https://girlswhocode.com/programs/pathways",
+      "applyUrl": "https://girlswhocode.com/summerapply",
       "format": "remote",
       "reach": "national",
       "grades": [
