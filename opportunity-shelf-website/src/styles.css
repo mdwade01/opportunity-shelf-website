@@ -434,8 +434,7 @@ body:not([data-page="home"]) .hotspots { display: none; }
 .status-btn { font: 700 var(--s-1)/1 var(--body); color: #fff; background: var(--blue); border: 0; border-radius: var(--r-in); padding: 11px 14px; cursor: pointer; transition: background-color .15s; }
 .status-btn:hover { background: #1b47b8; }
 .status-btn[data-status="saved"] { background: var(--t-blue); color: var(--f-blue); }
-.status-btn[data-status="progress"] { background: var(--t-amber); color: var(--f-amber); }
-.status-btn[data-status="applied"] { background: var(--t-green); color: var(--f-green); }
+.status-btn[data-status="progress"] { background: var(--t-green); color: var(--f-green); cursor: default; }
 .card-actions .apply-btn { font: 700 var(--s-1)/1 var(--body); color: #fff; background: var(--blue); border-radius: var(--r-in); padding: 11px 14px; text-decoration: none; transition: background-color .15s; }
 .card-actions .apply-btn:hover { background: #1b47b8; }
 .card-actions .source-link { margin-left: auto; }

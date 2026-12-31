@@ -22,7 +22,7 @@ const SIGNED_IN = 'open-shelf:signed-in'; // localStorage: '1' while an account 
 const TERMS_VERSION = '2026-12-17'; // the Effective date at the top of public/legal.html
 const GOOGLE_RETURN = 'open-shelf:google'; // sessionStorage: what to finish after Google sends the person back
 const AVATAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.6" r="4.4" fill="#FF7A1F"/><path d="M3.6 21.4c0-4.9 3.8-8.1 8.4-8.1s8.4 3.2 8.4 8.1z" fill="#FF7A1F"/></svg>';
-const LIST_EMPTY = { saved: 'Nothing saved yet.', progress: 'Nothing marked applied yet.', applied: 'Nothing submitted yet.' };
+const LIST_EMPTY = { saved: 'Nothing saved yet.', progress: 'Nothing marked applied yet.' };
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 const COPY = {
@@ -275,7 +275,7 @@ export function setupAccount() {
     showList(null);
   }
 
-  // Saved / Applied / Submitted: the opportunities in each tracker state (stored as saved / progress / applied).
+  // Saved / Applied: the opportunities in each tracker state (stored as saved / progress).
   const list = $('acc-list');
   async function showList(status) {
     panel.querySelectorAll('.acc-lists button').forEach((b) => b.setAttribute('aria-expanded', String(b.dataset.list === status)));

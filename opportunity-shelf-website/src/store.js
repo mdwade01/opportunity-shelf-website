@@ -7,11 +7,11 @@ const KEY = 'open-shelf:v1';
 
 const empty = () => ({
   prefs: { zip: '', radius: '', grade: '', goal: '', college: '', interests: [], availability: {} },
-  tracker: {}, // listingId -> 'saved' | 'progress' | 'applied' (shown as Saved / Applied / Submitted)
+  tracker: {}, // listingId -> 'saved' | 'progress' (shown as Saved / Applied)
 });
 
 // How far along each tracker status is: when two copies disagree, the further one wins.
-const RANK = { saved: 1, progress: 2, applied: 3 };
+const RANK = { saved: 1, progress: 2 };
 
 function read() {
   try {
@@ -26,8 +26,10 @@ function read() {
 }
 
 // Before real listings existed the shelf showed sample cards (ids like "camp-placeholder-2"); forget those.
+// There used to be a third step after Applied, stored as 'applied'; it's the same thing, so it now counts as Applied.
 function realOnly(tracker) {
-  return Object.fromEntries(Object.entries(tracker || {}).filter(([id]) => !/-placeholder-\d+$/.test(id)));
+  return Object.fromEntries(Object.entries(tracker || {}).filter(([id]) => !/-placeholder-\d+$/.test(id))
+    .map(([id, status]) => [id, status === 'applied' ? 'progress' : status]));
 }
 
 let state = read();
@@ -54,7 +56,7 @@ export const store = {
     state = { ...state, tracker }; write();
   },
   counts() {
-    const c = { saved: 0, progress: 0, applied: 0 };
+    const c = { saved: 0, progress: 0 };
     Object.values(state.tracker).forEach((s) => { c[s] += 1; });
     return c;
   },

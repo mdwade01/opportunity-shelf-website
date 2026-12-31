@@ -16,7 +16,7 @@
   .book-list a { min-height: 44px; box-sizing: border-box; }
   .matched a, .source-link { display: inline-flex; align-items: center; min-height: 44px; }
   .status-btn, .show-all, .apply-undo { min-height: 44px; }
-  .apply-btn { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; }
+  .apply-btn, span.status-btn { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; }
   .chip button { display: inline-grid; place-items: center; min-width: 32px; min-height: 32px; margin: -6px -8px -6px -2px; border-radius: 6px; }
   .doc-links a { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; }
   .mw-contact a, .book-email { display: inline-block; padding: 10px 0; }
