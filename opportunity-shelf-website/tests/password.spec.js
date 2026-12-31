@@ -137,3 +137,36 @@ test('coming back from Google without an age answer still asks, and under 13 is 
   await expect(msg(page)).toContainText('13 and older');
   expect(await page.evaluate(() => window.__made)).toEqual([]);
 });
+
+test('Google from Sign up asks for birth date first, shows a missing-date note, and never loops if sessionStorage throws', async ({ page }) => {
+  await openRoom(page);
+  await page.evaluate(() => {
+    window.__googleCalls = 0;
+    const origSet = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (k, v) {
+      if (this === sessionStorage) throw new DOMException('Blocked', 'SecurityError');
+      return origSet.call(this, k, v);
+    };
+    window.__account.preview(null, {
+      signIn: {
+        authenticateWithRedirect: async () => { window.__googleCalls += 1; },
+      },
+    });
+  });
+  await page.locator('#account-btn').click();
+  await page.locator('#account-switch').click();
+  await expect(page.locator('#account-title')).toHaveText('Make an account');
+  await page.getByRole('button', { name: 'Continue with Google' }).click();
+  await expect(page.locator('#account-title')).toHaveText('Continue with Google');
+  await expect(page.locator('#acc-month')).toBeVisible();
+  await page.locator('#account-submit').click();
+  await expect(page.locator('#acc-month-note')).toBeVisible();
+  await expect(page.locator('#acc-month-note')).not.toHaveClass(/is-quiet/);
+  await expect(page.locator('#acc-month-note')).toContainText('birth month and year');
+  await page.locator('#acc-month').selectOption('1');
+  await page.locator('#acc-year').selectOption(String(new Date().getFullYear() - 17));
+  await page.locator('#account-submit').click();
+  await expect.poll(() => page.evaluate(() => window.__googleCalls)).toBe(1);
+  await expect(page.locator('#account-title')).toHaveText('Continue with Google');
+  await expect(page.locator('#account-title')).not.toHaveText('Welcome back');
+});

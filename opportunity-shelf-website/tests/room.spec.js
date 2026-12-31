@@ -131,7 +131,9 @@ test.describe('home room', () => {
       expect(or.y).toBeLessThan(first.y);
     }
     await google.click();
-    await expect(page.locator('#acc-username-note')).toContainText('Pick a username');
+    await expect(page.locator('#account-title')).toHaveText('Continue with Google');
+    await expect(page.locator('#acc-month')).toBeVisible();
+    await expect(page.locator('#acc-username')).toBeHidden();
   });
 
   test('Terms and Privacy open in a new tab; sign-up screens age and asks for agreement', async ({ page, context }) => {

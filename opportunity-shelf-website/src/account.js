@@ -86,6 +86,9 @@ export function setupAccount() {
   let clerkP = null;
   let previewing = false; // tests: a stand-in user, and Clerk never loads
   let pending = null; // the sign-up or reset in progress
+  let ageConfirmed = false; // in-memory backup if sessionStorage is blocked
+  let googleBusy = false;
+  const isAgeOk = () => ageConfirmed || read(sessionStorage, AGE_OK) === '1';
 
   MONTHS.forEach((m, i) => month.add(new Option(m, String(i + 1))));
   const thisYear = new Date().getFullYear();
@@ -172,7 +175,7 @@ export function setupAccount() {
     panel.dataset.mode = mode;
     panel.querySelectorAll('[data-modes]').forEach((el) => { el.hidden = !el.dataset.modes.split(' ').includes(mode); });
     // Back from Google with the age question already passed in this tab: don't ask it again.
-    if (mode === 'google' && read(sessionStorage, AGE_OK) === '1') panel.querySelector('.acc-birth').hidden = true;
+    if (mode === 'google' && isAgeOk()) panel.querySelector('.acc-birth').hidden = true;
     $('account-title').textContent = c.title;
     $('account-sub').textContent = c.sub;
     $('account-sub').hidden = !c.sub;
@@ -204,7 +207,7 @@ export function setupAccount() {
     clerk = c;
     clerk.addListener(({ user }) => {
       write(localStorage, SIGNED_IN, user ? '1' : null);
-      if (user) write(sessionStorage, AGE_OK, null); // the next person to sign up in this tab gets the age question
+      if (user) { ageConfirmed = false; write(sessionStorage, AGE_OK, null); } // the next person to sign up in this tab gets the age question
       if (user) linkStore(user); else if (linkedId) unlink();
       renderButton();
       if (user && justSignedIn) {
@@ -415,15 +418,17 @@ export function setupAccount() {
   // this device for 30 days; nothing about the person is sent or kept, not even the month and year.
   function ageCheckPasses() {
     if (ageBlocked()) { blockedMsg(); return false; }
-    if (panel.dataset.mode === 'google' && read(sessionStorage, AGE_OK) === '1') return true; // answered before going to Google
-    if (!month.value || !year.value) { say('Choose your birth month and year.', month.value ? year : month); return false; }
+    if (panel.dataset.mode === 'google' && isAgeOk()) return true; // answered before going to Google
+    if (!month.value || !year.value) { say('Choose your birth month and year.', month.value ? year : month, panel.dataset.mode === 'google-age'); return false; }
     if (ageFrom(Number(month.value), Number(year.value)) < 13) {
       blockAge();
+      ageConfirmed = false;
       write(sessionStorage, AGE_OK, null);
       form.reset();
       say(UNDER_13);
       return false;
     }
+    ageConfirmed = true;
     write(sessionStorage, AGE_OK, '1');
     return true;
   }
@@ -439,31 +444,53 @@ export function setupAccount() {
   }
 
   // ---------- Google ----------
-  // Nobody reaches Google (or Clerk) before the age question. Sign up: answer the sign-up questions first.
-  // Log in: answer the birth month and year once in this tab (mode 'google-age'), then go to Google.
+  // Nobody reaches Google (or Clerk) before the age question. From either Log in or Sign up:
+  // answer the birth month and year once in this tab (mode 'google-age'), then go to Google.
   // Google sends the person back to this page with ?google=1, and finishGoogle() picks up from there.
-  async function startGoogle() {
+  async function startGoogle({ ageVerified = false } = {}) {
+    if (googleBusy) return;
     const mode = panel.dataset.mode;
     msg.textContent = '';
     if (ageBlocked()) return blockedMsg();
-    if (mode === 'signup' && !signupChecksPass()) return;
-    if (mode === 'login' && read(sessionStorage, AGE_OK) !== '1') {
-      setMode('google-age');
-      month.focus();
-      return;
+    if (!ageVerified && !isAgeOk()) {
+      if (mode === 'signup' && month.value && year.value) {
+        if (!ageCheckPasses()) return;
+      } else {
+        setMode('google-age');
+        month.focus();
+        return;
+      }
     }
-    const c = await getClerk().catch(() => null);
-    if (!c) return notOn();
-    const back = `${location.origin}${location.pathname}?google=1`;
+    const googleBtn = $('account-google');
+    const submitBtn = $('account-submit');
+    const prevSubmit = submitBtn.textContent;
+    googleBusy = true;
+    googleBtn.disabled = true;
+    submitBtn.disabled = true;
+    if (mode === 'google-age') submitBtn.textContent = 'Connecting to Google…';
     try {
-      write(sessionStorage, GOOGLE_RETURN, JSON.stringify(mode === 'signup' ? { username: username.value.trim() } : {}));
+      const c = await getClerk().catch(() => null);
+      if (!c) return notOn();
+      const back = `${location.origin}${location.pathname}?google=1`;
+      const keepName = mode === 'signup' && !usernameProblem(username.value) && agree.checked ? username.value.trim() : '';
+      write(sessionStorage, GOOGLE_RETURN, JSON.stringify(keepName ? { username: keepName } : {}));
       await c.client.signIn.authenticateWithRedirect({ strategy: 'oauth_google', redirectUrl: back, redirectUrlComplete: back });
-    } catch (err) { say(clerkError(err, 'Couldn’t reach Google. Try again in a moment.')); }
+    } catch (err) {
+      say(clerkError(err, 'Couldn’t reach Google. Try again in a moment.'));
+    } finally {
+      googleBusy = false;
+      googleBtn.disabled = false;
+      submitBtn.disabled = false;
+      if (panel.dataset.mode === 'google-age') submitBtn.textContent = prevSubmit;
+    }
   }
 
   async function finishTransfer(c, name) {
     const res = await c.client.signUp.create({ transfer: true, username: name, unsafeMetadata: signupMeta() });
     if (res.status === 'complete') { justSignedIn = justSignedUp = true; await c.setActive({ session: res.createdSessionId }); return true; }
+    if (res.missingFields?.length || res.unverifiedFields?.length) {
+      console.warn('Google sign-up incomplete', { status: res.status, missingFields: res.missingFields, unverifiedFields: res.unverifiedFields });
+    }
     return false;
   }
 
@@ -476,21 +503,24 @@ export function setupAccount() {
     history.replaceState(history.state, '', `${location.pathname}${params.size ? `?${params}` : ''}${location.hash}`);
     const c = await getClerk().catch(() => null);
     const signIn = c?.client?.signIn;
-    if (!signIn) return;
+    const signUp = c?.client?.signUp;
+    if (!signIn && !signUp) return;
     try {
-      if (signIn.status === 'complete') { justSignedIn = true; await c.setActive({ session: signIn.createdSessionId }); return; }
-      if (signIn.firstFactorVerification?.status === 'transferable') {
+      if (signIn?.status === 'complete') { justSignedIn = true; await c.setActive({ session: signIn.createdSessionId }); return; }
+      if (signUp?.status === 'complete') { justSignedIn = justSignedUp = true; await c.setActive({ session: signUp.createdSessionId }); return; }
+      if (signIn?.firstFactorVerification?.status === 'transferable') {
         // No account uses this Google email yet. Someone who started from Sign up already answered the questions.
         if (ageBlocked()) { await dropAttempt(c); await open('login'); blockedMsg(); return; }
-        if (saved?.username && read(sessionStorage, AGE_OK) === '1' && await finishTransfer(c, saved.username)) return;
+        if (saved?.username && isAgeOk() && await finishTransfer(c, saved.username)) return;
         await open('google');
-        say(read(sessionStorage, AGE_OK) === '1'
+        say(isAgeOk()
           ? 'No account uses that Google email yet. Pick a username and agree to the terms to finish.'
           : 'No account uses that Google email yet. Answer these to finish making one.');
         return;
       }
-      const err = signIn.firstFactorVerification?.error;
-      if (err) { await open('login'); say(err.longMessage || err.message || 'Google sign-in didn’t finish. Try again.'); }
+      const err = signIn?.firstFactorVerification?.error || signUp?.verifications?.externalAccount?.error;
+      if (err) { await open('login'); say(err.longMessage || err.message || 'Google sign-in didn’t finish. Try again.'); return; }
+      if (!c.user) { await open('login'); say('Google sign-in didn’t finish. Try again.'); }
     } catch (err) {
       await open('google');
       say(clerkError(err, 'Something went wrong. Try again in a moment.'));
@@ -515,7 +545,7 @@ export function setupAccount() {
     if (['verify', 'reset'].includes(mode) && !/^\d{6}$/.test(code.value.trim())) return say('Enter the 6-digit code from your email.', code);
     if (mode === 'reset' && !newPasswordPasses(mode)) return;
 
-    if (mode === 'google-age') { if (ageCheckPasses()) { setMode('login'); startGoogle(); } return; }
+    if (mode === 'google-age') { if (ageCheckPasses()) await startGoogle({ ageVerified: true }); return; }
     if ((mode === 'signup' || mode === 'google') && !signupChecksPass()) {
       if (mode === 'google' && ageBlocked()) await dropAttempt();
       return;
@@ -575,7 +605,7 @@ export function setupAccount() {
     setMode(mode === 'login' || mode === 'verify' ? 'signup' : 'login');
   });
   $('account-reset').addEventListener('click', () => setMode('reset-request'));
-  $('account-google').addEventListener('click', startGoogle);
+  $('account-google').addEventListener('click', () => startGoogle());
   $('account-logout').addEventListener('click', async () => {
     await flush();
     unlink();
