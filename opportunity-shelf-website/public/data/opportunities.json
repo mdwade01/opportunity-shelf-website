@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:20:58.652Z",
+ "generatedAt": "2026-12-31T14:30:37.351Z",
  "today": "2026-12-31",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -44,6 +44,12 @@
    "name": "Codeforces",
    "url": "https://codeforces.com/",
    "count": 3
+  },
+  {
+   "id": "nps",
+   "name": "National Park Service",
+   "url": "https://www.nps.gov/getinvolved/volunteer.htm",
+   "count": 23
   }
  ],
  "listings": [
@@ -133,6 +139,354 @@
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "nps-8d1c6ee2-955a-e79d-fe0ade87a119bc41",
+   "category": "volunteer",
+   "title": "Trash Trekkers: Douglas Center",
+   "org": "Indiana Dunes National Park",
+   "summary": "Volunteer with the National Park Service at Indiana Dunes National Park. This event repeats, and the date shown is the next one.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=8D1C6EE2-955A-E79D-FE0ADE87A119BC41",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Indiana Dunes National Park",
+     "x": 660.7,
+     "y": 227.7,
+     "lat": 41.6064,
+     "lng": -87.2683
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "December 31, 2026, 09:00 AM to 04:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer",
+    "volunteer clean",
+    "cleanup",
+    "cleaning",
+    "beach clean up",
+    "beach cleanup",
+    "stewardhip"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-8d484cff-e15c-9e83-3aff34907807bfbd",
+   "category": "volunteer",
+   "title": "Trash Trekkers: Visitor Center",
+   "org": "Indiana Dunes National Park",
+   "summary": "Volunteer with the National Park Service at Indiana Dunes National Park. This event repeats, and the date shown is the next one.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=8D484CFF-E15C-9E83-3AFF34907807BFBD",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Indiana Dunes Visitor Center, 1215 IN-49, Porter, IN 46304, Indiana Dunes National Park",
+     "x": 664,
+     "y": 226.8,
+     "lat": 41.6332,
+     "lng": -87.0543
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2026-12-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "December 31, 2026, 09:00 AM to 04:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer",
+    "volunteer clean",
+    "cleanup",
+    "cleaning",
+    "beach clean up",
+    "beach cleanup",
+    "stewardhip"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-02551054-d877-1a0f-8f999389ed6f5734",
+   "category": "volunteer",
+   "title": "2026 Great Sand Dunes Christmas Bird Count",
+   "org": "Great Sand Dunes National Park & Preserve",
+   "summary": "Volunteer with the National Park Service at Great Sand Dunes National Park & Preserve. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=02551054-D877-1A0F-8F999389ED6F5734",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Great Sand Dunes National Park & Preserve",
+     "x": 368.4,
+     "y": 308.3,
+     "lat": 37.7331,
+     "lng": -105.5124
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-02",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 2, 2027, 07:45 AM to 02:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "birding",
+    "audubon christmas bird count"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-fce9871e-a403-767d-5e0de1d5c30dab0e",
+   "category": "volunteer",
+   "title": "Adopt-a-Trail: Ledges Trail",
+   "org": "Cuyahoga Valley National Park",
+   "summary": "Volunteer with the National Park Service at Cuyahoga Valley National Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=FCE9871E-A403-767D-5E0DE1D5C30DAB0E",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Ledges Trailhead: 701 Truxell Road, Peninsula, OH 44264, Cuyahoga Valley National Park",
+     "x": 751.1,
+     "y": 224.8,
+     "lat": 41.2237,
+     "lng": -81.5106
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-02",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 2, 2027, 09:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "volunteer",
+    "adopt-a-trail"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-71b7eb7a-fe62-02a1-956328b11d62060f",
+   "category": "volunteer",
+   "title": "Stewardship at the Summit Rainforest Restoration",
+   "org": "Hawaiʻi Volcanoes National Park",
+   "summary": "Volunteer with the National Park Service at Hawaiʻi Volcanoes National Park.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=71B7EB7A-FE62-02A1-956328B11D62060F",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Hawaiʻi Volcanoes National Park",
+     "x": 362.3,
+     "y": 561,
+     "lat": 19.4297,
+     "lng": -155.2572
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-02",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 2, 2027, 08:45 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer",
+    "conservation"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-e220499e-051a-957c-2d9a76239a385323",
+   "category": "volunteer",
+   "title": "Weekly Bird Walk and Count - Guided Program",
+   "org": "Great Falls Park",
+   "summary": "Volunteer with the National Park Service at Great Falls Park. This event repeats, and the date shown is the next one.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=E220499E-051A-957C-2D9A76239A385323",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Great Falls Park",
+     "x": 826.1,
+     "y": 259.5,
+     "lat": 38.9969,
+     "lng": -77.2548
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-03",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 3, 2027, 08:00 AM to 11:00 AM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "great falls park",
+    "bird walk",
+    "guided bird walk"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "usajobs-27-sdca-13129663-pp",
@@ -486,6 +840,63 @@
    "lastVerified": "2026-12-16"
   },
   {
+   "id": "nps-fcef096c-af5e-6908-0cde6e060da6d466",
+   "category": "volunteer",
+   "title": "Adopt-a-Trail: Lake & Cross Country Trails",
+   "org": "Cuyahoga Valley National Park",
+   "summary": "Volunteer with the National Park Service at Cuyahoga Valley National Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=FCEF096C-AF5E-6908-0CDE6E060DA6D466",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cuyahoga Valley National Park",
+     "x": 750.9,
+     "y": 225,
+     "lat": 41.2174,
+     "lng": -81.5249
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-07",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 7, 2027, 01:00 PM to 04:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "volunteer",
+    "adopt-a-trail"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "codeforces-2307",
    "category": "competition",
    "title": "Codeforces Round 1145 (Div. 2)",
@@ -569,6 +980,173 @@
     "college"
    ],
    "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-a058db1e-fdb8-0120-cbd57ae404c0b0ec",
+   "category": "volunteer",
+   "title": "Monthly Shepherd Parkway Community Clean-Up",
+   "org": "National Capital Parks-East",
+   "summary": "Volunteer with the National Park Service at National Capital Parks-East. This event repeats, and the date shown is the next one. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=A058DB1E-FDB8-0120-CBD57AE404C0B0EC",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "555 Newcomb St SE Washington, DC 20032, National Capital Parks-East",
+     "x": 830.8,
+     "y": 261.4,
+     "lat": 38.8659,
+     "lng": -76.994
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-09",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 9, 2027, 10:30 AM to 01:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volutneer event",
+    "litter removal"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-a044a58e-df56-572b-ed9f1d3f7f4045e0",
+   "category": "volunteer",
+   "title": "Shoreline Cleanup at Fort Washington Park",
+   "org": "Fort Washington Park",
+   "summary": "Volunteer with the National Park Service at Fort Washington Park. This event repeats, and the date shown is the next one.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=A044A58E-DF56-572B-ED9F1D3F7F4045E0",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "13551 Fort Washington Rd Fort Washington, Maryland 20744, Fort Washington Park",
+     "x": 830.8,
+     "y": 264.7,
+     "lat": 38.7136,
+     "lng": -77.0338
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-09",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 9, 2027, 09:30 AM to 11:30 AM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-fcf3e411-95dd-288c-7e2fe2e94641ed38",
+   "category": "volunteer",
+   "title": "Adopt-a-Trail: Furnace Run",
+   "org": "Cuyahoga Valley National Park",
+   "summary": "Volunteer with the National Park Service at Cuyahoga Valley National Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=FCF3E411-95DD-288C-7E2FE2E94641ED38",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cuyahoga Valley National Park",
+     "x": 750.1,
+     "y": 225.4,
+     "lat": 41.2042,
+     "lng": -81.5811
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-10",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 10, 2027, 09:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "volunteer",
+    "adopt-a-trail"
+   ],
+   "source": "nps",
    "lastVerified": "2026-12-31"
   },
   {
@@ -754,6 +1332,63 @@
     "activism"
    ],
    "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-fcfcd880-bb14-f1d7-e73703ceeb8955ae",
+   "category": "volunteer",
+   "title": "Adopt-a-Trail: Boston Run",
+   "org": "Cuyahoga Valley National Park",
+   "summary": "Volunteer with the National Park Service at Cuyahoga Valley National Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=FCFCD880-BB14-F1D7-E73703CEEB8955AE",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cuyahoga Valley National Park",
+     "x": 751.1,
+     "y": 224.6,
+     "lat": 41.232,
+     "lng": -81.5072
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-13",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 13, 2027, 09:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "volunteer",
+    "adopt-a-trail"
+   ],
+   "source": "nps",
    "lastVerified": "2026-12-31"
   },
   {
@@ -981,6 +1616,63 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "nps-fd01db5d-bfc2-63c2-44faa894b674faf3",
+   "category": "volunteer",
+   "title": "Adopt-a-Trail: Tree Farm Trail",
+   "org": "Cuyahoga Valley National Park",
+   "summary": "Volunteer with the National Park Service at Cuyahoga Valley National Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=FD01DB5D-BFC2-63C2-44FAA894B674FAF3",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Horseshoe Pond: 2075 Major Road, Peninsula, OH 44264, Cuyahoga Valley National Park",
+     "x": 750.2,
+     "y": 224.7,
+     "lat": 41.2334,
+     "lng": -81.5693
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-15",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 15, 2027, 01:00 PM to 04:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "volunteer",
+    "adopt-a-trail"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "scholarship-apia-scholars-2027",
    "category": "scholarship",
    "title": "APIA Scholars Scholarship",
@@ -1154,6 +1846,465 @@
     "public service"
    ],
    "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-d1b88b49-d5cd-a262-ee203389f4870dab",
+   "category": "volunteer",
+   "title": "Chellberg Farm Care",
+   "org": "Indiana Dunes National Park",
+   "summary": "Volunteer with the National Park Service at Indiana Dunes National Park. This event repeats, and the date shown is the next one.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=D1B88B49-D5CD-A262-EE203389F4870DAB",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Indiana Dunes National Park",
+     "x": 663.5,
+     "y": 227.1,
+     "lat": 41.6247,
+     "lng": -87.0895
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-16",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 16, 2027, 09:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "feeding",
+    "volunteer",
+    "volunteer nps",
+    "stewardship",
+    "help feed",
+    "helping",
+    "help a ranger"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-a0f5d859-b66b-4130-3472b8a83272f19c",
+   "category": "volunteer",
+   "title": "MLK Day of Service at Fort Dupont Park",
+   "org": "Fort Dupont Park",
+   "summary": "Volunteer with the National Park Service at Fort Dupont Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=A0F5D859-B66B-4130-3472B8A83272F19C",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "https://maps.app.goo.gl/5JfPf1abX5c5QdUj6, Fort Dupont Park",
+     "x": 831.3,
+     "y": 261,
+     "lat": 38.8806,
+     "lng": -76.9576
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-16",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 16, 2027, 09:30 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "mlk day of service",
+    "litter cleanup",
+    "invasive species removal"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-8da202cc-ff3d-cab1-6aca4b79953251cc",
+   "category": "volunteer",
+   "title": "Stewardship Saturday: World's End",
+   "org": "Boston Harbor Islands National Recreation Area",
+   "summary": "Volunteer with the National Park Service at Boston Harbor Islands National Recreation Area. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=8DA202CC-FF3D-CAB1-6ACA4B79953251CC",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Entrance to World's End (165 Martin's Lane, Hingham, MA), Boston Harbor Islands National Recreation Area",
+     "x": 908.5,
+     "y": 169.2,
+     "lat": 42.2583,
+     "lng": -70.8736
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-16",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 16, 2027, 09:00 AM to 02:30 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "stewardship saturdays",
+    "landscape stewardship",
+    "nps volunteers",
+    "boston harbor islands"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-fd06879b-c7de-208a-167791023ce34351",
+   "category": "volunteer",
+   "title": "Adopt-a-Trail: Pine Grove Trail",
+   "org": "Cuyahoga Valley National Park",
+   "summary": "Volunteer with the National Park Service at Cuyahoga Valley National Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=FD06879B-C7DE-208A-167791023CE34351",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cuyahoga Valley National Park",
+     "x": 750.9,
+     "y": 225,
+     "lat": 41.2174,
+     "lng": -81.5249
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-17",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 17, 2027, 09:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "volunteer",
+    "adopt-a-trail"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-357e4d79-c950-243e-7dd3a65aaa828b94",
+   "category": "volunteer",
+   "title": "MLK Day of Service - Cleanup in Brandywine Valley",
+   "org": "First State National Historical Park",
+   "summary": "Volunteer with the National Park Service at First State National Historical Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=357E4D79-C950-243E-7DD3A65AAA828B94",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "First State National Historical Park",
+     "x": 848.9,
+     "y": 236.6,
+     "lat": 39.8339,
+     "lng": -75.5754
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-18",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 18, 2027, 12:30 PM to 02:30 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "nps volunteer",
+    "service learning"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-a0f10a45-fb2e-1524-c3473791465935f2",
+   "category": "volunteer",
+   "title": "MLK Day of Service at Oxon Cove Park",
+   "org": "Oxon Cove Park & Oxon Hill Farm",
+   "summary": "Volunteer with the National Park Service at Oxon Cove Park & Oxon Hill Farm. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=A0F10A45-FB2E-1524-C3473791465935F2",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "6411 Oxon Hill Road Oxon Hill, Maryland 20745, Oxon Cove Park & Oxon Hill Farm",
+     "x": 830.9,
+     "y": 262.8,
+     "lat": 38.8016,
+     "lng": -77.0043
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-18",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 18, 2027, 11:00 AM to 01:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "mlk day of service",
+    "litter cleanup"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-a1153bb3-b525-7165-2773c9d0962f1398",
+   "category": "volunteer",
+   "title": "MLK Day of Service at Piscataway Park",
+   "org": "Piscataway Park",
+   "summary": "Volunteer with the National Park Service at Piscataway Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=A1153BB3-B525-7165-2773C9D0962F1398",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "3400 Bryan Point Road Accokeek, Maryland 20607, Piscataway Park",
+     "x": 830.3,
+     "y": 265.2,
+     "lat": 38.6947,
+     "lng": -77.0653
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-18",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 18, 2027, 11:00 AM to 12:30 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "litter cleanup",
+    "mlk day of service"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "nps-fd0c8286-a4ac-f178-045a702c730e170f",
+   "category": "volunteer",
+   "title": "Adopt-a-Trail: Salt Run",
+   "org": "Cuyahoga Valley National Park",
+   "summary": "Volunteer with the National Park Service at Cuyahoga Valley National Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=FD0C8286-A4AC-F178-045A702C730E170F",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cuyahoga Valley National Park",
+     "x": 750.8,
+     "y": 225,
+     "lat": 41.2142,
+     "lng": -81.5312
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-20",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 20, 2027, 09:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "volunteer",
+    "adopt-a-trail"
+   ],
+   "source": "nps",
    "lastVerified": "2026-12-31"
   },
   {
@@ -1371,6 +2522,62 @@
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-23"
+  },
+  {
+   "id": "nps-3a614c45-f562-fbaf-3d62b0ccc185ed8b",
+   "category": "volunteer",
+   "title": "Presidio Tunnel Tops Litter Patrol",
+   "org": "Golden Gate National Recreation Area",
+   "summary": "Volunteer with the National Park Service at Golden Gate National Recreation Area. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=3A614C45-F562-FBAF-3D62B0CCC185ED8B",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Golden Gate National Recreation Area",
+     "x": 95.2,
+     "y": 254.5,
+     "lat": 37.7994,
+     "lng": -122.4584
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-23",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 23, 2027, 10:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "goga",
+    "pvc"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "usajobs-cedc-27-13147393-pi",
@@ -1599,6 +2806,63 @@
    "lastVerified": "2026-12-16"
   },
   {
+   "id": "nps-fd12a214-9191-c950-62368452117fadb0",
+   "category": "volunteer",
+   "title": "Adopt-a-Trail: Plateau Trail",
+   "org": "Cuyahoga Valley National Park",
+   "summary": "Volunteer with the National Park Service at Cuyahoga Valley National Park. Sign up ahead of time on the event page.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=FD12A214-9191-C950-62368452117FADB0",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cuyahoga Valley National Park",
+     "x": 750.1,
+     "y": 225,
+     "lat": 41.2192,
+     "lng": -81.5775
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-27",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 27, 2027, 09:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "volunteer event",
+    "volunteer",
+    "adopt-a-trail"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "competition-exploravision-2027",
    "category": "competition",
    "title": "Toshiba/NSTA ExploraVision",
@@ -1763,6 +3027,64 @@
    ],
    "source": "usajobs",
    "lastVerified": "2026-12-22"
+  },
+  {
+   "id": "nps-c90ebf59-ea91-5672-87e055c8e3f0926e",
+   "category": "volunteer",
+   "title": "Calumet Theatre Volunteer Workday",
+   "org": "Keweenaw National Historical Park",
+   "summary": "Volunteer with the National Park Service at Keweenaw National Historical Park.",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=C90EBF59-EA91-5672-87E055C8E3F0926E",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Calumet Theater 340 6th St. Calumet, MI 49913, Keweenaw National Historical Park",
+     "x": 632.9,
+     "y": 110.8,
+     "lat": 47.2477,
+     "lng": -88.4536
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-30",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "January 30, 2027, 09:00 AM to 12:00 PM",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "national parks",
+    "nature",
+    "outdoors",
+    "volunteering",
+    "community service",
+    "nps volunteer",
+    "volunteer workday",
+    "keweenaw heritage sites",
+    "calumet unit"
+   ],
+   "source": "nps",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "camp-mites-summer-2027",
