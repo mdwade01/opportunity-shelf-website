@@ -20,6 +20,15 @@ test('normalize places a ZIP with its map position and latitude/longitude', () =
   assert.equal(l.lastVerified, TODAY);
 });
 
+test('normalize keeps an https applyUrl and ignores a broken one with a warning', () => {
+  const warnings = [];
+  assert.equal(norm({ ...base, applyUrl: 'https://example.org/apply' }, warnings).applyUrl, 'https://example.org/apply');
+  assert.equal(warnings.length, 0);
+  const l = norm({ ...base, applyUrl: 'javascript:alert(1)' }, warnings);
+  assert.equal('applyUrl' in l, false);
+  assert.match(warnings[0], /applyUrl ignored/);
+});
+
 test('normalize keeps a place that was already on the map (a listing kept from the last run)', () => {
   const l = norm({ ...base, places: [{ label: 'Old', x: 5, y: 6 }] });
   assert.deepEqual(l.places, [{ label: 'Old', x: 5, y: 6 }]);
