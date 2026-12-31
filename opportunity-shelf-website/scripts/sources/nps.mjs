@@ -104,7 +104,7 @@ export function toListing(e, today, park) {
     url: `https://www.nps.gov/planyourvisit/event-details.htm?id=${encodeURIComponent(e.id)}`,
     format: 'in-person',
     reach: 'local',
-    places: [{ label: where && where.length <= 60 && !where.includes(parkName) ? `${where}, ${parkName}` : parkName, lat, lng }],
+    places: [{ label: where && where.length <= 60 && !where.includes(parkName) && !/https?:|www\./i.test(where) ? `${where}, ${parkName}` : parkName, lat, lng }],
     localMiles: 50,
     grades: [6, 7, 8, 9, 10, 11, 12, 13],
     eligibility: 'Check the event page for age rules. Volunteers under 18 usually need a parent or guardian with them or a signed permission form.',
