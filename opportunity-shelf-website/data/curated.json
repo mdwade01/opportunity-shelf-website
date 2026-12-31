@@ -8,6 +8,7 @@
       "org": "John F. Kennedy Library Foundation",
       "summary": "Write an original essay about an act of political courage by a U.S. elected official. The top essays win cash awards.",
       "url": "https://www.jfklibrary.org/learn/education/profile-in-courage-essay-contest/getting-started",
+      "applyUrl": "https://jfkessaycontest.smapply.io/prog/john_f_kennedy_profile_in_courage_essay_contest/",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -44,6 +45,7 @@
       "org": "Davidson Institute",
       "summary": "For young people who have already finished a significant project or body of work, such as research, writing or music. Judges pick the Fellows and the award size.",
       "url": "https://www.davidsongifted.org/fellows-scholarship/",
+      "applyUrl": "https://www.davidsongifted.org/gifted-programs/fellows-scholarship/eligibility/how-to-apply/",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -121,6 +123,7 @@
       "org": "Alliance for Young Artists & Writers",
       "summary": "Enter your art or writing in categories from poetry and journalism to photography, comics and video games. Regional winners move on to national judging, where some awards include scholarships.",
       "url": "https://www.artandwriting.org/awards/how-to-enter/calendar",
+      "applyUrl": "https://portal.artandwriting.org/",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -165,6 +168,7 @@
       "org": "NASA Office of STEM Engagement",
       "summary": "Paid, hands-on projects with NASA mentors at NASA centers. Graduating seniors can apply for the summer right after high school.",
       "url": "https://www.nasa.gov/learning-resources/internship-programs/",
+      "applyUrl": "https://stemgateway.nasa.gov/public/s/explore-opportunities",
       "format": "in-person",
       "reach": "national",
       "where": "NASA centers around the U.S.",
@@ -202,6 +206,7 @@
       "org": "National Institute of Standards and Technology (NIST)",
       "summary": "A seven-week research internship in NIST labs in Maryland or Colorado. You apply through USAJOBS.",
       "url": "https://www.nist.gov/ship",
+      "applyUrl": "https://www.nist.gov/ship/ship-application-and-selection",
       "format": "in-person",
       "reach": "local",
       "localMiles": 50,
@@ -252,6 +257,7 @@
       "org": "National Institutes of Health",
       "summary": "A summer of biomedical research in an NIH lab, working with a scientist you choose with the program.",
       "url": "https://www.training.nih.gov/",
+      "applyUrl": "https://www.training.nih.gov/research-training/pb/sip/",
       "format": "in-person",
       "reach": "national",
       "where": "NIH campuses (mostly Bethesda, MD)",
@@ -287,6 +293,7 @@
       "org": "MIT",
       "summary": "Six weeks living on MIT's campus taking college-level STEM courses, plus humanities. Program costs are covered; you pay only to get there.",
       "url": "https://mites.mit.edu/discover-mites/mites-summer",
+      "applyUrl": "https://mites.mit.edu/discover-mites/apply-to-mites/prepare-your-application-mites-summer-and-mites-semester/",
       "format": "in-person",
       "reach": "national",
       "where": "MIT, Cambridge, MA (live on campus)",
@@ -322,6 +329,7 @@
       "org": "MIT Lincoln Laboratory and MIT School of Engineering",
       "summary": "Four weeks of team engineering projects like autonomous racecars, drones, AI and cybersecurity. Start with a free online prerequisite course, which you need before you can apply.",
       "url": "https://bwsi.mit.edu/",
+      "applyUrl": "https://bwsi.mit.edu/apply-now/",
       "format": "hybrid",
       "reach": "national",
       "where": "Online, or in person at MIT, Cambridge, MA",
@@ -398,6 +406,7 @@
       "org": "Smithsonian Transcription Center",
       "summary": "Type up handwritten diaries, field notes and specimen labels from Smithsonian collections so anyone can search them. Do as little or as much as you like.",
       "url": "https://transcription.si.edu/",
+      "applyUrl": "https://transcription.si.edu/user/register",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -4842,6 +4851,7 @@
       "org": "C-SPAN",
       "summary": "Make a 5 to 6 minute documentary on this year's theme, \"Mr. Speaker, I Rise To...\", about an issue you'd want Congress to act on. Work alone or with up to 2 teammates.",
       "url": "https://www.studentcam.org/rules",
+      "applyUrl": "https://airtable.com/appWUFrfNtoz08eOG/pagcKkQ9f0qBv7cLN/form",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -4885,6 +4895,7 @@
       "org": "University of Delaware, Horn Entrepreneurship",
       "summary": "Teams of high schoolers pitch a business idea or a social innovation that solves a real problem. Top teams pitch at a summit in Delaware.",
       "url": "https://diamondchallenge.org/",
+      "applyUrl": "https://diamondchallenge.secure-platform.com/a",
       "format": "hybrid",
       "reach": "national",
       "where": "Online, then the Limitless World Summit in Delaware",
@@ -4924,6 +4935,7 @@
       "org": "Population Connection",
       "summary": "Make a video of 60 seconds or less about how population growth connects to this year's topics: city planning, fresh water use or extreme weather, and show a solution.",
       "url": "https://www.worldof8billion.org/video-contest/rules-and-guidelines/",
+      "applyUrl": "https://www.worldof8billion.org/video-contest/submit-your-video/",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -5006,6 +5018,7 @@
       "org": "National Endowment for the Arts and the Poetry Foundation",
       "summary": "Memorize poems and recite them on stage. Winners move up from school to state contests, and state champions compete at the National Finals in Washington, D.C.",
       "url": "https://poetryoutloud.org/",
+      "applyUrl": "https://poetryoutloud.org/about-poetry-out-loud/state-contacts/",
       "format": "in-person",
       "reach": "national",
       "where": "Your school or local group, then state and national finals",
@@ -5045,6 +5058,7 @@
       "org": "U.S. Fish and Wildlife Service",
       "summary": "Draw or paint a native duck, swan or goose in its natural home on a 9 x 12 inch sheet. State winners go on to the national contest, and the national winner's art becomes a stamp.",
       "url": "https://www.fws.gov/program/junior-duck-stamp",
+      "applyUrl": "https://www.fws.gov/program/junior-duck-stamp/junior-duck-stamp-contest-information",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -5122,6 +5136,7 @@
       "org": "National Endowment for the Arts and the National Alliance for Musical Theatre",
       "summary": "Write a song that could be part of a musical. Everyone who sends a first draft gets personal feedback, then can revise it for the final judging.",
       "url": "https://www.arts.gov/news/press-releases/2026/submissions-open-2026-2027-musical-theater-songwriting-challenge",
+      "applyUrl": "https://namt.org/challenge",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -5158,6 +5173,7 @@
       "org": "National Space Society",
       "summary": "Design a place where people could live and work in space, then write it up. Individuals and teams of different sizes are judged separately.",
       "url": "https://isdc.nss.org/nss-space-settlement-contest/",
+      "applyUrl": "https://spacesettlement.awardsplatform.com/",
       "format": "remote",
       "reach": "national",
       "grades": [
@@ -5199,6 +5215,7 @@
       "org": "National History Day",
       "summary": "Research a topic on this year's theme, \"Innovation in History: Impact, Influence, Change,\" and present it as a paper, exhibit, documentary, performance or website. Top projects move up to the national contest.",
       "url": "https://www.nhd.org/",
+      "applyUrl": "https://nhd.org/en/contest/find-local-contest/",
       "format": "hybrid",
       "reach": "national",
       "where": "Local and state contests, then nationals at the University of Maryland",
@@ -5233,781 +5250,6 @@
         "exhibit"
       ],
       "lastVerified": "2026-12-17"
-    },
-    {
-      "id": "scholarship-ge-reagan-2027",
-      "category": "scholarship",
-      "title": "GE-Reagan Foundation Scholarship",
-      "org": "Ronald Reagan Presidential Foundation and Institute",
-      "summary": "A renewable college scholarship for seniors who show leadership, drive, integrity and citizenship. The award repeats each year of college.",
-      "url": "https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        12
-      ],
-      "eligibility": "U.S. citizens who are high school seniors graduating by spring 2027, with at least a 3.0 GPA, planning to attend a 4-year U.S. college full-time.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "$10,000 a year, renewable for up to 4 years ($40,000)",
-      "deadline": "2027-01-07",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Due January 7, 2027 at 3:00 pm Eastern.",
-      "goals": [
-        "dream-college"
-      ],
-      "tags": [
-        "leadership",
-        "citizenship",
-        "community service",
-        "college"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-taco-bell-live-mas-2027",
-      "category": "scholarship",
-      "title": "Live Más Scholarship",
-      "org": "Taco Bell Foundation",
-      "summary": "Tell the story of your passion, your community and the impact you want to have, in a short video or an essay.",
-      "url": "https://tacobellfoundation.org/live-mas-scholarship/",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        11,
-        12,
-        13
-      ],
-      "eligibility": "Ages 16 to 26, living in the 50 states or D.C. (or a child of active-duty U.S. military), planning to go to or already in college, trade or vocational school.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "Awards up to $25,000",
-      "deadline": "2027-01-05",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Due January 5, 2027 at 5 pm Pacific. Send a 30-second to 2-minute video or a 250 to 500 word essay.",
-      "goals": [
-        "dream-college"
-      ],
-      "tags": [
-        "video",
-        "film",
-        "writing",
-        "essay",
-        "passion",
-        "college",
-        "trade school"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-princeton-prize-race-relations-2027",
-      "category": "scholarship",
-      "title": "Princeton Prize in Race Relations",
-      "org": "Princeton University alumni",
-      "summary": "An award for high schoolers who have led work in the past year that brings people of different races together or fights racism in their school or community.",
-      "url": "https://pprize.princeton.edu/apply",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        9,
-        10,
-        11,
-        12
-      ],
-      "eligibility": "Students in grades 9 to 12 in the United States. A teacher, advisor or other adult who isn't a relative fills in a sponsor form.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "$2,500 and an invitation to the Symposium on Race at Princeton",
-      "deadline": "2027-01-12",
-      "deadlineConfirmed": true,
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "race relations",
-        "social justice",
-        "community service",
-        "leadership",
-        "civics",
-        "activism"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-carson-scholars-2027",
-      "category": "scholarship",
-      "title": "Carson Scholars",
-      "org": "Carson Scholars Fund",
-      "summary": "Recognizes students with top grades who also help their communities. Your school nominates one student, who then applies.",
-      "url": "https://carsonscholars.org/programs/scholarship-program/",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "eligibility": "Students in grades 4 to 11 at accredited U.S. schools with a 3.75 GPA or higher and a record of community service. An educator must nominate you.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "$1,000 college scholarship, plus a medal and an awards banquet",
-      "deadline": "2027-01-13",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Application and recommendation letters due January 13, 2027 at 11:59 pm Eastern. Ask a teacher or counselor about a nomination first.",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "academics",
-        "community service",
-        "volunteering",
-        "leadership"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-jackie-robinson-foundation-2027",
-      "category": "scholarship",
-      "title": "Jackie Robinson Foundation Scholarship",
-      "org": "Jackie Robinson Foundation",
-      "summary": "A four-year college scholarship for seniors with financial need, strong grades and leadership, plus mentoring and a national leadership conference.",
-      "url": "https://jackierobinson.org/apply/",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        12
-      ],
-      "eligibility": "Graduating high school seniors who are U.S. citizens, show financial need and plan to attend an accredited 4-year college.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "Up to $35,000 over four years",
-      "deadline": "2027-01-14",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Application and recommendation due January 14, 2027 at 5 pm Eastern. CSS Profile due January 29, 2027.",
-      "goals": [
-        "dream-college"
-      ],
-      "tags": [
-        "leadership",
-        "community service",
-        "academics",
-        "college"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-washington-crossing-2027",
-      "category": "scholarship",
-      "title": "Washington Crossing Foundation Scholarship",
-      "org": "Washington Crossing Foundation",
-      "summary": "Write a one-page essay on why you want a career in government service. Several scholarships are given each year.",
-      "url": "https://www.gwcf.org/scholarship",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        12
-      ],
-      "eligibility": "U.S. citizens finishing 12th grade in 2027 who plan a career in local, state or federal government.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "$1,000 to $10,000",
-      "deadline": "2027-01-15",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Must be postmarked by January 15, 2027 (mailed). Essay is one page, 300 words or fewer.",
-      "goals": [
-        "dream-college"
-      ],
-      "tags": [
-        "writing",
-        "essay",
-        "government",
-        "politics",
-        "civics",
-        "history",
-        "public service"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-apia-scholars-2027",
-      "category": "scholarship",
-      "title": "APIA Scholars Scholarship",
-      "org": "Asian & Pacific Islander American Scholars",
-      "summary": "College scholarships for students with high financial need, with a focus on Asian American and Pacific Islander communities. Open to students of any background.",
-      "url": "https://apiascholars.org/scholarships/application-support/faq/",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        12,
-        13
-      ],
-      "eligibility": "U.S. citizens, nationals or permanent residents (and citizens of the Marshall Islands, Micronesia or Palau) with high financial need, enrolling in a U.S. college in fall 2027. Seniors must graduate by June 2027.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "$2,500 to $20,000",
-      "deadline": "2027-01-15",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Closes January 15, 2027 at 11:59 pm Eastern. Late applications are not accepted.",
-      "goals": [
-        "dream-college"
-      ],
-      "tags": [
-        "asian american",
-        "pacific islander",
-        "financial need",
-        "college"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-hsf-2027",
-      "category": "scholarship",
-      "title": "HSF Scholarship",
-      "org": "Hispanic Scholarship Fund",
-      "summary": "College scholarships for students who want to help the Hispanic community succeed in school and work. The application opens January 5, 2027.",
-      "url": "https://www.hsf.net/scholarship/",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        12,
-        13
-      ],
-      "eligibility": "U.S. citizens, permanent residents or DACA recipients. Seniors need a 3.0 GPA and must plan to attend a 4-year U.S. college full-time in 2027-28. Open to students of all backgrounds.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "$500 to $5,000",
-      "deadline": "2027-02-15",
-      "deadlineConfirmed": true,
-      "runs": "Application opens January 5, 2027",
-      "goals": [
-        "dream-college"
-      ],
-      "tags": [
-        "hispanic",
-        "latino",
-        "college",
-        "financial need"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-stossel-essay-2027",
-      "category": "scholarship",
-      "title": "Stossel in the Classroom Essay Contest",
-      "org": "Stossel in the Classroom",
-      "summary": "Pick one of four current-events topics, like presidential powers or digital privacy, and write an essay. There are separate middle school and high school prizes.",
-      "url": "https://stosselintheclassroom.org/essay-contest",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "eligibility": "Grades 5 to 8 (middle school) and 9 to 12 (high school), living in the U.S., Canada or at a U.S. military address. You can't also enter their AI Challenge.",
-      "cost": "Free to enter",
-      "free": true,
-      "award": "1st place $2,500, 2nd $1,000, 3rd $500, plus smaller prizes in each division",
-      "deadline": "2027-03-12",
-      "deadlineConfirmed": true,
-      "runs": "Winners announced May 31, 2027",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "writing",
-        "essay",
-        "economics",
-        "government",
-        "politics",
-        "current events",
-        "technology"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-barron-prize-2027",
-      "category": "scholarship",
-      "title": "Gloria Barron Prize for Young Heroes",
-      "org": "Barron Prize",
-      "summary": "For young people who started their own service project that helps people or the planet. Winners get money for college or for the project.",
-      "url": "https://barronprize.org/apply/",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "eligibility": "Ages 8 to 18 on April 15, living in the 50 states, D.C. or Canada. The project must be one you started and lead, not school work or general volunteering. Under 16 needs a parent's consent.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "$10,000",
-      "deadline": "2027-04-15",
-      "deadlineConfirmed": false,
-      "deadlineNote": "Usually a short first step by March 15 and the full application by April 15, 5 pm Mountain. Confirm on the Barron Prize site.",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "community service",
-        "volunteering",
-        "environment",
-        "leadership",
-        "activism",
-        "nonprofit"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-jkcf-young-scholars-2027",
-      "category": "scholarship",
-      "title": "Jack Kent Cooke Young Scholars Program",
-      "org": "Jack Kent Cooke Foundation",
-      "summary": "A five-year scholarship for high-achieving 7th graders with financial need. It pays for classes, summer programs and activities through high school, with a personal adviser.",
-      "url": "https://www.jkcf.org/our-scholarships/young-scholars-program/how-to-apply/",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        7
-      ],
-      "eligibility": "7th graders at U.S. middle schools with mostly A's and no C's in core classes since 6th grade, and family income up to $95,000.",
-      "cost": "Free to apply",
-      "free": true,
-      "award": "Five years of support: advising, summer programs, classes and activities",
-      "deadline": "2027-04-28",
-      "deadlineConfirmed": true,
-      "runs": "Application open February 4 to April 28, 2027; scholars told in September 2027",
-      "goals": [
-        "dream-college"
-      ],
-      "tags": [
-        "academics",
-        "middle school",
-        "summer programs",
-        "financial need"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "scholarship-optimist-essay-2027",
-      "category": "scholarship",
-      "title": "Optimist International Essay Contest",
-      "org": "Optimist International",
-      "summary": "Write an essay on this year's topic, \"Finding My Voice in a World Full of Noise.\" Win your local club's contest to move on and compete for a district scholarship.",
-      "url": "https://www.optimist.org/member/scholarships3.cfm",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12
-      ],
-      "eligibility": "Under 19 on October 1, 2026 and not yet finished with high school. You enter through a local Optimist Club; email programs@optimist.org to find one.",
-      "cost": "Free to enter",
-      "free": true,
-      "award": "$2,500 district scholarship",
-      "deadline": null,
-      "datesVary": true,
-      "deadlineNote": "Each local club sets its own date, and club contests are held by early February 2027.",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "writing",
-        "essay"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "camp-summer-science-program-2027",
-      "category": "camp",
-      "title": "Summer Science Program",
-      "org": "Summer Science Program",
-      "summary": "A competitive summer science research program held on college campuses. Applying is free, and families can get partial or full aid based on need.",
-      "url": "https://ssp.org/application/",
-      "format": "in-person",
-      "reach": "national",
-      "where": "Host college campuses in the U.S. (live on campus)",
-      "grades": [
-        10
-      ],
-      "eligibility": "For students graduating high school in 2028 (this year's 10th graders).",
-      "cost": "Tuition with need-based aid (full aid for many families); applying is free",
-      "free": false,
-      "deadline": "2027-02-17",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Application opens January 4, 2027 and closes February 17, 2027 at 11:59 pm Pacific.",
-      "runs": "Starts mid-June 2027",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "science",
-        "research",
-        "stem"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "camp-nc-summer-ventures-2027",
-      "category": "camp",
-      "title": "Summer Ventures in Science and Mathematics",
-      "org": "North Carolina School of Science and Mathematics",
-      "summary": "A free, state-funded summer of science and math research on a North Carolina university campus, with housing and meals included.",
-      "url": "https://www.ncssm.edu/summerventures",
-      "format": "in-person",
-      "reach": "local",
-      "places": [
-        {
-          "label": "Charlotte, NC (UNC Charlotte)",
-          "zip": "28223"
-        },
-        {
-          "label": "Boone, NC (Appalachian State)",
-          "zip": "28608"
-        },
-        {
-          "label": "Greenville, NC (East Carolina)",
-          "zip": "27858"
-        },
-        {
-          "label": "Wilmington, NC (UNC Wilmington)",
-          "zip": "28403"
-        }
-      ],
-      "localMiles": 150,
-      "grades": [
-        10,
-        11
-      ],
-      "eligibility": "North Carolina students in their second or third year of high school. You also complete North Carolina's residency check (RDS).",
-      "cost": "Free (housing and meals included)",
-      "free": true,
-      "deadline": "2027-01-05",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Essays due January 5, 2027 at 11:59 pm on cfnc.org. Transcripts and teacher and counselor forms are due February 28, 2027.",
-      "runs": "About four to six weeks between June 20 and July 31, 2027, depending on campus",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "science",
-        "math",
-        "research",
-        "stem",
-        "north carolina"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "camp-girls-who-code-pathways-spring-2027",
-      "category": "camp",
-      "title": "Girls Who Code Pathways (Spring 2027)",
-      "org": "Girls Who Code",
-      "summary": "A free online coding program you do at your own pace over six to seven weeks, with live events to meet people working in tech. No coding experience needed.",
-      "url": "https://girlswhocode.com/programs/pathways",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        9,
-        10,
-        11,
-        12
-      ],
-      "eligibility": "Girls and non-binary students in grades 9 to 12 (ages 13 to 19 in the U.S.), including rising 9th graders and graduating seniors.",
-      "cost": "Free",
-      "free": true,
-      "deadline": "2027-01-06",
-      "deadlineConfirmed": true,
-      "runs": "March 1 to April 16, 2027 (online)",
-      "goals": [
-        "resume"
-      ],
-      "tags": [
-        "coding",
-        "computer science",
-        "technology",
-        "programming",
-        "girls in stem"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "camp-simons-nyu-science-explorations-2027",
-      "category": "camp",
-      "title": "Simons-NYU Science Explorations Program",
-      "org": "New York University and the Simons Foundation",
-      "summary": "Three weeks living at NYU and exploring science with faculty. Travel, housing, meals and tuition are all paid for.",
-      "url": "https://as.nyu.edu/departments/science/summer-program/simons-nyu-science-explorations-program.html",
-      "format": "in-person",
-      "reach": "national",
-      "where": "NYU, New York, NY (live on campus)",
-      "grades": [
-        10,
-        11,
-        12
-      ],
-      "eligibility": "Rising juniors and seniors, or class of 2027 graduates, at least 16 by the start, living in the U.S. as citizens or permanent residents. Past participants can't apply.",
-      "cost": "Free (travel, housing, meals and tuition covered)",
-      "free": true,
-      "deadline": "2027-03-11",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Application and recommendation letters due March 11, 2027 at 11:59 pm Eastern. Opens mid to late January.",
-      "runs": "July 11 to July 31, 2027",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "science",
-        "research",
-        "stem",
-        "biology",
-        "chemistry",
-        "physics",
-        "college"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "camp-clark-scholars-2027",
-      "category": "camp",
-      "title": "Anson L. Clark Scholars Program",
-      "org": "Texas Tech University",
-      "summary": "About seven weeks doing a research project with a Texas Tech faculty member. Room, meals and a stipend are provided.",
-      "url": "https://www.depts.ttu.edu/clarkscholars/ApplicationDetails.php",
-      "format": "in-person",
-      "reach": "national",
-      "where": "Texas Tech University, Lubbock, TX (live on campus)",
-      "grades": [
-        11,
-        12
-      ],
-      "eligibility": "At least 17 by the start and graduating in 2027 or 2028. U.S. citizens or permanent residents.",
-      "cost": "$25 application fee; room, meals and a $750 stipend provided (travel not covered)",
-      "free": false,
-      "deadline": "2027-02-15",
-      "deadlineConfirmed": true,
-      "deadlineNote": "Application opens January 2, 2027 and is due February 15, 2027 at 11:59 pm Central.",
-      "runs": "June 20 to August 5, 2027",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "research",
-        "science",
-        "stem",
-        "college"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "camp-princeton-summer-journalism-2027",
-      "category": "camp",
-      "title": "Princeton Summer Journalism Program",
-      "org": "Princeton University",
-      "summary": "A free summer journalism program for juniors from lower-income families: online classes first, then time on Princeton's campus. Travel is paid for.",
-      "url": "https://psjp.princeton.edu/apply/eligibility",
-      "format": "hybrid",
-      "reach": "national",
-      "where": "Online, then Princeton University, Princeton, NJ",
-      "grades": [
-        11
-      ],
-      "eligibility": "U.S. high school juniors with at least a 3.5 unweighted GPA and family income of $65,000 or less (or free/reduced lunch or an SAT/ACT fee waiver). First-generation students get priority.",
-      "cost": "Free (housing, meals and travel covered)",
-      "free": true,
-      "deadline": "2027-01-25",
-      "deadlineConfirmed": true,
-      "runs": "Early June to early August 2027",
-      "goals": [
-        "dream-college",
-        "resume"
-      ],
-      "tags": [
-        "journalism",
-        "writing",
-        "news",
-        "media",
-        "reporting",
-        "college"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "volunteer-loc-by-the-people",
-      "category": "volunteer",
-      "title": "Transcribe History: By the People",
-      "org": "Library of Congress",
-      "summary": "Type up handwritten letters, diaries and documents from the Library of Congress so anyone can search and read them. Work online whenever you like.",
-      "url": "https://crowd.loc.gov/",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "eligibility": "Open to students and learners of all ages. The Library has tips for using it for service-learning hours.",
-      "cost": "Free",
-      "free": true,
-      "deadline": null,
-      "ongoing": true,
-      "goals": [
-        "resume"
-      ],
-      "tags": [
-        "history",
-        "reading",
-        "writing",
-        "research",
-        "libraries",
-        "online"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "volunteer-zooniverse",
-      "category": "volunteer",
-      "title": "Help Real Researchers: Zooniverse",
-      "org": "Zooniverse",
-      "summary": "Help scientists and historians by sorting and tagging data for real research projects, right from your browser. No time commitment, and you can get a volunteer certificate.",
-      "url": "https://www.zooniverse.org/get-involved/volunteer",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "eligibility": "Anyone can join. If you're under 16, a parent or guardian has to approve your account.",
-      "cost": "Free",
-      "free": true,
-      "deadline": null,
-      "ongoing": true,
-      "goals": [
-        "resume"
-      ],
-      "tags": [
-        "science",
-        "space",
-        "astronomy",
-        "animals",
-        "nature",
-        "research",
-        "history",
-        "online"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "volunteer-globe-observer",
-      "category": "volunteer",
-      "title": "NASA GLOBE Observer",
-      "org": "The GLOBE Program (NASA)",
-      "summary": "Use a free phone app to photograph clouds, trees, land and mosquito habitats near you. Scientists use your observations to study the Earth.",
-      "url": "https://observer.globe.gov/do-globe-observer",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "eligibility": "Free app for Android and iPhone; you register with an email. Under 13 needs an adult's supervision.",
-      "cost": "Free",
-      "free": true,
-      "deadline": null,
-      "ongoing": true,
-      "goals": [
-        "resume"
-      ],
-      "tags": [
-        "science",
-        "earth science",
-        "environment",
-        "nature",
-        "weather",
-        "nasa",
-        "space"
-      ],
-      "lastVerified": "2026-12-31"
-    },
-    {
-      "id": "volunteer-operation-gratitude",
-      "category": "volunteer",
-      "title": "Write Letters and Make Gifts for Troops",
-      "org": "Operation Gratitude",
-      "summary": "Write thank-you letters or make handmade items and paracord lanyards for military members and first responders, all from home.",
-      "url": "https://www.operationgratitude.com/volunteer/apply",
-      "format": "remote",
-      "reach": "national",
-      "grades": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ],
-      "eligibility": "Anyone can take part, including students and families. Fill in their volunteer form and they email you access to projects.",
-      "cost": "Free to volunteer (you may use your own supplies)",
-      "free": true,
-      "deadline": null,
-      "ongoing": true,
-      "goals": [
-        "resume"
-      ],
-      "tags": [
-        "writing",
-        "crafts",
-        "military",
-        "veterans",
-        "first responders",
-        "community service"
-      ],
-      "lastVerified": "2026-12-31"
     }
   ]
 }

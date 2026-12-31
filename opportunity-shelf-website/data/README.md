@@ -24,6 +24,7 @@ That rebuilds `public/data/opportunities.json`, the file the bookcase reads. It 
 | `title`, `org` | The program's name and who runs it | `MITES Summer`, `MIT` |
 | `summary` | One or two sentences in your own words | |
 | `url` | The official page (must start with `https://`) | |
+| `applyUrl` | Optional. The page where students fill in or start the application, when it isn't `url`. The Apply? button goes here | |
 | `format` | `remote`, `in-person` or `hybrid` | `in-person` |
 | `reach` | `national` (anyone can apply, even if they travel) or `local` (only people near `places`) | `national` |
 | `places` | For local listings: `[{ "label": "Boulder, CO", "zip": "80305" }]` | |
