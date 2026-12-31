@@ -436,6 +436,11 @@ body:not([data-page="home"]) .hotspots { display: none; }
 .status-btn[data-status="saved"] { background: var(--t-blue); color: var(--f-blue); }
 .status-btn[data-status="progress"] { background: var(--t-amber); color: var(--f-amber); }
 .status-btn[data-status="applied"] { background: var(--t-green); color: var(--f-green); }
+.card-actions .apply-btn { font: 700 var(--s-1)/1 var(--body); color: #fff; background: var(--blue); border-radius: var(--r-in); padding: 11px 14px; text-decoration: none; transition: background-color .15s; }
+.card-actions .apply-btn:hover { background: #1b47b8; }
+.card-actions .source-link { margin-left: auto; }
+.apply-note { flex-basis: 100%; margin: 0; font-size: var(--s-1); }
+.apply-undo { font: 700 var(--s-1)/1 var(--body); color: var(--ink); background: none; border: 0; padding: 6px 2px; cursor: pointer; text-decoration: underline; }
 .card-actions a { color: var(--ink); font-weight: 700; font-size: var(--s-1); text-decoration: underline; }
 .verified { font-size: .78rem; margin-top: 10px; color: rgba(43, 26, 16, .72); }
 .lib-card h3, .lib-card .org { padding-right: 86px; }
