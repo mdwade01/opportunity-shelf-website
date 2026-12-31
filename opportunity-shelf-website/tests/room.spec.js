@@ -170,7 +170,7 @@ test.describe('home room', () => {
     await expect(page.locator('#account-msg')).toContainText('13 and older');
   });
 
-  test('signed in: profile icon on every page, welcome bubble, Saved / Applied / Submitted lists', async ({ page }) => {
+  test('signed in: profile icon on every page, welcome bubble, Saved / Applied lists', async ({ page }) => {
     await openRoom(page, '/', READY, { 'test-scholarship': 'saved', 'test-camp': 'applied' });
     await page.evaluate(() => window.__account.preview({ username: 'shelf_fan', primaryEmailAddress: { emailAddress: 'fan@example.com' }, unsafeMetadata: {}, update: async () => {} }));
     const btn = page.locator('#account-btn');
@@ -184,7 +184,7 @@ test.describe('home room', () => {
     await expect(page.locator('#account-email')).toHaveText('fan@example.com');
     await page.locator('.acc-lists button', { hasText: 'Saved' }).click();
     await expect(page.locator('#acc-list')).toContainText('Scholarship: Test Football Scholarship');
-    await page.locator('.acc-lists button', { hasText: 'Submitted' }).click();
+    await page.locator('.acc-lists button', { hasText: 'Applied' }).click();
     await expect(page.locator('#acc-list')).toContainText('Camp: Test Summer Camp');
     await page.keyboard.press('Escape');
     await page.evaluate(() => window.__app.go('#/mirror'));

@@ -45,12 +45,11 @@ test('save for later moves through the tracker and is remembered', async ({ page
   const [tab] = await Promise.all([page.waitForEvent('popup'), cat.locator('.apply-btn').first().click()]);
   await tab.close();
   await expect(cat.locator('.tracker')).toContainText('1 applied');
-  await btn.click();
-  await expect(cat.locator('.tracker')).toContainText('1 submitted');
+  await expect(cat.locator('.tracker')).not.toContainText('submitted');
 
   await page.reload();
   await page.waitForFunction(() => window.__app?.ready);
-  await expect(page.locator('#page-category .tracker')).toContainText('1 submitted');
+  await expect(page.locator('#page-category .tracker')).toContainText('1 applied');
 });
 
 test('Apply? shows up once saved, opens the application page and moves the listing to Applied', async ({ page, context }) => {
@@ -74,8 +73,8 @@ test('Apply? shows up once saved, opens the application page and moves the listi
   const [tab] = await Promise.all([page.waitForEvent('popup'), card.locator('.apply-btn').click()]);
   await expect(tab).toHaveURL('https://example.org/apply-here');
   await tab.close();
-  await expect(card.locator('.status-btn')).toHaveText('Applied. Mark submitted');
-  await expect(card.locator('.status-btn')).toBeFocused();
+  await expect(card.locator('.status-btn')).toHaveText('Applied');
+  await expect(card.locator('.apply-undo')).toBeFocused();
   await expect(card.locator('.apply-btn')).toHaveCount(0);
   await expect(page.locator('#page-category .tracker')).toContainText('1 applied');
   expect(await status()).toBe('progress');

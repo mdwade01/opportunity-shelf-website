@@ -92,7 +92,7 @@ test('signing in merges: each opportunity keeps its further-along status, and an
     return { changed, state: store.get() };
   });
   expect(result.changed).toBe(true);
-  expect(result.state.tracker).toEqual({ a: 'applied', b: 'progress', c: 'saved', d: 'applied' });
+  expect(result.state.tracker).toEqual({ a: 'progress', b: 'progress', c: 'saved', d: 'progress' }); // 'applied' is the old third step
   expect(result.state.prefs.zip).toBe('10001'); // the account's answer wins
   expect(result.state.prefs.college).toBe('Davidson'); // only this device had one
 });
