@@ -33,7 +33,7 @@ test('the old address opens the same page at the new one, with saved answers', a
   await page.goto(`${OLD}/#/mirror`);
   await page.waitForURL(`${NEW}/#/mirror`);
   await ready(page);
-  expect(await saved(page)).toEqual({ prefs: READY, tracker: { one: 'saved', two: 'progress' } });
+  expect(await saved(page)).toMatchObject({ prefs: READY, tracker: { one: 'saved', two: 'progress' } });
   expect(await page.evaluate(() => localStorage.getItem('open-shelf:age-block'))).toBe(block);
 });
 

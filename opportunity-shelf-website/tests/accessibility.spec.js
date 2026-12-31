@@ -3,8 +3,8 @@ import AxeBuilder from '@axe-core/playwright';
 import fs from 'fs';
 // The same fixed listings as the other tests (tests/fixtures/opportunities.json), so the check doesn't depend on the day's real list.
 const FIXTURE = fs.readFileSync(new URL('./fixtures/opportunities.json', import.meta.url), 'utf8');
-const SEED = { prefs: { zip: '28214', radius: '15', grade: '11th grade', goal: 'resume', college: '', interests: ['Football'], availability: {} }, tracker: {} };
-const routes = ['#/', '#/about', '#/morgan', '#/map', '#/mirror', '#/shelf', '#/shelf/volunteer'];
+const SEED = { prefs: { zip: '28214', radius: '15', grade: '11th grade', goal: 'resume', college: '', interests: ['Football'], availability: {} }, tracker: { 'test-scholarship': 'saved', 'test-camp': 'progress', 'test-competition': 'progress' }, results: { 'test-competition': 'no' } };
+const routes = ['#/', '#/about', '#/morgan', '#/map', '#/mirror', '#/shelf', '#/shelf/volunteer', '#/profile'];
 test.use({ reducedMotion: 'reduce' });
 test('every page passes the automated accessibility check (WCAG 2.2 AA)', async ({ page }) => {
   test.setTimeout(400_000);

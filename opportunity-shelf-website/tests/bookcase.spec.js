@@ -79,12 +79,12 @@ test('Apply? shows up once saved, opens the application page and moves the listi
   await expect(page.locator('#page-category .tracker')).toContainText('1 applied');
   expect(await status()).toBe('progress');
 
-  // It's in the account panel's Applied list.
+  // It's on the profile page's Applied list.
   await page.evaluate(() => window.__account.preview({ username: 'shelf_fan', primaryEmailAddress: { emailAddress: 'fan@example.com' }, unsafeMetadata: {}, update: async () => {} }));
   await page.locator('#account-btn').click();
-  await page.locator('.acc-lists button', { hasText: 'Applied' }).click();
-  await expect(page.locator('#acc-list')).toContainText('Test Football Scholarship');
-  await page.keyboard.press('Escape');
+  await page.locator('.pf-tabs button', { hasText: 'Applied' }).click();
+  await expect(page.locator('#pf-rows')).toContainText('Test Football Scholarship');
+  await page.evaluate(() => window.__app.go('#/shelf/scholarship'));
 
   // Only looked at the form: one press puts it back. Pressing Saved takes it off the list.
   await card.locator('.apply-undo').click();

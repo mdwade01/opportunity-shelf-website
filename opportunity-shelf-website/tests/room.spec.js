@@ -172,23 +172,22 @@ test.describe('home room', () => {
     await expect(page.locator('#account-msg')).toContainText('13 and older');
   });
 
-  test('signed in: profile icon on every page, welcome bubble, Saved / Applied lists', async ({ page }) => {
+  test('signed in: profile icon on every page, welcome bubble, profile page', async ({ page }) => {
     await openRoom(page, '/', READY, { 'test-scholarship': 'saved', 'test-camp': 'applied' });
     await page.evaluate(() => window.__account.preview({ username: 'shelf_fan', primaryEmailAddress: { emailAddress: 'fan@example.com' }, unsafeMetadata: {}, update: async () => {} }));
     const btn = page.locator('#account-btn');
     await expect(btn).toHaveClass(/is-avatar/);
-    await expect(btn).toHaveAttribute('aria-label', 'Your account');
+    await expect(btn).toHaveAttribute('aria-label', 'Your profile');
     page.evaluate(() => { window.__account.welcome('shelf_fan'); });
     await expect(page.locator('#welcome-text')).toHaveText('Welcome,\nshelf_fan!', { timeout: 6000 });
     await expect(page.locator('#welcome-bubble')).toBeHidden({ timeout: 10000 });
     await btn.click();
     await expect(page.locator('#account-username')).toHaveText('shelf_fan');
     await expect(page.locator('#account-email')).toHaveText('fan@example.com');
-    await page.locator('.acc-lists button', { hasText: 'Saved' }).click();
-    await expect(page.locator('#acc-list')).toContainText('Scholarship: Test Football Scholarship');
-    await page.locator('.acc-lists button', { hasText: 'Applied' }).click();
-    await expect(page.locator('#acc-list')).toContainText('Camp: Test Summer Camp');
-    await page.keyboard.press('Escape');
+    await expectRoute(page, '#/profile');
+    await expect(page.locator('#pf-rows')).toContainText('Test Football Scholarship');
+    await page.locator('.pf-tabs button', { hasText: 'Applied' }).click();
+    await expect(page.locator('#pf-rows')).toContainText('Test Summer Camp');
     await page.evaluate(() => window.__app.go('#/mirror'));
     await expect(btn).toBeVisible();
   });
