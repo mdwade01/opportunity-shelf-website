@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:42:40.122Z",
+ "generatedAt": "2026-12-31T14:44:26.190Z",
  "today": "2026-12-31",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -7,7 +7,7 @@
    "id": "curated",
    "name": "Checked by Opportunity Shelf",
    "url": null,
-   "count": 165
+   "count": 174
   },
   {
    "id": "usajobs",
@@ -2626,6 +2626,66 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "internship-gtri-high-school-2027",
+   "category": "internship",
+   "title": "GTRI High School Summer Internship",
+   "org": "Georgia Tech Research Institute",
+   "summary": "A paid summer internship working on real research projects with Georgia Tech's applied research teams.",
+   "url": "https://gtri.gatech.edu/stem/high-school-summer-internship",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Atlanta, GA",
+     "x": 725.5,
+     "y": 387.8,
+     "lat": 33.7763,
+     "lng": -84.398
+    },
+    {
+     "label": "Warner Robins, GA",
+     "x": 741.7,
+     "y": 410.9,
+     "lat": 32.5934,
+     "lng": -83.6416
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Georgia residents at a Georgia school (homeschool counts), graduating in 2027, 2028 or 2029, and 16 by April 4, 2027. Most positions need proof of U.S. citizenship or U.S. person status.",
+   "cost": "Paid; you need your own ride, and housing isn't provided",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-24",
+   "deadlineConfirmed": true,
+   "deadlineNote": "The pre-application closes January 24, 2027 at 11:59 pm Eastern.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "About June 14 to July 23, 2027, up to 24 hours a week",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "engineering",
+    "technology",
+    "research",
+    "stem",
+    "science",
+    "coding",
+    "computer science",
+    "robotics"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "usajobs-cedc-27-13147393-pi",
    "category": "internship",
    "title": "Student Trainee (General)",
@@ -3176,6 +3236,55 @@
    "lastVerified": "2026-12-16"
   },
   {
+   "id": "competition-epa-peya-2027",
+   "category": "competition",
+   "title": "President's Environmental Youth Award",
+   "org": "U.S. Environmental Protection Agency (EPA)",
+   "summary": "National recognition for a project that helped the environment, such as recycling, cutting food waste, a school garden or protecting water.",
+   "url": "https://www.epa.gov/education/presidents-environmental-youth-award",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "U.S. citizens or permanent residents in grades K to 12, alone or in a team of up to 25. The project must have been active in 2026, and you need an adult sponsor who is 21 or older, such as a teacher.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "A certificate, plaque or letter from the EPA; up to one winner per region for grades 6 to 12",
+   "deadline": "2027-02-02",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Your sponsor emails the application by February 2, 2027 at 11:59 pm Eastern.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "environment",
+    "nature",
+    "recycling",
+    "gardening",
+    "climate",
+    "water",
+    "science",
+    "community service"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "internship-nist-ship-2027",
    "category": "internship",
    "title": "Summer High School Intern Program (SHIP)",
@@ -3494,6 +3603,52 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "competition-blue-ocean-2027",
+   "category": "competition",
+   "title": "Blue Ocean Student Entrepreneur Competition",
+   "org": "Blue Ocean Competition",
+   "summary": "Come up with a business idea nobody else is offering and pitch it in a video of under 5 minutes. A free mini-course teaches you the strategy tools first.",
+   "url": "https://blueoceancompetition.org/compete/",
+   "applyUrl": "https://blueoceancompetition.org/register/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "High school students anywhere in the world, alone or in a team of up to 5. Homeschooled students must be 14 to 18.",
+   "cost": "Free",
+   "free": true,
+   "award": "$1,000 for 1st place, $750 for 2nd, $500 for 3rd, plus regional and People's Choice prizes",
+   "deadline": "2027-02-21",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Submit your pitch by midnight on February 21, 2027 in your own time zone.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "business",
+    "entrepreneurship",
+    "marketing",
+    "startup",
+    "economics",
+    "video",
+    "public speaking"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "scholarship-horatio-alger-national-juniors-2027",
    "category": "scholarship",
    "title": "Horatio Alger National Scholarship (for Juniors)",
@@ -3577,6 +3732,56 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "competition-nasa-power-to-explore-2027",
+   "category": "competition",
+   "title": "Power to Explore Student Challenge",
+   "org": "NASA",
+   "summary": "Write up to 200 words about a personal superpower that could help NASA explore the Moon with nuclear power, and draw a nuclear-powered lunar base to go with it.",
+   "url": "https://science.nasa.gov/planetary-science/programs/radioisotope-power-systems/power-to-explore-stem-writing-challenge/",
+   "applyUrl": "https://www.futureengineers.org/powertoexplore",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "U.S. students in kindergarten through 12th grade. Your entry must be your own work, with no AI-generated writing or art.",
+   "cost": "No entry fee listed",
+   "free": true,
+   "award": "A trip for two to NASA's Glenn Research Center in Cleveland for each grade group's grand prize winner; a digital certificate for everyone who enters",
+   "deadline": "2027-03-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due March 1, 2027 at 11:59 pm Eastern.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "space",
+    "science",
+    "writing",
+    "art",
+    "drawing",
+    "astronomy",
+    "stem",
+    "engineering"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "competition-world-of-8-billion-2027",
@@ -3663,6 +3868,56 @@
     "leadership",
     "government",
     "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "internship-fred-hutch-ship-2027",
+   "category": "internship",
+   "title": "Summer High School Internship Program",
+   "org": "Fred Hutch Cancer Center",
+   "summary": "An eight-week, full-time summer internship at a cancer research center in Seattle, for students about to start senior year.",
+   "url": "https://www.fredhutch.org/en/education-training/high-school-students/summer-high-school-internship-program.html",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Seattle, WA",
+     "x": 153.8,
+     "y": 55.3,
+     "lat": 47.6339,
+     "lng": -122.3476
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    11
+   ],
+   "eligibility": "Current 11th graders living in the greater Seattle area who will be 16 or older by the start of the program.",
+   "cost": "Free; you get a financial award for finishing, plus a transit card",
+   "free": true,
+   "award": "",
+   "deadline": "2027-03-08",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Applications open January 11, 2027 and close March 8 at 11:59 pm Pacific. Recommendation forms are due the same day.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 22 to Aug 13, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "science",
+    "biology",
+    "medicine",
+    "health",
+    "research",
+    "stem",
+    "cancer"
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
@@ -3840,6 +4095,56 @@
     "technology",
     "women in stem",
     "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "competition-national-stem-festival-2027",
+   "category": "competition",
+   "title": "National STEM Festival",
+   "org": "EXPLR",
+   "summary": "Enter your own STEM project with a short write-up, a PDF of up to 3 pages and a 2-minute video. Champions show their work in Washington, D.C.",
+   "url": "https://www.nationalstemfestival.com/rules-guidelines-us",
+   "applyUrl": "https://www.nationalstemfestival.com/applications",
+   "format": "remote",
+   "reach": "national",
+   "where": "Champions go to Washington, D.C.",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Students in grades 7 to 12 living in the U.S. who are 13 or older by April 11, 2027. One entry each, no teams.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "Up to 64 champions get a trip to the festival, worth up to about $2,500",
+   "deadline": "2027-04-11",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Applications open January 11, 2027 and close April 11 at 11:59 pm Eastern.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Festival October 19 to 24, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "stem",
+    "science",
+    "engineering",
+    "technology",
+    "math",
+    "invention",
+    "research",
+    "robotics",
+    "coding"
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
@@ -4621,6 +4926,56 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "volunteer-schoolhouse-tutor",
+   "category": "volunteer",
+   "title": "Become a Peer Tutor on Schoolhouse",
+   "org": "Schoolhouse.world",
+   "summary": "Tutor other students for free in small online groups. You qualify by scoring at least 90% on a Khan Academy unit test while explaining your thinking on video.",
+   "url": "https://schoolhouse.world/certification/about",
+   "applyUrl": "https://schoolhouse.world/certification/get-certified",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Ages 13 and up. You record your screen and webcam for certification, and review two other students' videos.",
+   "cost": "No fee listed",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Your schedule; sessions can be as short as 30 minutes",
+   "days": null,
+   "goals": [
+    "resume",
+    "scores",
+    "dream-college"
+   ],
+   "tags": [
+    "tutoring",
+    "teaching",
+    "math",
+    "science",
+    "sat",
+    "education",
+    "community service",
+    "online"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "certificate-openlearn-becoming-ethical-researcher",
@@ -7197,6 +7552,51 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "certificate-ibm-skillsbuild-high-school",
+   "category": "certificate",
+   "title": "IBM SkillsBuild for High School Students",
+   "org": "IBM",
+   "summary": "Free online courses in AI, cybersecurity, data and workplace skills. Finish the activities to earn digital credentials you can share.",
+   "url": "https://skillsbuild.org/learning-catalog/high-school-catalog",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Ages 13 to 18. Pick \"high school student\" when you sign up. You also need a Credly account to claim your credentials.",
+   "cost": "Free",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "Self-paced",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "technology",
+    "ai",
+    "coding",
+    "cybersecurity",
+    "data",
+    "computer science",
+    "business",
+    "career"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
+  },
+  {
    "id": "certificate-kaggle-intermediate-machine-learning",
    "category": "certificate",
    "title": "Intermediate Machine Learning",
@@ -8803,6 +9203,53 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "volunteer-engin-conversation-partner",
+   "category": "volunteer",
+   "title": "Online English Conversation Partner",
+   "org": "ENGin",
+   "summary": "Meet online with a Ukrainian student for an hour a week to help them practice speaking English. No teaching experience needed.",
+   "url": "https://www.enginprogram.org/volunteer",
+   "applyUrl": "https://app.enginprogram.org",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Ages 13 and up who speak English fluently and can commit to at least 10 to 12 weeks.",
+   "cost": "Free to volunteer; an optional $29 yearly fee if you need your hours verified",
+   "free": true,
+   "award": "",
+   "deadline": null,
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": true,
+   "runs": "About 1 hour a week, online",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "languages",
+    "teaching",
+    "tutoring",
+    "culture",
+    "community service",
+    "international",
+    "online"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-31"
   },
   {
    "id": "scholarship-optimist-essay-2027",
