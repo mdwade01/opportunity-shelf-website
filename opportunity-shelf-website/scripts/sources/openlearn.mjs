@@ -32,7 +32,7 @@ export default {
   needs: 'nothing (public feed)',
 
   async fetch(_env, { today }) {
-    const res = await fetch(FEED, { headers: { Accept: 'application/rss+xml, application/xml', 'User-Agent': 'OpportunityShelf/1.0 (student listings site; +https://opportunityshelf.vercel.app)' }, signal: AbortSignal.timeout(60_000) });
+    const res = await fetch(FEED, { headers: { Accept: 'application/rss+xml, application/xml', 'User-Agent': 'OpportunityShelf/1.0 (student listings site; +https://opportunityshelf.com)' }, signal: AbortSignal.timeout(60_000) });
     if (!res.ok) throw new Error(`OpenLearn answered ${res.status}`);
     const xml = await res.text();
     if (!xml.includes('<item')) throw new Error('OpenLearn sent a feed with no items');
