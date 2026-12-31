@@ -9,6 +9,8 @@ import { store } from './store.js';
 import { CATEGORIES } from './config.js';
 import { loadOpportunities } from './opportunities.js';
 import { primeMusic, startOnboarding } from './onboarding.js';
+import { PASSWORD_RULES, explainErrors, passwordProblem, usernameProblem } from './password.js';
+import './password.css';
 
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const EASE = 'cubic-bezier(.7,0,.2,1)';
@@ -66,7 +68,7 @@ function hadSession() {
   return Boolean(m && m[1] && m[1] !== '0');
 }
 
-const clerkError = (err, fallback) => err?.errors?.[0]?.longMessage || err?.errors?.[0]?.message || fallback;
+const clerkError = explainErrors;
 
 export function setupAccount() {
   const $ = (id) => document.getElementById(id);
@@ -89,10 +91,61 @@ export function setupAccount() {
   const thisYear = new Date().getFullYear();
   for (let y = thisYear; y >= thisYear - 100; y--) year.add(new Option(String(y), String(y)));
 
+  // The live checklist under a new password: each rule ticks off while typing.
+  const rules = $('acc-rules');
+  function showRules() {
+    rules.replaceChildren(...PASSWORD_RULES.map((r) => {
+      const ok = r.ok(pass.value);
+      const li = document.createElement('li');
+      li.className = ok ? 'is-ok' : '';
+      li.dataset.rule = r.id;
+      const text = document.createElement('span');
+      text.textContent = r.label;
+      const state = document.createElement('span');
+      state.className = 'sr';
+      state.textContent = ok ? ' (done)' : ' (still needed)';
+      text.append(state);
+      li.append(text);
+      return li;
+    }));
+  }
+  let listing = false; // the message is a list of things to fix, so it shrinks as they're fixed
+  form.addEventListener('input', (e) => {
+    if (e.target === pass) showRules();
+    if (listing) showTodo(panel.dataset.mode);
+  });
+  form.addEventListener('reset', () => { listing = false; setTimeout(showRules); }); // the boxes empty just after this event
+  // Sign up and New password: everything that needs fixing, all at once. Returns the first box to fix, if any.
+  function showTodo(mode) {
+    const signup = mode === 'signup';
+    const problem = passwordProblem(pass.value, signup ? { email: email.value, username: username.value } : {});
+    const name = signup ? usernameProblem(username.value) : '';
+    const todo = [
+      signup && !email.value.trim() && ['Enter your email address.', email],
+      signup && email.value.trim() && !email.checkValidity() && ['Enter a full email address, like name@example.com.', email],
+      name && [name, username],
+      problem && [problem, pass],
+      signup && (!month.value || !year.value) && ['Choose your birth month and year.', month.value ? year : month],
+      signup && !agree.checked && ['Check the box to agree to the Terms and Privacy.', agree],
+    ].filter(Boolean);
+    rules.classList.toggle('is-checked', Boolean(problem));
+    if (problem) pass.setAttribute('aria-invalid', 'true'); else pass.removeAttribute('aria-invalid');
+    msg.textContent = todo.map(([text]) => (todo.length > 1 ? `• ${text}` : text)).join('\n');
+    listing = todo.length > 0;
+    return todo[0]?.[1];
+  }
+  function newPasswordPasses(mode) {
+    const first = showTodo(mode);
+    first?.focus();
+    return !first;
+  }
+
   function setMode(mode) {
     const c = COPY[mode];
     panel.dataset.mode = mode;
     panel.querySelectorAll('[data-modes]').forEach((el) => { el.hidden = !el.dataset.modes.split(' ').includes(mode); });
+    // Back from Google with the age question already passed in this tab: don't ask it again.
+    if (mode === 'google' && read(sessionStorage, AGE_OK) === '1') panel.querySelector('.acc-birth').hidden = true;
     $('account-title').textContent = c.title;
     $('account-sub').textContent = c.sub;
     $('account-sub').hidden = !c.sub;
@@ -100,6 +153,11 @@ export function setupAccount() {
     $('account-pitch').textContent = c.pitch;
     $('account-switch').textContent = c.other;
     $('acc-pass-label').textContent = mode === 'reset' ? 'New password' : 'Password';
+    if (['signup', 'reset'].includes(mode)) pass.setAttribute('aria-describedby', 'acc-rules'); else pass.removeAttribute('aria-describedby');
+    pass.removeAttribute('aria-invalid');
+    rules.classList.remove('is-checked');
+    listing = false;
+    showRules();
     pass.autocomplete = mode === 'login' ? 'current-password' : 'new-password';
     msg.textContent = '';
   }
@@ -119,6 +177,7 @@ export function setupAccount() {
     clerk = c;
     clerk.addListener(({ user }) => {
       write(localStorage, SIGNED_IN, user ? '1' : null);
+      if (user) write(sessionStorage, AGE_OK, null); // the next person to sign up in this tab gets the age question
       if (user) linkStore(user); else if (linkedId) unlink();
       renderButton();
       if (user && justSignedIn) {
@@ -322,6 +381,7 @@ export function setupAccount() {
   // this device for 30 days; nothing about the person is sent or kept, not even the month and year.
   function ageCheckPasses() {
     if (ageBlocked()) { blockedMsg(); return false; }
+    if (panel.dataset.mode === 'google' && read(sessionStorage, AGE_OK) === '1') return true; // answered before going to Google
     if (!month.value || !year.value) { say('Choose your birth month and year.', month.value ? year : month); return false; }
     if (ageFrom(Number(month.value), Number(year.value)) < 13) {
       blockAge();
@@ -337,7 +397,8 @@ export function setupAccount() {
   // The sign-up questions (also asked when someone new arrives from Google). Returns false and says what to fix.
   function signupChecksPass() {
     if (ageBlocked()) { blockedMsg(); return false; }
-    if (!/^[A-Za-z0-9_-]{4,24}$/.test(username.value.trim())) { say('Pick a username: 4 to 24 letters, numbers, - or _.', username); return false; }
+    const nameProblem = usernameProblem(username.value);
+    if (nameProblem) { say(nameProblem, username); return false; }
     if (!ageCheckPasses()) return false;
     if (!agree.checked) { say('Check the box to agree to the Terms and Privacy.', agree); return false; }
     return true;
@@ -389,7 +450,9 @@ export function setupAccount() {
         if (ageBlocked()) { await dropAttempt(c); await open('login'); blockedMsg(); return; }
         if (saved?.username && read(sessionStorage, AGE_OK) === '1' && await finishTransfer(c, saved.username)) return;
         await open('google');
-        say('No account uses that Google email yet. Answer these to finish making one.');
+        say(read(sessionStorage, AGE_OK) === '1'
+          ? 'No account uses that Google email yet. Pick a username and agree to the terms to finish.'
+          : 'No account uses that Google email yet. Answer these to finish making one.');
         return;
       }
       const err = signIn.firstFactorVerification?.error;
@@ -407,9 +470,16 @@ export function setupAccount() {
 
   async function submit() {
     const mode = panel.dataset.mode;
+    if (mode === 'signup') {
+      // Age comes first: nobody fixes a password only to hear they're too young.
+      if (ageBlocked()) return blockedMsg();
+      if (month.value && year.value && ageFrom(Number(month.value), Number(year.value)) < 13) { ageCheckPasses(); return; }
+      if (!newPasswordPasses(mode)) return;
+    }
     if (['login', 'signup', 'reset-request'].includes(mode) && (!email.value.trim() || !email.checkValidity())) return say('Enter your email address.', email);
     if (['login', 'signup', 'reset'].includes(mode) && !pass.value) return say(mode === 'reset' ? 'Enter a new password.' : 'Enter your password.', pass);
     if (['verify', 'reset'].includes(mode) && !/^\d{6}$/.test(code.value.trim())) return say('Enter the 6-digit code from your email.', code);
+    if (mode === 'reset' && !newPasswordPasses(mode)) return;
 
     if (mode === 'google-age') { if (ageCheckPasses()) { setMode('login'); startGoogle(); } return; }
     if ((mode === 'signup' || mode === 'google') && !signupChecksPass()) {
@@ -499,8 +569,9 @@ export function setupAccount() {
   // Development-only hook so tests can show the signed-in look without a live Clerk session.
   if (import.meta.env.DEV) {
     window.__account = {
-      preview(user) { previewing = true; clerk = { user, signOut: async () => {}, addListener() {} }; renderButton(); },
+      preview(user, client) { previewing = true; clerk = { user, client, signOut: async () => {}, addListener() {} }; renderButton(); },
       welcome,
+      finishGoogle,
     };
   }
 
