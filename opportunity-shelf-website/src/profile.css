@@ -1,8 +1,14 @@
 /* The profile page (src/pages/profile.js): two cards on the About page's wood. Marcus approved the mockup 2026-12-31. */
 body[data-page="profile"] .account-btn.is-avatar { opacity: 0; pointer-events: none; visibility: hidden; } /* already on it */
-.pf-wrap { position: relative; max-width: 1160px; margin: 0 auto; padding: 20px 24px 56px; color: var(--ink); }
+.pf-wrap { position: relative; max-width: 1160px; margin: 0 auto; padding: calc(20px * var(--big, 1) / var(--pf-zoom)) 24px 56px; color: var(--ink); --pf-zoom: 1; zoom: var(--pf-zoom); }
 .pf-wrap :is(h2, h3) { font-family: 'Anton', 'Bebas Neue', var(--title); font-weight: 400; letter-spacing: 0; line-height: 1.15; }
-.pf-title { margin-left: max(0px, 84px - max(24px, (100vw - 1112px) / 2)); min-height: 54px; display: flex; align-items: center; font-size: 2.75rem; color: #DFF1D3; text-transform: uppercase; outline: none; }
+.pf-wrap .pf-title {
+  /* Stays 2.75rem on screen while the rest of the page is zoomed, and starts after the home button where the two share a line.
+     The mirror heading's yellow, no outline or shadow (Marcus, 2026-12-31). */
+  --s: calc(var(--big, 1) / var(--pf-zoom));
+  margin-left: max(0px, 84px * var(--s) - max(24px, (100vw / var(--pf-zoom) - 1112px) / 2)); min-height: calc(54px * var(--s)); display: flex; align-items: center; outline: none;
+  font-size: calc(2.75rem * var(--s)); text-transform: uppercase; white-space: nowrap; color: var(--yellow);
+}
 .pf-cols { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 22px; align-items: start; margin-top: 20px; }
 .pf-card, .pf-sheet { background: #FFFDF8; border-radius: var(--radius); min-width: 0; }
 .pf-card { overflow: hidden; }
@@ -76,8 +82,15 @@ body[data-page="profile"] .account-btn.is-avatar { opacity: 0; pointer-events: n
 @media (max-width: 860px) { .pf-cols { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 620px) {
   .pf-wrap { padding: 20px 14px 32px; }
-  .pf-title { margin-left: 70px; font-size: 2.1rem; }
+  .pf-wrap .pf-title { margin-left: 70px; font-size: 2.1rem; }
   .pf-sheet { padding: 18px 16px 8px; }
   .pf-rows li:not(.pf-empty) { grid-template-columns: 80px minmax(0, 1fr); gap: 10px 14px; }
   .pf-act { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; }
 }
+
+/* Everything on the page grows with the screen, so it fills the wood instead of sitting small in the middle. */
+@media (min-width: 700px) { .pf-wrap { --pf-zoom: 1.12; } }
+@media (min-width: 1280px) { .pf-wrap { --pf-zoom: 1.2; } }
+@media (min-width: 1600px) { .pf-wrap { --pf-zoom: 1.35; } }
+@media (min-width: 2200px) and (min-height: 1300px) { .pf-wrap { --pf-zoom: 1.8; } }
+@media (min-width: 3000px) and (min-height: 1900px) { .pf-wrap { --pf-zoom: 2.6; } }
