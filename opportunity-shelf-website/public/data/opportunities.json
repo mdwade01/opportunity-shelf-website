@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T14:24:31.300Z",
+ "generatedAt": "2027-01-01T14:38:28.801Z",
  "today": "2027-01-01",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -4705,7 +4705,7 @@
    "org": "Institute for Holocaust Education",
    "summary": "Write an essay for a contest open to high schoolers in Nebraska and part of western Iowa. You need a teacher to sponsor you.",
    "url": "https://ihene.org/essay-contest/essay-rules-awards/",
-   "format": "remote",
+   "format": "hybrid",
    "reach": "local",
    "where": "",
    "places": [
@@ -4816,7 +4816,7 @@
    "summary": "A big renewable scholarship for seniors in 14 North Carolina counties who will go to NC State, UNC-Chapel Hill or UNC Greensboro.",
    "url": "https://www.cfnc.org/pay-for-college/apply-for-financial-aid/aubrey-lee-brooks-scholarship/",
    "applyUrl": "https://myportal.ncseaa.edu",
-   "format": "remote",
+   "format": "hybrid",
    "reach": "local",
    "where": "",
    "places": [
@@ -5163,7 +5163,7 @@
    "summary": "Search one list of scholarships for students in the Charlotte area and across the Carolinas.",
    "url": "https://www.fftc.org/node/9566",
    "applyUrl": "https://fftcscholarships.communityforce.com/Funds/Search.aspx",
-   "format": "remote",
+   "format": "hybrid",
    "reach": "local",
    "where": "",
    "places": [
