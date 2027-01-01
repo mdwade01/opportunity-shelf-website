@@ -7,6 +7,8 @@ const IDLE_MS = 25000; // the help card waits ~25 s of no hovering before it sho
 
 // Phones (Marcus's concept, 2026-12-17): a two-line title, a speech bubble from the avatar, and the camera a little closer.
 const isPhone = () => innerWidth <= 760;
+// A small phone turned sideways: too short for the two-line title (responsive.css lays out the rest).
+const isSideways = () => isPhone() && innerHeight <= 500 && innerWidth > innerHeight;
 const BUBBLE_TEXT = 'Click on one of the boxes below to start!';
 // Once the map and the mirror are done, the bubble sends them on to the bookcase (Marcus, 2026-12-17).
 const BUBBLE_DONE = 'All set! Now click the bookcase to see your matches!';
@@ -107,14 +109,18 @@ export function createHome(ctx) {
     const half = textBox(bottom).width / 2;
     if (half && innerWidth / 2 + half > right) size *= (right - innerWidth / 2) / half;
     title.style.fontSize = `${size}px`;
-    const dy = slid(), line = textBox(bottom), about = masthead.querySelector('.about-link').getBoundingClientRect();
+    markMasthead(bottom);
+  }
+  // Tells the CSS where Log in goes (level with `lineEl`) and where the title area ends.
+  function markMasthead(lineEl) {
+    const dy = slid(), line = textBox(lineEl), about = masthead.querySelector('.about-link').getBoundingClientRect();
     const root = document.documentElement.style;
     root.setProperty('--title-l2', `${Math.round(line.top + line.height / 2 - dy)}px`);
     root.setProperty('--masthead-bottom', `${Math.round(about.bottom - dy)}px`);
   }
   function placeMasthead() {
     masthead.style.paddingTop = '';
-    if (isPhone()) { placePhoneMasthead(); return; }
+    if (isPhone() && !isSideways()) { placePhoneMasthead(); return; }
     title.style.fontSize = '100px';
     const range = document.createRange();
     range.selectNodeContents(title); // the text's own width, not the full-width heading box
@@ -124,6 +130,7 @@ export function createHome(ctx) {
     if (btn?.width) room = Math.min(room, innerWidth - 2 * (innerWidth - btn.left + 12));
     title.style.fontSize = `${Math.min(100 * room / (range.getBoundingClientRect().width || 1), innerHeight * 0.19)}px`;
     masthead.style.paddingTop = `${Math.round(Math.max(14, innerHeight * 0.04))}px`;
+    if (isSideways()) markMasthead(title);
   }
 
   // The speech bubble types its words one letter at a time; the words still to come hold their space,

@@ -120,10 +120,12 @@ export function createMirror(ctx) {
     await document.fonts.load('100px "Bebas Neue"').catch(() => {});
     const span = heading.querySelector('span');
     span.style.transform = 'none';
-    const size = Math.min(innerHeight * 0.2, 170);
+    const size = Math.min(innerHeight * 0.2, Math.max(170, innerHeight * 0.15)); // grows on very tall monitors
     heading.style.fontSize = `${size}px`;
-    // Leaves room on the right for the profile icon when someone is signed in (padding set in CSS).
-    const pad = parseFloat(getComputedStyle(heading).paddingRight) || 0;
+    // Leaves room on the right for the profile icon when someone is signed in, and on the left for the
+    // home button where the two share a line (paddings set in CSS; 16px or less is just the page edge).
+    const css = getComputedStyle(heading), left = parseFloat(css.paddingLeft) || 0;
+    const pad = (parseFloat(css.paddingRight) || 0) + (left > 16 ? left : 0);
     const target = innerWidth - 2 * Math.max(16, innerWidth * 0.02) - pad;
     span.style.transform = `scaleX(${target / (span.offsetWidth || 1)})`;
   }

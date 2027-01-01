@@ -37,13 +37,15 @@ export function createMap(ctx) {
     const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
     const gap = 28, lift = innerHeight * 0.1; // the ZIP box sits a little above the map's top edge (Marcus)
     const z = form.getBoundingClientRect(), d = radiusPanel.getBoundingClientRect();
+    // Very big monitors enlarge the panels with CSS zoom, which also multiplies these positions.
+    const zoom = parseFloat(getComputedStyle(form).zoom) || 1, px = (v) => `${Math.round(v / zoom)}px`;
     Object.assign(form.style, {
-      left: `${Math.round(clamp(r.left - gap - z.width, 20, innerWidth - z.width - 20))}px`,
-      top: `${Math.round(clamp(r.top - lift, 92, innerHeight - z.height - 20))}px`,
+      left: px(clamp(r.left - gap - z.width, 20, innerWidth - z.width - 20)),
+      top: px(clamp(r.top - lift, 92, innerHeight - z.height - 20)),
     });
     Object.assign(radiusPanel.style, {
-      left: `${Math.round(clamp(r.right + gap, 20, innerWidth - d.width - 20))}px`,
-      top: `${Math.round(clamp(r.bottom - d.height, 92, innerHeight - d.height - 24))}px`,
+      left: px(clamp(r.right + gap, 20, innerWidth - d.width - 20)),
+      top: px(clamp(r.bottom - d.height, 92, innerHeight - d.height - 24)),
       right: 'auto', bottom: 'auto',
     });
   }
