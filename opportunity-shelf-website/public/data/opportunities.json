@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-31T17:56:53.091Z",
- "today": "2026-12-31",
+ "generatedAt": "2027-01-01T10:43:19.159Z",
+ "today": "2027-01-01",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
   {
    "id": "curated",
    "name": "Checked by Opportunity Shelf",
    "url": null,
-   "count": 174
+   "count": 184
   },
   {
    "id": "usajobs",
@@ -54,93 +54,6 @@
  ],
  "listings": [
   {
-   "id": "scholarship-courage-to-grow",
-   "category": "scholarship",
-   "title": "Courage to Grow Scholarship",
-   "org": "Courage to Grow",
-   "summary": "A short essay about why you should get the award. It runs every month, so if you miss one deadline there is another at the end of the next month.",
-   "url": "https://www.couragetogrowscholarship.com/",
-   "format": "remote",
-   "reach": "national",
-   "where": "",
-   "places": [],
-   "localMiles": null,
-   "grades": [
-    11,
-    12,
-    13
-   ],
-   "eligibility": "High school juniors and seniors and college students. U.S. citizens with at least a 2.5 GPA.",
-   "cost": "Free to apply",
-   "free": true,
-   "award": "$1,000",
-   "deadline": "2026-12-31",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": "monthly",
-   "ongoing": false,
-   "runs": "Deadline is the last day of each month",
-   "days": null,
-   "goals": [
-    "dream-college"
-   ],
-   "tags": [
-    "essay",
-    "writing",
-    "college"
-   ],
-   "source": "curated",
-   "lastVerified": "2026-12-16"
-  },
-  {
-   "id": "usajobs-hco-26-de-12865764",
-   "category": "internship",
-   "title": "Student Volunteer",
-   "org": "Government Accountability Office",
-   "summary": "The U.S. Government Accountability Office (GAO) is an independent, nonpartisan agency that works for Congress.",
-   "url": "https://www.usajobs.gov:443/job/855084200",
-   "format": "in-person",
-   "reach": "local",
-   "where": "",
-   "places": [
-    {
-     "label": "Washington, District of Columbia",
-     "x": 830.1,
-     "y": 261,
-     "lat": 38.8904,
-     "lng": -77.032
-    }
-   ],
-   "localMiles": null,
-   "grades": [
-    10,
-    11,
-    12,
-    13
-   ],
-   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
-   "cost": "See posting",
-   "free": true,
-   "award": "",
-   "deadline": "2026-12-31",
-   "deadlineConfirmed": true,
-   "deadlineNote": "",
-   "recurring": null,
-   "ongoing": false,
-   "runs": "",
-   "days": null,
-   "goals": [
-    "resume"
-   ],
-   "tags": [
-    "government",
-    "federal",
-    "general student trainee"
-   ],
-   "source": "usajobs",
-   "lastVerified": "2026-12-17"
-  },
-  {
    "id": "nps-8d1c6ee2-955a-e79d-fe0ade87a119bc41",
    "category": "volunteer",
    "title": "Trash Trekkers: Douglas Center",
@@ -174,12 +87,12 @@
    "cost": "Free",
    "free": true,
    "award": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "deadlineConfirmed": true,
    "deadlineNote": "",
    "recurring": null,
    "ongoing": false,
-   "runs": "December 31, 2026, 09:00 AM to 04:00 PM",
+   "runs": "January 1, 2027, 09:00 AM to 04:00 PM",
    "days": null,
    "goals": [
     "resume"
@@ -199,7 +112,7 @@
     "stewardhip"
    ],
    "source": "nps",
-   "lastVerified": "2026-12-31"
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "nps-8d484cff-e15c-9e83-3aff34907807bfbd",
@@ -235,12 +148,12 @@
    "cost": "Free",
    "free": true,
    "award": "",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "deadlineConfirmed": true,
    "deadlineNote": "",
    "recurring": null,
    "ongoing": false,
-   "runs": "December 31, 2026, 09:00 AM to 04:00 PM",
+   "runs": "January 1, 2027, 09:00 AM to 04:00 PM",
    "days": null,
    "goals": [
     "resume"
@@ -260,7 +173,7 @@
     "stewardhip"
    ],
    "source": "nps",
-   "lastVerified": "2026-12-31"
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "nps-02551054-d877-1a0f-8f999389ed6f5734",
@@ -1577,6 +1490,56 @@
    "lastVerified": "2026-12-23"
   },
   {
+   "id": "competition-edison-pitch-2027",
+   "category": "competition",
+   "title": "Thomas Edison Pitch Contest",
+   "org": "Thomas Edison Pitch Contest",
+   "summary": "Invent something with a team, build a prototype, and pitch it in a 4 to 8 minute video.",
+   "url": "https://www.thomasedisonpitch.org/",
+   "applyUrl": "https://www.thomasedisonpitch.org/register",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Teams of up to five students in grades 4 to 12, with an adult mentor.",
+   "cost": "Free to enter; teams may spend up to $150 on supplies",
+   "free": true,
+   "award": "Trophies and gift cards for nine finalist teams; winners can earn makerspace equipment such as a 3D printer",
+   "deadline": "2027-01-13",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Register by January 13, 2027. Final videos are due April 7.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "Finals May 19, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "invention",
+    "engineering",
+    "stem",
+    "entrepreneurship",
+    "business",
+    "technology",
+    "3d printing",
+    "science"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "competition-diamond-challenge-2027",
    "category": "competition",
    "title": "Diamond Challenge",
@@ -2352,6 +2315,57 @@
    ],
    "source": "nps",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "internship-broad-summer-scholars-2027",
+   "category": "internship",
+   "title": "Broad Summer Scholars Program",
+   "org": "Broad Institute of MIT and Harvard",
+   "summary": "Six weeks of paid science research alongside scientists in Cambridge, Massachusetts, for current 11th graders.",
+   "url": "https://www.broadinstitute.org/partnerships/education/k-12-outreach/broad-summer-scholars-program",
+   "applyUrl": "https://broadinstitute.slideroom.com/#/permalink/program/92186",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Cambridge, MA",
+     "x": 904.8,
+     "y": 167.9,
+     "lat": 42.362,
+     "lng": -71.083
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    11
+   ],
+   "eligibility": "11th graders at a Massachusetts high school within commuting distance, with a B or better in science and math. You must be a U.S. citizen, permanent resident or allowed to work in the U.S.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-01-20",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "July 6 to Aug 13, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "science",
+    "biology",
+    "medicine",
+    "research",
+    "stem",
+    "genetics",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "competition-cspan-studentcam-2027",
@@ -3193,6 +3207,130 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "scholarship-courage-to-grow",
+   "category": "scholarship",
+   "title": "Courage to Grow Scholarship",
+   "org": "Courage to Grow",
+   "summary": "A short essay about why you should get the award. It runs every month, so if you miss one deadline there is another at the end of the next month.",
+   "url": "https://www.couragetogrowscholarship.com/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11,
+    12,
+    13
+   ],
+   "eligibility": "High school juniors and seniors and college students. U.S. citizens with at least a 2.5 GPA.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$1,000",
+   "deadline": "2027-01-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": "monthly",
+   "ongoing": false,
+   "runs": "Deadline is the last day of each month",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "essay",
+    "writing",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "camp-cmu-ai-scholars-2027",
+   "category": "camp",
+   "title": "AI Scholars",
+   "org": "Carnegie Mellon University",
+   "summary": "Four weeks learning about artificial intelligence on a college campus, for current 11th graders. It's fully funded, with housing and meals included.",
+   "url": "https://www.cmu.edu/pre-college/academic-programs/ai_scholars.html",
+   "applyUrl": "https://apply-precollege.studentaffairs.cmu.edu/apply/",
+   "format": "in-person",
+   "reach": "national",
+   "where": "Carnegie Mellon University, Pittsburgh, PA",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11
+   ],
+   "eligibility": "U.S. citizens or permanent residents in 11th grade who will be 16 by June 26, 2027. Family financial documents are required.",
+   "cost": "Free (housing and meals included). No application fee if you only pick CMU's fully funded programs",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due February 1, 2027 at 11:59 pm Eastern. Decisions come out April 1.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 26 to July 24, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "ai",
+    "artificial intelligence",
+    "coding",
+    "computer science",
+    "technology",
+    "stem",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "camp-cmu-cs-scholars-2027",
+   "category": "camp",
+   "title": "CS Scholars",
+   "org": "Carnegie Mellon University",
+   "summary": "Four weeks of computer science on a college campus, for current 10th graders. It's fully funded, with housing and meals included.",
+   "url": "https://www.cmu.edu/pre-college/academic-programs/computer-science-scholars.html",
+   "applyUrl": "https://apply-precollege.studentaffairs.cmu.edu/apply/",
+   "format": "in-person",
+   "reach": "national",
+   "where": "Carnegie Mellon University, Pittsburgh, PA",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    10
+   ],
+   "eligibility": "U.S. citizens or permanent residents in 10th grade who will be 16 by June 26, 2027. Family financial documents are required.",
+   "cost": "Free (housing and meals included). No application fee if you only pick CMU's fully funded programs",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due February 1, 2027 at 11:59 pm Eastern. Decisions come out April 1.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 26 to July 24, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "coding",
+    "computer science",
+    "programming",
+    "technology",
+    "stem",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "camp-mites-summer-2027",
    "category": "camp",
    "title": "MITES Summer",
@@ -3234,6 +3372,48 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "camp-cmu-sams-2027",
+   "category": "camp",
+   "title": "Summer Academy for Math and Science (SAMS)",
+   "org": "Carnegie Mellon University",
+   "summary": "Six weeks of math and science on a college campus, for current 11th graders. It's merit-based and fully funded.",
+   "url": "https://www.cmu.edu/pre-college/academic-programs/sams.html",
+   "applyUrl": "https://apply-precollege.studentaffairs.cmu.edu/apply/",
+   "format": "in-person",
+   "reach": "national",
+   "where": "Carnegie Mellon University, Pittsburgh, PA",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11
+   ],
+   "eligibility": "U.S. citizens or permanent residents in 11th grade who will be 16 by June 26, 2027. You need a PSAT, SAT, PreACT or ACT score report and family financial documents.",
+   "cost": "Free, except travel to and from Pittsburgh. No application fee if you only pick CMU's fully funded programs",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due February 1, 2027 at 11:59 pm Eastern. Decisions come out April 1.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 26 to Aug 7, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "math",
+    "science",
+    "stem",
+    "engineering",
+    "research",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "competition-epa-peya-2027",
@@ -3283,6 +3463,56 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "internship-msk-hopp-summer-2027",
+   "category": "internship",
+   "title": "HOPP Summer Student Program",
+   "org": "Memorial Sloan Kettering Cancer Center",
+   "summary": "An eight-week summer program at a cancer center in Manhattan, for current 11th graders interested in science and medicine.",
+   "url": "https://www.mskcc.org/education-training/summer-student",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "New York, NY",
+     "x": 869.5,
+     "y": 211.7,
+     "lat": 40.7651,
+     "lng": -73.9638
+    }
+   ],
+   "localMiles": 75,
+   "grades": [
+    11
+   ],
+   "eligibility": "11th graders with a permanent home in New York, New Jersey or Connecticut, a 3.5 GPA in science, and age 16 by June 2027. You must be allowed to work in the U.S.",
+   "cost": "Free; you get a $1,200 stipend. Housing isn't provided",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-05",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Everything is due February 5, 2027 at 8:00 am Eastern, so finish the day before.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 29 to Aug 20, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "science",
+    "biology",
+    "medicine",
+    "health",
+    "research",
+    "cancer",
+    "stem"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "internship-nist-ship-2027",
@@ -3434,6 +3664,57 @@
    "lastVerified": "2026-12-17"
   },
   {
+   "id": "internship-salk-high-school-scholars-2027",
+   "category": "internship",
+   "title": "Heithoff-Brody High School Summer Scholars",
+   "org": "Salk Institute",
+   "summary": "An eight-week paid internship in a science lab for San Diego County students.",
+   "url": "https://www.salk.edu/about/education-outreach/programs/high-school-scholars/",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "La Jolla, CA",
+     "x": 154.8,
+     "y": 378.2,
+     "lat": 32.8455,
+     "lng": -117.2521
+    }
+   ],
+   "localMiles": 60,
+   "grades": [
+    10,
+    11,
+    12
+   ],
+   "eligibility": "San Diego County students who are 16 or older by June 14, 2027, with a 2.75 GPA and at least one high school biology class. You must be able to work in the U.S.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-15",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 14 to Aug 6, 2027, 30 to 40 hours a week",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "science",
+    "biology",
+    "research",
+    "stem",
+    "medicine",
+    "health"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "scholarship-horatio-alger-seniors-2027",
    "category": "scholarship",
    "title": "Horatio Alger State and Partner Scholarships (for Seniors)",
@@ -3509,6 +3790,54 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "usajobs-aocintern-2027-01",
+   "category": "internship",
+   "title": "Office Clerk (Student Intern)",
+   "org": "Architect of the Capitol",
+   "summary": "Launch your career at the AOC!",
+   "url": "https://www.usajobs.gov:443/job/898443600",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Washington, District of Columbia",
+     "x": 830.1,
+     "y": 261,
+     "lat": 38.8904,
+     "lng": -77.032
+    }
+   ],
+   "localMiles": null,
+   "grades": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "eligibility": "Federal jobs usually require you to be 16 or older and a U.S. citizen. Read the posting for exactly who can apply.",
+   "cost": "Paid",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-16",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "This is a student intern position.",
+   "days": null,
+   "goals": [
+    "resume"
+   ],
+   "tags": [
+    "government",
+    "federal",
+    "legal occupations student trainee"
+   ],
+   "source": "usajobs",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "scholarship-davidson-fellows-2027",
@@ -3601,6 +3930,57 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "internship-lundquist-star-2027",
+   "category": "internship",
+   "title": "Summer Training in Advanced Research (STAR)",
+   "org": "The Lundquist Institute",
+   "summary": "Eight weeks of medical research with a stipend, for high school students in Los Angeles County.",
+   "url": "https://lundquist.org/education/high-school-summer-program/",
+   "applyUrl": "https://lundquist.org/high-school-summer-program-application/",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Torrance, CA",
+     "x": 141.9,
+     "y": 353.8,
+     "lat": 33.8286,
+     "lng": -118.292
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    10,
+    11
+   ],
+   "eligibility": "Students who will be juniors or seniors in fall 2027 at a Los Angeles County school, with strong grades, especially in science. You can't miss more than three days.",
+   "cost": "Free; you get a stipend",
+   "free": true,
+   "award": "",
+   "deadline": "2027-02-19",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due February 19, 2027 at 11:59 pm Pacific.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 14 to Aug 6, 2027, Monday to Friday",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "science",
+    "medicine",
+    "health",
+    "biology",
+    "research",
+    "stem"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "competition-blue-ocean-2027",
@@ -3871,6 +4251,100 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "internship-seattle-childrens-rtp-2027",
+   "category": "internship",
+   "title": "Research Training Program",
+   "org": "Seattle Children's Research Institute",
+   "summary": "Four weeks of hands-on lab training in downtown Seattle for students who like biology or public health. No research experience needed.",
+   "url": "https://www.seattlechildrens.org/research/centers-programs/science-education-department/high-school-training-programs/",
+   "format": "in-person",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Seattle, WA",
+     "x": 153.9,
+     "y": 55.8,
+     "lat": 47.6114,
+     "lng": -122.3305
+    }
+   ],
+   "localMiles": 50,
+   "grades": [
+    10,
+    11
+   ],
+   "eligibility": "10th and 11th graders at a Washington high school who live within commuting distance of downtown Seattle. You need a Social Security number or ITIN for the stipend.",
+   "cost": "Free; you get a $2,000 stipend for travel and meals",
+   "free": true,
+   "award": "",
+   "deadline": "2027-03-08",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Applications open January 4, 2027 and close March 8 at 5 pm Pacific. Recommendation letters are due March 29.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "July 12 to Aug 6, 2027, plus an orientation May 24",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "science",
+    "biology",
+    "medicine",
+    "health",
+    "research",
+    "stem",
+    "public health"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "camp-scu-summer-engineering-seminar-2027",
+   "category": "camp",
+   "title": "Summer Engineering Seminar (SES)",
+   "org": "Santa Clara University",
+   "summary": "Live on campus for five days and try out different kinds of engineering. It's made for students who haven't done much engineering before.",
+   "url": "https://www.scu.edu/engineering/beyond-the-classroom/outreach/summer-engineering-seminar-ses/",
+   "applyUrl": "https://scu.az1.qualtrics.com/jfe/form/SV_9NylIIdTOaZo1o2",
+   "format": "in-person",
+   "reach": "national",
+   "where": "Santa Clara University, Santa Clara, CA",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    10,
+    11
+   ],
+   "eligibility": "Current 10th and 11th graders. 10th graders get priority, and there is limited space for 11th graders.",
+   "cost": "Free (housing and meals included)",
+   "free": true,
+   "award": "",
+   "deadline": "2027-03-08",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due March 8, 2027 at 9 pm Pacific.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "July 11 to 15 or July 18 to 22, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "engineering",
+    "stem",
+    "science",
+    "technology",
+    "robotics",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "internship-fred-hutch-ship-2027",
