@@ -6616,6 +6616,398 @@
         "career"
       ],
       "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "camp-cmu-sams-2027",
+      "category": "camp",
+      "title": "Summer Academy for Math and Science (SAMS)",
+      "org": "Carnegie Mellon University",
+      "summary": "Six weeks of math and science on a college campus, for current 11th graders. It's merit-based and fully funded.",
+      "url": "https://www.cmu.edu/pre-college/academic-programs/sams.html",
+      "applyUrl": "https://apply-precollege.studentaffairs.cmu.edu/apply/",
+      "format": "in-person",
+      "reach": "national",
+      "where": "Carnegie Mellon University, Pittsburgh, PA",
+      "grades": [
+        11
+      ],
+      "eligibility": "U.S. citizens or permanent residents in 11th grade who will be 16 by June 26, 2027. You need a PSAT, SAT, PreACT or ACT score report and family financial documents.",
+      "cost": "Free, except travel to and from Pittsburgh. No application fee if you only pick CMU's fully funded programs",
+      "free": true,
+      "deadline": "2027-02-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 1, 2027 at 11:59 pm Eastern. Decisions come out April 1.",
+      "runs": "June 26 to Aug 7, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "math",
+        "science",
+        "stem",
+        "engineering",
+        "research",
+        "college"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "camp-cmu-cs-scholars-2027",
+      "category": "camp",
+      "title": "CS Scholars",
+      "org": "Carnegie Mellon University",
+      "summary": "Four weeks of computer science on a college campus, for current 10th graders. It's fully funded, with housing and meals included.",
+      "url": "https://www.cmu.edu/pre-college/academic-programs/computer-science-scholars.html",
+      "applyUrl": "https://apply-precollege.studentaffairs.cmu.edu/apply/",
+      "format": "in-person",
+      "reach": "national",
+      "where": "Carnegie Mellon University, Pittsburgh, PA",
+      "grades": [
+        10
+      ],
+      "eligibility": "U.S. citizens or permanent residents in 10th grade who will be 16 by June 26, 2027. Family financial documents are required.",
+      "cost": "Free (housing and meals included). No application fee if you only pick CMU's fully funded programs",
+      "free": true,
+      "deadline": "2027-02-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 1, 2027 at 11:59 pm Eastern. Decisions come out April 1.",
+      "runs": "June 26 to July 24, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "coding",
+        "computer science",
+        "programming",
+        "technology",
+        "stem",
+        "college"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "camp-cmu-ai-scholars-2027",
+      "category": "camp",
+      "title": "AI Scholars",
+      "org": "Carnegie Mellon University",
+      "summary": "Four weeks learning about artificial intelligence on a college campus, for current 11th graders. It's fully funded, with housing and meals included.",
+      "url": "https://www.cmu.edu/pre-college/academic-programs/ai_scholars.html",
+      "applyUrl": "https://apply-precollege.studentaffairs.cmu.edu/apply/",
+      "format": "in-person",
+      "reach": "national",
+      "where": "Carnegie Mellon University, Pittsburgh, PA",
+      "grades": [
+        11
+      ],
+      "eligibility": "U.S. citizens or permanent residents in 11th grade who will be 16 by June 26, 2027. Family financial documents are required.",
+      "cost": "Free (housing and meals included). No application fee if you only pick CMU's fully funded programs",
+      "free": true,
+      "deadline": "2027-02-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 1, 2027 at 11:59 pm Eastern. Decisions come out April 1.",
+      "runs": "June 26 to July 24, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "coding",
+        "computer science",
+        "technology",
+        "stem",
+        "college"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "camp-scu-summer-engineering-seminar-2027",
+      "category": "camp",
+      "title": "Summer Engineering Seminar (SES)",
+      "org": "Santa Clara University",
+      "summary": "Live on campus for five days and try out different kinds of engineering. It's made for students who haven't done much engineering before.",
+      "url": "https://www.scu.edu/engineering/beyond-the-classroom/outreach/summer-engineering-seminar-ses/",
+      "applyUrl": "https://scu.az1.qualtrics.com/jfe/form/SV_9NylIIdTOaZo1o2",
+      "format": "in-person",
+      "reach": "national",
+      "where": "Santa Clara University, Santa Clara, CA",
+      "grades": [
+        10,
+        11
+      ],
+      "eligibility": "Current 10th and 11th graders. 10th graders get priority, and there is limited space for 11th graders.",
+      "cost": "Free (housing and meals included)",
+      "free": true,
+      "deadline": "2027-03-08",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due March 8, 2027 at 9 pm Pacific.",
+      "runs": "July 11 to 15 or July 18 to 22, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "engineering",
+        "stem",
+        "science",
+        "technology",
+        "robotics",
+        "college"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "internship-broad-summer-scholars-2027",
+      "category": "internship",
+      "title": "Broad Summer Scholars Program",
+      "org": "Broad Institute of MIT and Harvard",
+      "summary": "Six weeks of paid science research alongside scientists in Cambridge, Massachusetts, for current 11th graders.",
+      "url": "https://www.broadinstitute.org/partnerships/education/k-12-outreach/broad-summer-scholars-program",
+      "applyUrl": "https://broadinstitute.slideroom.com/#/permalink/program/92186",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Cambridge, MA",
+          "zip": "02142"
+        }
+      ],
+      "localMiles": 50,
+      "grades": [
+        11
+      ],
+      "eligibility": "11th graders at a Massachusetts high school within commuting distance, with a B or better in science and math. You must be a U.S. citizen, permanent resident or allowed to work in the U.S.",
+      "cost": "Paid",
+      "free": true,
+      "deadline": "2027-01-20",
+      "deadlineConfirmed": true,
+      "runs": "July 6 to Aug 13, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "science",
+        "biology",
+        "medicine",
+        "research",
+        "stem",
+        "genetics",
+        "health"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "internship-msk-hopp-summer-2027",
+      "category": "internship",
+      "title": "HOPP Summer Student Program",
+      "org": "Memorial Sloan Kettering Cancer Center",
+      "summary": "An eight-week summer program at a cancer center in Manhattan, for current 11th graders interested in science and medicine.",
+      "url": "https://www.mskcc.org/education-training/summer-student",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "New York, NY",
+          "zip": "10065"
+        }
+      ],
+      "localMiles": 75,
+      "grades": [
+        11
+      ],
+      "eligibility": "11th graders with a permanent home in New York, New Jersey or Connecticut, a 3.5 GPA in science, and age 16 by June 2027. You must be allowed to work in the U.S.",
+      "cost": "Free; you get a $1,200 stipend. Housing isn't provided",
+      "free": true,
+      "deadline": "2027-02-05",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Everything is due February 5, 2027 at 8:00 am Eastern, so finish the day before.",
+      "runs": "June 29 to Aug 20, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "science",
+        "biology",
+        "medicine",
+        "health",
+        "research",
+        "cancer",
+        "stem"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "internship-salk-high-school-scholars-2027",
+      "category": "internship",
+      "title": "Heithoff-Brody High School Summer Scholars",
+      "org": "Salk Institute",
+      "summary": "An eight-week paid internship in a science lab for San Diego County students.",
+      "url": "https://www.salk.edu/about/education-outreach/programs/high-school-scholars/",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "La Jolla, CA",
+          "zip": "92037"
+        }
+      ],
+      "localMiles": 60,
+      "grades": [
+        10,
+        11,
+        12
+      ],
+      "eligibility": "San Diego County students who are 16 or older by June 14, 2027, with a 2.75 GPA and at least one high school biology class. You must be able to work in the U.S.",
+      "cost": "Paid",
+      "free": true,
+      "deadline": "2027-02-15",
+      "deadlineConfirmed": true,
+      "runs": "June 14 to Aug 6, 2027, 30 to 40 hours a week",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "science",
+        "biology",
+        "research",
+        "stem",
+        "medicine",
+        "health"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "internship-seattle-childrens-rtp-2027",
+      "category": "internship",
+      "title": "Research Training Program",
+      "org": "Seattle Children's Research Institute",
+      "summary": "Four weeks of hands-on lab training in downtown Seattle for students who like biology or public health. No research experience needed.",
+      "url": "https://www.seattlechildrens.org/research/centers-programs/science-education-department/high-school-training-programs/",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Seattle, WA",
+          "zip": "98101"
+        }
+      ],
+      "localMiles": 50,
+      "grades": [
+        10,
+        11
+      ],
+      "eligibility": "10th and 11th graders at a Washington high school who live within commuting distance of downtown Seattle. You need a Social Security number or ITIN for the stipend.",
+      "cost": "Free; you get a $2,000 stipend for travel and meals",
+      "free": true,
+      "deadline": "2027-03-08",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications open January 4, 2027 and close March 8 at 5 pm Pacific. Recommendation letters are due March 29.",
+      "runs": "July 12 to Aug 6, 2027, plus an orientation May 24",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "science",
+        "biology",
+        "medicine",
+        "health",
+        "research",
+        "stem",
+        "public health"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "internship-lundquist-star-2027",
+      "category": "internship",
+      "title": "Summer Training in Advanced Research (STAR)",
+      "org": "The Lundquist Institute",
+      "summary": "Eight weeks of medical research with a stipend, for high school students in Los Angeles County.",
+      "url": "https://lundquist.org/education/high-school-summer-program/",
+      "applyUrl": "https://lundquist.org/high-school-summer-program-application/",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Torrance, CA",
+          "zip": "90502"
+        }
+      ],
+      "localMiles": 50,
+      "grades": [
+        10,
+        11
+      ],
+      "eligibility": "Students who will be juniors or seniors in fall 2027 at a Los Angeles County school, with strong grades, especially in science. You can't miss more than three days.",
+      "cost": "Free; you get a stipend",
+      "free": true,
+      "deadline": "2027-02-19",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 19, 2027 at 11:59 pm Pacific.",
+      "runs": "June 14 to Aug 6, 2027, Monday to Friday",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "science",
+        "medicine",
+        "health",
+        "biology",
+        "research",
+        "stem"
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "competition-edison-pitch-2027",
+      "category": "competition",
+      "title": "Thomas Edison Pitch Contest",
+      "org": "Thomas Edison Pitch Contest",
+      "summary": "Invent something with a team, build a prototype, and pitch it in a 4 to 8 minute video.",
+      "url": "https://www.thomasedisonpitch.org/",
+      "applyUrl": "https://www.thomasedisonpitch.org/register",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Teams of up to five students in grades 4 to 12, with an adult mentor.",
+      "cost": "Free to enter; teams may spend up to $150 on supplies",
+      "free": true,
+      "award": "Trophies and gift cards for nine finalist teams; winners can earn makerspace equipment such as a 3D printer",
+      "deadline": "2027-01-13",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Register by January 13, 2027. Final videos are due April 7.",
+      "runs": "Finals May 19, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "invention",
+        "engineering",
+        "stem",
+        "entrepreneurship",
+        "business",
+        "technology",
+        "3d printing",
+        "science"
+      ],
+      "lastVerified": "2027-01-01"
     }
   ]
 }
