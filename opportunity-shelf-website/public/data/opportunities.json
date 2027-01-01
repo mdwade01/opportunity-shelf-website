@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T10:43:19.159Z",
+ "generatedAt": "2027-01-01T14:24:31.300Z",
  "today": "2027-01-01",
  "unitsPerMile": 0.30124466761861396,
  "sources": [
@@ -7,7 +7,7 @@
    "id": "curated",
    "name": "Checked by Opportunity Shelf",
    "url": null,
-   "count": 184
+   "count": 218
   },
   {
    "id": "usajobs",
@@ -1624,6 +1624,48 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "scholarship-ffa-2027",
+   "category": "scholarship",
+   "title": "National FFA Scholarships",
+   "org": "National FFA Organization",
+   "summary": "One application puts you in the running for many scholarships. It's for high school seniors in FFA.",
+   "url": "https://www.ffa.org/participate/grants-and-scholarships/scholarships/",
+   "applyUrl": "https://apply.mykaleidoscope.com/program/NationalFFA2627",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "High school seniors who are FFA members, and FFA alumni in college.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Many awards, nearly $2.5 million in total",
+   "deadline": "2027-01-14",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "agriculture",
+    "farming",
+    "animals",
+    "leadership",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "nps-fd01db5d-bfc2-63c2-44faa894b674faf3",
    "category": "volunteer",
    "title": "Adopt-a-Trail: Tree Farm Trail",
@@ -2584,6 +2626,50 @@
    "lastVerified": "2026-12-23"
   },
   {
+   "id": "competition-wwii-museum-writing-2027",
+   "category": "competition",
+   "title": "Student Writing Contest",
+   "org": "The National WWII Museum",
+   "summary": "Write a poem about World War II, with a short list of your sources. Grades 7 to 9 and 10 to 12 are judged separately.",
+   "url": "https://www.nationalww2museum.org/students-teachers/school-programs/student-writing-contest",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "U.S. students in grades 7 to 12, including home school. One entry each, and no AI help.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "$750, $500 and $250 in each age group",
+   "deadline": "2027-01-22",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due January 22, 2027 at 11:59 pm Central.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "writing",
+    "poetry",
+    "history",
+    "world war ii"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "nps-3a614c45-f562-fbaf-3d62b0ccc185ed8b",
    "category": "volunteer",
    "title": "Presidio Tunnel Tops Litter Patrol",
@@ -3246,6 +3332,172 @@
    "lastVerified": "2026-12-16"
   },
   {
+   "id": "scholarship-dar-2027",
+   "category": "scholarship",
+   "title": "DAR Scholarships",
+   "org": "Daughters of the American Revolution",
+   "summary": "One website with about 30 scholarships for subjects like history, nursing, teaching, music, math and science. You don't need to be a DAR member.",
+   "url": "https://dar.org/national-society/scholarships/general-info",
+   "applyUrl": "https://dar.academicworks.com/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "U.S. citizens who attend or will attend an accredited U.S. college. Each scholarship has its own rules, so check which ones take high school seniors.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Mostly $1,000 to $5,000 each",
+   "deadline": "2027-01-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due January 31, 2027 at 11:59 pm Hawaii time.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "history",
+    "nursing",
+    "teaching",
+    "music",
+    "math",
+    "science",
+    "business",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-ams-first-year-2027",
+   "category": "scholarship",
+   "title": "First-Year Undergraduate Scholarship",
+   "org": "American Meteorological Society",
+   "summary": "Money for students starting college who want to work with weather, climate, oceans or water.",
+   "url": "https://ametsoc.org/ams/index.cfm/information-for/students/ams-scholarships-and-fellowships/ams-freshman-undergraduate-scholarship",
+   "applyUrl": "https://apply.ametsoc.org/prog/ams_first-year_undergraduate_scholarship/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "Seniors starting college full-time in fall 2027 with a 3.0 GPA, planning to study atmospheric, oceanic or water sciences. U.S. citizens or permanent residents.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$5,000 ($2,500 a year for two years)",
+   "deadline": "2027-01-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "weather",
+    "climate",
+    "science",
+    "ocean",
+    "environment",
+    "stem",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-oca-ups-gold-mountain-2027",
+   "category": "scholarship",
+   "title": "OCA-UPS Gold Mountain Scholarship",
+   "org": "OCA National",
+   "summary": "For high school seniors who will be the first in their family to finish college. Twelve students are picked.",
+   "url": "https://www.ocanational.org/gold-mountain-scholarship-high-school",
+   "applyUrl": "https://www.ocanational.org/scholarships-application",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "High school seniors starting college in fall 2027 whose parents or guardians don't have a bachelor's degree. There's no minimum GPA, and you don't have to be a U.S. citizen.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$2,000",
+   "deadline": "2027-01-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due January 31, 2027 at 11:59 pm Pacific.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "first generation",
+    "community",
+    "leadership",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-dar-pittenger-history-2027",
+   "category": "scholarship",
+   "title": "Pittenger American History Scholarship",
+   "org": "Daughters of the American Revolution",
+   "summary": "A renewable award for a high school senior who plans to study American history or government in college.",
+   "url": "https://www.dar.org/national-society/scholarships/history-etc",
+   "applyUrl": "https://dar.academicworks.com/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "One graduating high school senior, a U.S. citizen, who will take at least 24 credit hours in American history or government.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$2,000 a year for up to four years",
+   "deadline": "2027-01-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due January 31, 2027 at 11:59 pm Hawaii time.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "history",
+    "government",
+    "politics",
+    "civics",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "camp-cmu-ai-scholars-2027",
    "category": "camp",
    "title": "AI Scholars",
@@ -3331,6 +3583,88 @@
    "lastVerified": "2027-01-01"
   },
   {
+   "id": "scholarship-elks-legacy-2027",
+   "category": "scholarship",
+   "title": "Elks Legacy Awards",
+   "org": "Elks National Foundation",
+   "summary": "For high school seniors with a parent or grandparent in the Elks. Four hundred students win.",
+   "url": "https://www.elks.org/scholars/scholarships/Legacy.cfm",
+   "applyUrl": "https://www.elks.org/scholars/scholarweb/legacy/rules.cfm",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "High school seniors who are children or grandchildren (including step) of an Elk who joined on or before April 1, 2024 and is still a member.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$6,000 ($1,500 a year for four years)",
+   "deadline": "2027-02-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Closes February 1, 2027 at noon Pacific, so finish the day before.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "leadership",
+    "community",
+    "service",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-nfpa-fluid-power-2027",
+   "category": "scholarship",
+   "title": "Fluid Power Scholarship",
+   "org": "National Fluid Power Association",
+   "summary": "For students who want to study engineering, robotics or machines that run on hydraulics and air pressure.",
+   "url": "https://www.nfpa.com/grantsandscholarships",
+   "applyUrl": "https://apply.mykaleidoscope.com/program/2027NFPAFluidPowerScholarship",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "High school seniors and college students with a 2.5 GPA going into a program that teaches fluid power.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$2,500",
+   "deadline": "2027-02-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due February 1, 2027 at 11:59 pm Central. Recommendation letters are due February 8.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "engineering",
+    "robotics",
+    "technology",
+    "stem",
+    "mechanics",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "camp-mites-summer-2027",
    "category": "camp",
    "title": "MITES Summer",
@@ -3372,6 +3706,98 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "scholarship-sme-2027",
+   "category": "scholarship",
+   "title": "SME Education Foundation Scholarships",
+   "org": "SME Education Foundation",
+   "summary": "One application for many scholarships for students who want to design, build and make things for a living.",
+   "url": "https://www.smeef.org/scholarships/",
+   "applyUrl": "https://scholarships.smeef.org/applications/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "Graduating high school seniors and college students going for a degree in a technical field that supports manufacturing.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$2,500 to $20,000",
+   "deadline": "2027-02-01",
+   "deadlineConfirmed": false,
+   "deadlineNote": "The official page says applications run November 1 to February 1 every year.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "manufacturing",
+    "engineering",
+    "technology",
+    "robotics",
+    "stem",
+    "trades",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "competition-awm-math-essay-2027",
+   "category": "competition",
+   "title": "Student Essay Contest",
+   "org": "Association for Women in Mathematics and Math for America",
+   "summary": "Interview a woman who works in math and write an essay about her life and work. You can also interview someone of another underrepresented gender, and any student can enter.",
+   "url": "https://awm-math.org/awards/student-essay-contest/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "Students in grades 6 to 8, grades 9 to 12, and college. Each essay is 500 to 1,000 words by one person.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "Cash prizes (amounts aren't listed)",
+   "deadline": "2027-02-01",
+   "deadlineConfirmed": false,
+   "deadlineNote": "The official page says submissions run November 1 to February 1 but doesn't give the year.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "math",
+    "writing",
+    "essay",
+    "women in stem",
+    "stem"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "camp-cmu-sams-2027",
@@ -3465,6 +3891,46 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "scholarship-acb-2027",
+   "category": "scholarship",
+   "title": "ACB Scholarship Program",
+   "org": "American Council of the Blind",
+   "summary": "Scholarships for students who are legally blind, including high school seniors about to start college.",
+   "url": "https://acb.org/scholarships",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "Legally blind students starting or attending a U.S. college or technical school, usually with a 3.0 GPA. You need to make an ACB online account.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$2,000 to $7,500",
+   "deadline": "2027-02-05",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due February 5, 2027 at 11:59 pm Central.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "disability",
+    "blind",
+    "leadership",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "internship-msk-hopp-summer-2027",
    "category": "internship",
    "title": "HOPP Summer Student Program",
@@ -3510,6 +3976,46 @@
     "research",
     "cancer",
     "stem"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-jimmy-rane-2027",
+   "category": "scholarship",
+   "title": "Jimmy Rane Foundation Scholarship",
+   "org": "Jimmy Rane Foundation",
+   "summary": "College money based on need that you can renew for up to four years. It covers 26 states, mostly in the South, East and Midwest, plus Washington, D.C.",
+   "url": "https://www.jimmyranefoundation.org/scholarship-about",
+   "applyUrl": "https://aim.applyists.net/JRANE",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "High school seniors with a 3.0 GPA, or college freshmen and sophomores with a 2.75, age 20 or under on August 1, 2027. You must live in AL, AR, DE, FL, GA, IL, IN, IA, KS, KY, LA, MD, MS, MO, NE, NJ, NY, NC, OH, OK, PA, SC, TN, TX, VA, WV or DC.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$500 to $6,000 a year",
+   "deadline": "2027-02-05",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "leadership",
+    "community",
+    "college"
    ],
    "source": "curated",
    "lastVerified": "2027-01-01"
@@ -3573,6 +4079,89 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-16"
+  },
+  {
+   "id": "scholarship-military-children-2027",
+   "category": "scholarship",
+   "title": "Scholarships for Military Children",
+   "org": "Fisher House Foundation",
+   "summary": "Five hundred scholarships for children of people who serve or served in the military.",
+   "url": "https://fisherhouse.org/programs/scholarship-programs/scholarships-for-military-children/",
+   "applyUrl": "https://sfmc.militaryscholar.org",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "Unmarried military children under 23 with a current military dependent ID. High school students need a 3.0 GPA, and college students need a 2.5.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$2,000",
+   "deadline": "2027-02-10",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due February 10, 2027 at 11:59 pm Eastern.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "military family",
+    "community",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "competition-christophers-poster-2027",
+   "category": "competition",
+   "title": "High School Poster Contest",
+   "org": "The Christophers",
+   "summary": "Make a poster showing that one person can make a difference. Draw it, paint it or design it on a computer.",
+   "url": "https://www.christophers.org/poster-contest",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "High school students in grades 9 to 12 who live in the United States.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "$1,000, $500 and $250, plus up to five $100 prizes",
+   "deadline": "2027-02-11",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Mailed posters must be postmarked by February 11, 2027. Digital posters can be sent online.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "art",
+    "design",
+    "drawing",
+    "photography",
+    "community"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "camp-clark-scholars-2027",
@@ -3662,6 +4251,45 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "scholarship-hacer-2027",
+   "category": "scholarship",
+   "title": "HACER National Scholarship",
+   "org": "McDonald's",
+   "summary": "College money for high school seniors, based on grades, community work, a personal statement and need.",
+   "url": "https://www.mcdonalds.com/us/en-us/community/hacer.html",
+   "applyUrl": "https://hacer.applyists.net/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "High school seniors under 21 with a 2.8 GPA who will go to college or trade school full-time. U.S. citizens, legal residents and DACA recipients can apply.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Amounts aren't listed on the page",
+   "deadline": "2027-02-15",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "leadership",
+    "community",
+    "service",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "internship-salk-high-school-scholars-2027",
@@ -3983,6 +4611,48 @@
    "lastVerified": "2027-01-01"
   },
   {
+   "id": "scholarship-vrg-2027",
+   "category": "scholarship",
+   "title": "Vegetarian Resource Group Scholarship",
+   "org": "The Vegetarian Resource Group",
+   "summary": "For seniors who have promoted veganism at school or in their community. Six main awards, plus runner-up prizes.",
+   "url": "https://www.vrg.org/student/scholar",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "Students graduating from high school in spring 2027. You need an essay, two years of report cards or transcripts, and three recommendations.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "One $10,000 award and five $5,000 awards",
+   "deadline": "2027-02-20",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "vegan",
+    "vegetarian",
+    "animals",
+    "food",
+    "environment",
+    "health",
+    "essay",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "competition-blue-ocean-2027",
    "category": "competition",
    "title": "Blue Ocean Student Entrepreneur Competition",
@@ -4029,6 +4699,239 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "competition-ihe-holocaust-essay-2027",
+   "category": "competition",
+   "title": "Holocaust Essay Contest",
+   "org": "Institute for Holocaust Education",
+   "summary": "Write an essay for a contest open to high schoolers in Nebraska and part of western Iowa. You need a teacher to sponsor you.",
+   "url": "https://ihene.org/essay-contest/essay-rules-awards/",
+   "format": "remote",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Omaha, NE",
+     "x": 525.7,
+     "y": 241.3,
+     "lat": 41.259,
+     "lng": -95.9409
+    },
+    {
+     "label": "Lincoln, NE",
+     "x": 513.7,
+     "y": 250.7,
+     "lat": 40.8145,
+     "lng": -96.7009
+    },
+    {
+     "label": "Grand Island, NE",
+     "x": 487.9,
+     "y": 248,
+     "lat": 40.9219,
+     "lng": -98.3411
+    },
+    {
+     "label": "North Platte, NE",
+     "x": 449.8,
+     "y": 242.1,
+     "lat": 41.1326,
+     "lng": -100.7746
+    }
+   ],
+   "localMiles": 100,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Students in grades 9 to 12 living in Nebraska, or in Fremont, Harrison, Mills, Monona, Pottawattamie or Woodbury County, Iowa.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "$800, $550 and $300 in each age group",
+   "deadline": "2027-02-24",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "writing",
+    "essay",
+    "history"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-thedream-us-national-2027",
+   "category": "scholarship",
+   "title": "TheDream.US National Scholarship",
+   "org": "TheDream.US",
+   "summary": "Pays tuition and fees at partner colleges for undocumented students who came to the U.S. as children.",
+   "url": "https://www.thedream.us/scholarships/national-scholarship/",
+   "applyUrl": "https://dream.applyists.net/dream",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "Students who came to the U.S. before age 16 and before November 1, 2021, can't get federal student aid, have a 2.5 GPA and have financial need. You must go to a partner college in your state.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Up to $18,000 (associate) or $36,000 (bachelor's), plus up to $6,000 for books",
+   "deadline": "2027-02-28",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due February 28, 2027. Decisions come in late April.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "dreamers",
+    "daca",
+    "immigrant",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-aubrey-lee-brooks-2027",
+   "category": "scholarship",
+   "title": "Aubrey Lee Brooks Scholarship",
+   "org": "College Foundation of North Carolina",
+   "summary": "A big renewable scholarship for seniors in 14 North Carolina counties who will go to NC State, UNC-Chapel Hill or UNC Greensboro.",
+   "url": "https://www.cfnc.org/pay-for-college/apply-for-financial-aid/aubrey-lee-brooks-scholarship/",
+   "applyUrl": "https://myportal.ncseaa.edu",
+   "format": "remote",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Greensboro, NC",
+     "x": 796.7,
+     "y": 328.2,
+     "lat": 36.0697,
+     "lng": -79.7682
+    },
+    {
+     "label": "Durham, NC",
+     "x": 811.4,
+     "y": 327.1,
+     "lat": 35.9967,
+     "lng": -78.8966
+    },
+    {
+     "label": "Winston-Salem, NC",
+     "x": 789,
+     "y": 328.8,
+     "lat": 36.1024,
+     "lng": -80.2228
+    },
+    {
+     "label": "Warrenton, NC",
+     "x": 822.2,
+     "y": 317.4,
+     "lat": 36.3539,
+     "lng": -78.1594
+    },
+    {
+     "label": "Windsor, NC",
+     "x": 843.8,
+     "y": 320.5,
+     "lat": 36.0159,
+     "lng": -76.9336
+    },
+    {
+     "label": "Bryson City, NC",
+     "x": 737.4,
+     "y": 351.1,
+     "lat": 35.4241,
+     "lng": -83.4392
+    }
+   ],
+   "localMiles": 40,
+   "grades": [
+    12
+   ],
+   "eligibility": "You must live in Alamance, Bertie, Caswell, Durham, Forsyth, Granville, Guilford, Orange, Person, Rockingham, Stokes, Surry, Swain or Warren County and start college full-time.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Up to $12,000, with 17 awards",
+   "deadline": "2027-03-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Applications open January 11, 2027 and close March 1.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "north carolina",
+    "leadership",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-aws-welding-2027",
+   "category": "scholarship",
+   "title": "AWS Foundation Welding Scholarships",
+   "org": "American Welding Society Foundation",
+   "summary": "Scholarships for learning to weld at a trade school, community college or university.",
+   "url": "https://www.aws.org/scholarships",
+   "applyUrl": "https://scholarship.aws.org/applications/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "Students in, or about to start, a welding or related program. Certificate programs must be at least 360 hours. Some awards are only for U.S. citizens.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$1,000 to $10,000 or more",
+   "deadline": "2027-03-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "welding",
+    "trades",
+    "construction",
+    "engineering",
+    "manufacturing",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "scholarship-horatio-alger-national-juniors-2027",
    "category": "scholarship",
    "title": "Horatio Alger National Scholarship (for Juniors)",
@@ -4066,6 +4969,45 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "scholarship-marine-corps-foundation-2027",
+   "category": "scholarship",
+   "title": "Marine Corps Scholarship Foundation Scholarship",
+   "org": "Marine Corps Scholarship Foundation",
+   "summary": "Need-based college money for children of Marines and of Navy medics, chaplains and religious specialists who served with them.",
+   "url": "https://www.mcsf.org/apply/",
+   "applyUrl": "https://mcsf.scholarshipapps.org/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "Children of active-duty, reserve or veteran Marines, or of certain Navy members who served with a Marine unit. You need a 2.0 GPA and financial need, and the money is only paid after you finish high school.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$2,500 to $10,000 a year",
+   "deadline": "2027-03-01",
+   "deadlineConfirmed": false,
+   "deadlineNote": "The official page says applications run January 1 to March 1 every year.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "military family",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "internship-nasa-ostem-summer-2027",
@@ -4212,6 +5154,140 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "id": "scholarship-fftc-carolinas-2027",
+   "category": "scholarship",
+   "title": "Foundation For The Carolinas Scholarships",
+   "org": "Foundation For The Carolinas",
+   "summary": "Search one list of scholarships for students in the Charlotte area and across the Carolinas.",
+   "url": "https://www.fftc.org/node/9566",
+   "applyUrl": "https://fftcscholarships.communityforce.com/Funds/Search.aspx",
+   "format": "remote",
+   "reach": "local",
+   "where": "",
+   "places": [
+    {
+     "label": "Charlotte, NC",
+     "x": 781.7,
+     "y": 348.7,
+     "lat": 35.229,
+     "lng": -80.8419
+    }
+   ],
+   "localMiles": 150,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "High school seniors, graduate students and adults going back to school. Each scholarship has its own rules, so check the list.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Amounts vary",
+   "deadline": "2027-03-05",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "north carolina",
+    "south carolina",
+    "community",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "competition-ninth-circuit-civics-2027",
+   "category": "competition",
+   "title": "Ninth Circuit Civics Contest",
+   "org": "U.S. Courts for the Ninth Circuit",
+   "summary": "An essay and video contest for students in nine western states. This year's topic is how Americans have disagreed and still found compromise.",
+   "url": "https://www.ce9.uscourts.gov/civics-contest",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Students in grades 9 to 12 at schools in Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, Guam or the Northern Mariana Islands.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "$3,000, $1,700 and $1,000",
+   "deadline": "2027-03-05",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Entries open January 6, 2027 and are due March 5 at 11:59 pm Pacific.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "civics",
+    "law",
+    "government",
+    "history",
+    "writing",
+    "video"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-al-neuharth-free-spirit-2027",
+   "category": "scholarship",
+   "title": "Al Neuharth Free Spirit and Journalism Conference",
+   "org": "Freedom Forum",
+   "summary": "A free five-day trip to Washington, D.C. for 11th graders who like journalism, plus a scholarship. One student is picked from each state and D.C.",
+   "url": "https://www.freedomforum.org/freedom-of-press/al-neuharth-free-spirit-and-journalism-conference/",
+   "applyUrl": "https://www.freedomforum.org/al-neuharth-free-spirit-and-journalism-conference/application/",
+   "format": "in-person",
+   "reach": "national",
+   "where": "Washington, D.C.",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    11
+   ],
+   "eligibility": "Current 11th graders graduating in 2028. U.S. citizens or permanent residents living in one of the 50 states or D.C.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$1,000, plus airfare, hotel and meals",
+   "deadline": "2027-03-07",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due March 7, 2027 at 11:59 pm Pacific.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "June 20 to 25, 2027",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "journalism",
+    "writing",
+    "media",
+    "news",
+    "photography",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "scholarship-army-rotc-2027",
@@ -4440,6 +5516,46 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "scholarship-nawic-trades-2027",
+   "category": "scholarship",
+   "title": "NAWIC Construction Trades Scholarship",
+   "org": "NAWIC Founders' Scholarship Foundation",
+   "summary": "Money for training in a construction trade.",
+   "url": "https://nfsf.nawic.org/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "Students enrolled in an approved construction training program in the U.S. High school seniors can apply if they're already enrolled in one.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Starts at $2,000",
+   "deadline": "2027-03-12",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "construction",
+    "trades",
+    "building",
+    "carpentry",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "scholarship-stossel-essay-2027",
    "category": "scholarship",
    "title": "Stossel in the Classroom Essay Contest",
@@ -4487,6 +5603,122 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "scholarship-asme-inspire-clarke-2027",
+   "category": "scholarship",
+   "title": "ASME INSPIRE/Clarke Scholarship",
+   "org": "American Society of Mechanical Engineers",
+   "summary": "For seniors who do STEM activities and plan to study mechanical engineering. Twenty-five students win.",
+   "url": "https://www.asme.org/ASME-Programs/Students-and-Faculty/scholarships/Available-High-School-Scholarships",
+   "applyUrl": "https://asme.applyists.net/ASMEHS",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "Graduating seniors with financial need who will start an accredited mechanical engineering or engineering technology program full-time in fall 2027.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$2,000",
+   "deadline": "2027-03-15",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "engineering",
+    "mechanics",
+    "robotics",
+    "stem",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-navy-league-2027",
+   "category": "scholarship",
+   "title": "Navy League Foundation Scholarships",
+   "org": "Navy League of the United States",
+   "summary": "For seniors whose family served in the Navy, Marines, Coast Guard or Merchant Marine, and for Naval Sea Cadets.",
+   "url": "https://www.navyleague.org/programs/navy-league-foundation/",
+   "applyUrl": "https://app.smarterselect.com/matching/1702/start_page",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "High school seniors who are a child, grandchild or great-grandchild of someone who served, or who are Sea Cadets themselves. SAT or ACT scores are required.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$1,000 to $20,000",
+   "deadline": "2027-03-15",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "military family",
+    "leadership",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-american-legion-legacy-2027",
+   "category": "scholarship",
+   "title": "American Legion Legacy Scholarship",
+   "org": "The American Legion",
+   "summary": "For children of service members who died on active duty since September 11, 2001, or who came home with serious disabilities.",
+   "url": "https://www.legion.org/get-involved/scholarships/the-american-legion-legacy-scholarship",
+   "applyUrl": "https://register.legion.org/legacy-scholarship-application",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "High school seniors or graduates whose parent died on active duty on or after September 11, 2001, or is a post-9/11 veteran with a 50% or higher VA disability rating.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Up to $20,000",
+   "deadline": "2027-03-24",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due March 24, 2027 at 11:59 pm Eastern.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "military family",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "camp-mit-bwsi-2027",
@@ -4571,6 +5803,96 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "scholarship-ans-freshman-2027",
+   "category": "scholarship",
+   "title": "ANS Incoming Freshman Scholarship",
+   "org": "American Nuclear Society",
+   "summary": "For seniors who like science and are curious about nuclear energy and technology. Up to ten students win.",
+   "url": "https://www.ans.org/scholarships/freshman/",
+   "applyUrl": "https://app.smarterselect.com/programs/52224-American-Nuclear-Society",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "Graduating seniors and incoming freshmen with a GPA above 3.5 going to a four-year college for science, math or engineering. Winners join ANS as student members.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "$1,000",
+   "deadline": "2027-04-01",
+   "deadlineConfirmed": false,
+   "deadlineNote": "The official page says April 1 but doesn't give the year.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "science",
+    "physics",
+    "energy",
+    "engineering",
+    "math",
+    "stem",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "competition-american-ancestors-essay-2027",
+   "category": "competition",
+   "title": "Young Family Historians Essay Contest",
+   "org": "American Ancestors",
+   "summary": "Pick an object that matters to you and write about its story and what it says about you or your family. Students in grades 4 to 6, 7 to 8 and 9 to 12 are judged in separate groups.",
+   "url": "https://www.americanancestors.org/Essay-Contest-2027",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "eligibility": "Students in grades 4 to 12 at public, private, parochial or home schools in the U.S. and its territories.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "$500 and $250 in each grade group",
+   "deadline": "2027-04-01",
+   "deadlineConfirmed": true,
+   "deadlineNote": "",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "history",
+    "writing",
+    "essay",
+    "family history",
+    "genealogy"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "competition-national-stem-festival-2027",
@@ -4670,6 +5992,45 @@
    "lastVerified": "2026-12-31"
   },
   {
+   "id": "scholarship-tmcf-mcdonalds-hbcu-2027",
+   "category": "scholarship",
+   "title": "Black and Positively Golden Scholarship",
+   "org": "Thurgood Marshall College Fund and McDonald's",
+   "summary": "Need-based money for students at historically Black colleges. Sixty students are picked.",
+   "url": "https://tmcf.org/open-scholarships/2027-2028-tmcf-mcdonalds-black-and-positively-golden-scholarship/",
+   "applyUrl": "https://scholarships.tmcf.org/studentlogin.asp",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "Full-time undergraduates at a TMCF member school in 2027-2028 with a 2.7 GPA, leadership and financial need. U.S. citizens or permanent residents.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Up to $15,000",
+   "deadline": "2027-04-23",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due April 23, 2027 at 11:59 pm Eastern.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "hbcu",
+    "leadership",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
    "id": "scholarship-jkcf-young-scholars-2027",
    "category": "scholarship",
    "title": "Jack Kent Cooke Young Scholars Program",
@@ -4706,6 +6067,134 @@
    ],
    "source": "curated",
    "lastVerified": "2026-12-31"
+  },
+  {
+   "id": "scholarship-shawn-carter-2027",
+   "category": "scholarship",
+   "title": "Shawn Carter Scholarship",
+   "org": "Shawn Carter Foundation",
+   "summary": "Money for college or trade school for students with financial need. It can be renewed every year until you graduate.",
+   "url": "https://shawncartersf.com/?p=9513",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12,
+    13
+   ],
+   "eligibility": "High school seniors, GED holders and undergraduates age 25 or younger with a 2.0 GPA. U.S. citizens or permanent residents. Household income should be $75,000 or less.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Amounts aren't listed on the page",
+   "deadline": "2027-04-30",
+   "deadlineConfirmed": false,
+   "deadlineNote": "The official page says applications open April 1 and close April 30, but it doesn't give the year.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "trades",
+    "leadership",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-american-indian-college-fund-2027",
+   "category": "scholarship",
+   "title": "American Indian College Fund Scholarships",
+   "org": "American Indian College Fund",
+   "summary": "College money for Native students. One application covers the fund's scholarships.",
+   "url": "https://collegefund.org/students/scholarships/hs-students/",
+   "applyUrl": "https://webportalapp.com/sp/login/aicf_scholarships",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    12
+   ],
+   "eligibility": "Graduating seniors with a 2.0 GPA who are enrolled members, or descendants of members, of a federally or state-recognized tribe and will go to college full-time.",
+   "cost": "Free to apply",
+   "free": true,
+   "award": "Usually $2,000 to $3,000",
+   "deadline": "2027-05-31",
+   "deadlineConfirmed": false,
+   "deadlineNote": "The official page says applications open February 1 every year, and May 31 is the priority date. Later applications are still accepted.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "dream-college"
+   ],
+   "tags": [
+    "native american",
+    "tribal",
+    "college"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
+  },
+  {
+   "id": "scholarship-we-the-future-2027",
+   "category": "scholarship",
+   "title": "We the Future Contest",
+   "org": "Constituting America",
+   "summary": "Make an essay, song, short film, artwork, video or STEM project about the U.S. Constitution and win scholarship money.",
+   "url": "https://constitutingamerica.org/contest-categories-new/",
+   "applyUrl": "https://constitutingamerica.org/enter/",
+   "format": "remote",
+   "reach": "national",
+   "where": "",
+   "places": [],
+   "localMiles": null,
+   "grades": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "outOnly": "college",
+   "eligibility": "Students in grades 6 to 12, and college students ages 17 to 24. If you're under 18, a parent has to give permission.",
+   "cost": "Free to enter",
+   "free": true,
+   "award": "$1,000 to $2,000 in high school, up to $5,000 in college; smaller prizes in middle school",
+   "deadline": "2027-05-31",
+   "deadlineConfirmed": true,
+   "deadlineNote": "Due May 31, 2027 at 11:59 pm Eastern.",
+   "recurring": null,
+   "ongoing": false,
+   "runs": "",
+   "days": null,
+   "goals": [
+    "resume",
+    "dream-college"
+   ],
+   "tags": [
+    "civics",
+    "history",
+    "government",
+    "music",
+    "film",
+    "art",
+    "writing",
+    "stem"
+   ],
+   "source": "curated",
+   "lastVerified": "2027-01-01"
   },
   {
    "id": "usajobs-cedc-26-13129451-pi-s",
