@@ -8188,6 +8188,1531 @@
         "genealogy"
       ],
       "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "scholarship-penguin-random-house-2027",
+      "category": "scholarship",
+      "title": "Creative Writing Awards",
+      "org": "Penguin Random House",
+      "summary": "Send in a poem, story, memoir, graphic novel or spoken word piece. Top writers win college money and up to 125 more get a creativity kit.",
+      "url": "https://scholarshipamerica.org/scholarship/penguinrandomhouse/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12
+      ],
+      "eligibility": "Public high school seniors graduating in spring 2027, age 21 or under, who will start college or trade school in fall 2027. The piece can't be a class assignment.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "Seven awards of up to $10,000",
+      "deadline": "2027-01-15",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due January 15, 2027 at 3 pm Central, or sooner if 1,000 applications come in first.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "writing",
+        "poetry",
+        "creative writing",
+        "books",
+        "art",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-hydrocephalus-2027",
+      "category": "scholarship",
+      "title": "Hydrocephalus Association Scholarships",
+      "org": "Hydrocephalus Association",
+      "summary": "For students living with hydrocephalus. The money can go toward college, trade school or another accredited program.",
+      "url": "https://www.hydroassoc.org/scholarship/",
+      "applyUrl": "https://forms.gle/dLRG55yzbPWM2FLWA",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "U.S. residents with a hydrocephalus diagnosis who are at least 17, or a high school senior or graduate. You need one recommendation letter and a note from your doctor.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$1,000 each (13 planned this year)",
+      "deadline": "2027-01-15",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due January 15, 2027 at 11:59 pm Eastern. The form can't be saved partway, so finish it in one sitting.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "disability",
+        "health",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-cfwnc-regional-2027",
+      "category": "scholarship",
+      "title": "WNC Regional Scholarships",
+      "org": "The Community Foundation of Western North Carolina",
+      "summary": "College money for seniors in the 18 westernmost counties of North Carolina, with renewable awards for top finalists.",
+      "url": "https://cfwnc.org/scholarships/wnc-regional-scholarships",
+      "applyUrl": "https://app.smarterselect.com/programs/69339-The-Community-Foundation-Of-Western-North-Carolina",
+      "format": "hybrid",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Asheville, NC",
+          "zip": "28801"
+        },
+        {
+          "label": "Murphy, NC",
+          "zip": "28906"
+        },
+        {
+          "label": "Marion, NC",
+          "zip": "28752"
+        },
+        {
+          "label": "Franklin, NC",
+          "zip": "28734"
+        }
+      ],
+      "localMiles": 45,
+      "grades": [
+        12
+      ],
+      "eligibility": "You must live in Avery, Buncombe, Burke, Cherokee, Clay, Graham, Haywood, Henderson, Jackson, Macon, Madison, McDowell, Mitchell, Polk, Rutherford, Swain, Transylvania or Yancey County and go to a public or certified home school, NCSSM or UNCSA.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$1,000, or up to $5,000 a year for four years",
+      "deadline": "2027-01-15",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due January 15, 2027, including two recommendation letters.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "north carolina",
+        "community",
+        "leadership",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-edison-scholars-2027",
+      "category": "scholarship",
+      "title": "Edison Scholars",
+      "org": "Edison International",
+      "summary": "Big four-year awards for seniors in Southern California who will study science, technology, engineering or math. Winners can also get a paid summer internship.",
+      "url": "https://www.edison.com/community/edison-scholars",
+      "applyUrl": "https://scholarshipamerica.org/scholarship/edisonscholars/",
+      "format": "hybrid",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Long Beach, CA",
+          "zip": "90802"
+        },
+        {
+          "label": "Irvine, CA",
+          "zip": "92618"
+        },
+        {
+          "label": "Rancho Cucamonga, CA",
+          "zip": "91730"
+        },
+        {
+          "label": "Palm Springs, CA",
+          "zip": "92262"
+        },
+        {
+          "label": "Santa Barbara, CA",
+          "zip": "93101"
+        },
+        {
+          "label": "Visalia, CA",
+          "zip": "93291"
+        }
+      ],
+      "localMiles": 50,
+      "grades": [
+        12
+      ],
+      "eligibility": "High school seniors with a 3.0 GPA and financial need who live in Southern California Edison's service area and will study a STEM major at a four-year college. You need the customer number from your family's SCE bill.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$50,000 over four years, up to 30 awards",
+      "deadline": "2027-01-21",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due January 21, 2027 at 11:59 pm Pacific.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "stem",
+        "engineering",
+        "computer science",
+        "math",
+        "science",
+        "california",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-thedream-us-opportunity-2027",
+      "category": "scholarship",
+      "title": "TheDream.US Opportunity Scholarship",
+      "org": "TheDream.US",
+      "summary": "Pays for college, housing and meals at a partner school for undocumented students in states where college costs them more.",
+      "url": "https://www.thedream.us/scholarships/opportunity-scholarship/",
+      "applyUrl": "https://dream.applyists.net/dreamopportunity",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "eligibility": "Students who came to the U.S. before age 16 and before November 1, 2021, can't get federal student aid, and have a 2.5 GPA and financial need. You must live in, and have gone to high school in, AL, AR, IN, IA, LA, ME, MS, MO, NH, NC, OH, SC, WV or WI.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "Up to $100,000 for a bachelor's degree",
+      "deadline": "2027-01-31",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due January 31, 2027 at 11:59 pm Pacific. Decisions come in mid-March.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "dreamers",
+        "daca",
+        "immigrant",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-nm-cancer-survivor-2027",
+      "category": "scholarship",
+      "title": "Childhood Cancer Survivor Scholarship",
+      "org": "Northwestern Mutual Foundation (run by Scholarship America)",
+      "summary": "For students who have had cancer or are in treatment now.",
+      "url": "https://scholarshipamerica.org/scholarship/nmsurvivors/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "Cancer survivors or patients age 25 and under with financial need who will be full-time college or trade school students. U.S. citizens or permanent residents. A doctor must sign a form.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$5,000, up to 25 awards",
+      "deadline": "2027-02-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 1, 2027 at 3 pm Central.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "cancer",
+        "health",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-nm-cancer-sibling-2027",
+      "category": "scholarship",
+      "title": "Childhood Cancer Sibling Scholarship",
+      "org": "Northwestern Mutual Foundation (run by Scholarship America)",
+      "summary": "For students whose brother or sister has or had childhood cancer.",
+      "url": "https://scholarshipamerica.org/scholarship/nmsibling/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "Siblings age 25 and under with financial need who will be full-time college or trade school students. U.S. citizens or permanent residents. A parent signs a form.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$5,000, up to 25 awards",
+      "deadline": "2027-02-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 1, 2027 at 3 pm Central.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "cancer",
+        "family",
+        "health",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-kfc-foundation-2027",
+      "category": "scholarship",
+      "title": "KFC Foundation Scholarship",
+      "org": "KFC Foundation",
+      "summary": "If you work at a KFC, you can apply for money for college or trade school. Even a few hours a week counts.",
+      "url": "https://kfcfoundation.org/scholarships/",
+      "applyUrl": "https://apply.mykaleidoscope.com/program/2027kfcfoundationscholarship",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "eligibility": "Employees of a participating U.S. KFC who finish high school or a GED by 2027 and will be in college or trade school in 2027-28. You need a 2.5 GPA, or a 3.5 for the bigger awards.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$2,500 to $20,000",
+      "deadline": "2027-02-08",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications run from January 4 to February 8.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "jobs",
+        "food",
+        "business",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-cobb-emc-2027",
+      "category": "scholarship",
+      "title": "Cobb EMC Foundation Scholarship",
+      "org": "Cobb EMC Foundation",
+      "summary": "Fourteen awards for students whose home gets its power from Cobb EMC, near Atlanta. There's no minimum GPA or test score.",
+      "url": "https://www.cobbemc.com/cobb-emc-foundation-scholarship",
+      "format": "hybrid",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Marietta, GA",
+          "zip": "30060"
+        }
+      ],
+      "localMiles": 25,
+      "grades": [
+        12
+      ],
+      "eligibility": "High school seniors accepted to a college or a technical college whose main home is served by Cobb EMC. You need an acceptance letter, an essay and a recommendation.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$5,000, 14 awards",
+      "deadline": "2027-02-26",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 26, 2027. Mailed applications must be postmarked by then.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "georgia",
+        "atlanta",
+        "trades",
+        "community",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-dont-drive-drowsy-2027",
+      "category": "scholarship",
+      "title": "Don't Drive Drowsy Scholarship",
+      "org": "Don't Drive Drowsy Foundation",
+      "summary": "Write an essay to win money for college or trade school. You mail everything in one envelope.",
+      "url": "https://www.dont-drive-drowsy.org/scholarship",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12
+      ],
+      "eligibility": "Graduating high school seniors in the class of 2027. You need an essay of at least 400 words, a recommendation and a list of activities. Your college or trade school acceptance letter can come later.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$2,000",
+      "deadline": "2027-03-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Your envelope must be postmarked by March 1, 2027.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "safety",
+        "driving",
+        "essay",
+        "writing",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-seg-geophysics-2027",
+      "category": "scholarship",
+      "title": "SEG Scholarships",
+      "org": "Society of Exploration Geophysicists",
+      "summary": "One application for many awards for students who want to study the Earth using physics.",
+      "url": "https://seg.org/education-outreach/scholarships/",
+      "applyUrl": "https://www.grantinterface.com/Home/Logon?urlkey=segscholarship",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "High school seniors starting college next year, and college students, with above-average grades who are headed for a career in applied geophysics.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "$500 to $10,000 a year",
+      "deadline": "2027-03-01",
+      "deadlineConfirmed": true,
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "geology",
+        "physics",
+        "earth science",
+        "science",
+        "stem",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-buffett-nebraska-2027",
+      "category": "scholarship",
+      "title": "Susan Thompson Buffett Foundation Scholarship",
+      "org": "The Susan Thompson Buffett Foundation",
+      "summary": "Helps Nebraska students pay for a public college in Nebraska.",
+      "url": "https://buffettscholarships.org/applicants",
+      "applyUrl": "https://app.buffettscholarships.org/",
+      "format": "hybrid",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Omaha, NE",
+          "zip": "68102"
+        },
+        {
+          "label": "Lincoln, NE",
+          "zip": "68508"
+        },
+        {
+          "label": "Grand Island, NE",
+          "zip": "68801"
+        },
+        {
+          "label": "North Platte, NE",
+          "zip": "69101"
+        },
+        {
+          "label": "Scottsbluff, NE",
+          "zip": "69361"
+        }
+      ],
+      "localMiles": 90,
+      "grades": [
+        12
+      ],
+      "eligibility": "Nebraska residents who graduate from a Nebraska high school or earn a Nebraska GED, have a 2.0 GPA and financial need, and will be first-time freshmen at a Nebraska public college.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "Amounts aren't listed on the page",
+      "deadline": "2027-03-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due March 1, 2027 before 5 pm Central.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "nebraska",
+        "community",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-osac-oregon-2027",
+      "category": "scholarship",
+      "title": "OSAC Scholarship Application",
+      "org": "Oregon Office of Student Access and Completion",
+      "summary": "One application for more than 600 scholarships for Oregon students.",
+      "url": "https://oregonstudentaid.gov/scholarships/",
+      "applyUrl": "https://app.oregonstudentaid.gov/",
+      "format": "hybrid",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Portland, OR",
+          "zip": "97201"
+        },
+        {
+          "label": "Eugene, OR",
+          "zip": "97401"
+        },
+        {
+          "label": "Bend, OR",
+          "zip": "97701"
+        },
+        {
+          "label": "Medford, OR",
+          "zip": "97501"
+        },
+        {
+          "label": "Pendleton, OR",
+          "zip": "97801"
+        }
+      ],
+      "localMiles": 100,
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "Current and future college students in Oregon. Each scholarship has its own rules.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "Amounts vary (more than $10 million a year in total)",
+      "deadline": "2027-03-01",
+      "deadlineConfirmed": true,
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "oregon",
+        "community",
+        "trades",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-nraef-restaurant-2027",
+      "category": "scholarship",
+      "title": "NRAEF Scholarships",
+      "org": "National Restaurant Association Educational Foundation",
+      "summary": "Money for studying cooking, restaurants or hospitality after high school.",
+      "url": "https://chooserestaurants.org/programs/scholarships-grants/scholarships/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "Students going for a degree or program after high school in restaurants, food service or hospitality.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "Amounts vary (more than $1 million a year in total)",
+      "deadline": "2027-03-15",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications open January 15 and close March 15, 2027.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "cooking",
+        "culinary",
+        "food",
+        "hospitality",
+        "business",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-winston-salem-foundation-2027",
+      "category": "scholarship",
+      "title": "WSF Scholars",
+      "org": "The Winston-Salem Foundation",
+      "summary": "One application for many local scholarships in and around Winston-Salem, for all kinds of grades and interests.",
+      "url": "https://www.wsfoundation.org/scholarships",
+      "applyUrl": "https://www.grantinterface.com/Home/Logon?urlkey=wsfdnscholar",
+      "format": "hybrid",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Winston-Salem, NC",
+          "zip": "27101"
+        },
+        {
+          "label": "Wilkesboro, NC",
+          "zip": "28697"
+        },
+        {
+          "label": "Lexington, NC",
+          "zip": "27292"
+        }
+      ],
+      "localMiles": 30,
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "Students from Forsyth, Davidson, Davie, Stokes, Surry, Wilkes or Yadkin County, North Carolina. U.S. citizens fill out the FAFSA first.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "Amounts vary",
+      "deadline": "2027-03-15",
+      "deadlineConfirmed": false,
+      "deadlineNote": "The official page says applications run January 1 to March 15 but doesn't give the year.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "north carolina",
+        "community",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-cancer-for-college-2027",
+      "category": "scholarship",
+      "title": "Cancer for College Scholarships",
+      "org": "Cancer for College",
+      "summary": "College money for people who have had cancer themselves. There's no age limit.",
+      "url": "https://cancerforcollege.org/application-faqs/",
+      "applyUrl": "https://cancerforcollege.org/available-scholarships/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "Students who have been diagnosed with cancer, will attend an accredited U.S. college or trade school, and have a family income of $150,000 or less.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "Most are $5,000",
+      "deadline": "2027-03-31",
+      "deadlineConfirmed": false,
+      "deadlineNote": "The official page says new applicants are due March 31 but doesn't give the year.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "cancer",
+        "health",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-sertoma-hearing-2027",
+      "category": "scholarship",
+      "title": "Hard of Hearing or Deaf Scholarship",
+      "org": "Sertoma",
+      "summary": "For students with hearing loss who are going for a bachelor's degree.",
+      "url": "https://www.sertoma.org/what-we-do/scholarships",
+      "applyUrl": "https://apply.mykaleidoscope.com/program/ScholarshipforStudentsWhoAreHardofHearingorDeaf2027",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "U.S. citizens with at least 40 dB hearing loss in both ears (shown on a hearing test), a 3.2 GPA, and plans to be a full-time student in a bachelor's program.",
+      "cost": "Free to apply",
+      "free": true,
+      "award": "Amounts aren't listed on the page",
+      "deadline": "2027-03-31",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications for fall 2027 run from November 1 to March 31.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "deaf",
+        "hard of hearing",
+        "disability",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "scholarship-frame-my-future-2027",
+      "category": "scholarship",
+      "title": "Frame My Future Scholarship Contest",
+      "org": "Church Hill Classics",
+      "summary": "Show what you hope to do after college with an essay, photo, video, drawing, poem or design.",
+      "url": "https://www.diplomaframe.com/contests/frame-my-future-scholarship-contest-rules",
+      "applyUrl": "https://www.diplomaframe.com/contests/scholarship/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "Permanent U.S. residents who will be full-time students in 2027-28 at a college or trade school. High school seniors can enter. Winners under 18 need a parent's signature.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "One $5,000, two $2,000 and one $1,000 award",
+      "deadline": "2027-04-15",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due April 15, 2027 at 11:59 pm Eastern. The work must be your own, not made by AI.",
+      "goals": [
+        "dream-college"
+      ],
+      "tags": [
+        "art",
+        "design",
+        "photography",
+        "video",
+        "writing",
+        "college"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "volunteer-national-aquarium-guide-2027",
+      "category": "volunteer",
+      "title": "Youth Exhibit Guide",
+      "org": "National Aquarium",
+      "summary": "Spend the summer talking with visitors about sea animals at the aquarium in Baltimore.",
+      "url": "https://aqua.org/education/programs/youth-exhibit-guide",
+      "applyUrl": "https://nationalaquarium.my.site.com/programs/s/youth-exhibit-guide-application",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Baltimore, MD",
+          "zip": "21202"
+        }
+      ],
+      "localMiles": 40,
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students who will have finished ninth grade by June 2027. You need a teacher recommendation and must go to an interview on February 27 or 28.",
+      "cost": "$40 materials fee if you're accepted (help is available)",
+      "free": false,
+      "deadline": "2027-01-19",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due January 19, 2027. Your teacher's recommendation is due January 26.",
+      "runs": "June 28 to August 15, 2027, after a week of training",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "animals",
+        "ocean",
+        "marine biology",
+        "science",
+        "environment"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "volunteer-reading-hospital-2027",
+      "category": "volunteer",
+      "title": "Summer Junior Volunteer Program",
+      "org": "Reading Hospital (Tower Health)",
+      "summary": "Help out at a hospital in West Reading, Pennsylvania for the summer.",
+      "url": "https://towerhealth.org/locations/reading-hospital/volunteers/summer-junior-volunteer-program",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "West Reading, PA",
+          "zip": "19611"
+        }
+      ],
+      "localMiles": 30,
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "You must be at least 15. Background checks are free for volunteers.",
+      "cost": "No fee listed",
+      "free": true,
+      "deadline": "2027-01-31",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications open January 4 and close January 31, 2027.",
+      "runs": "June 14 to August 6, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "health",
+        "medicine",
+        "hospital",
+        "nursing",
+        "community"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "volunteer-mayo-clinic-arizona-2027",
+      "category": "volunteer",
+      "title": "High School Summer Volunteer Program",
+      "org": "Mayo Clinic in Arizona",
+      "summary": "Volunteer one four-hour shift a week at Mayo Clinic in Phoenix or Scottsdale.",
+      "url": "https://mayoclinic.org/about-mayo-clinic/volunteers/arizona/high-school-volunteer-summer-program?p=1",
+      "applyUrl": "https://surveys.mayoclinic.org/jfe/form/SV_5pbeMZsUHgUwa10",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Phoenix, AZ",
+          "zip": "85054"
+        }
+      ],
+      "localMiles": 35,
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Ages 15 to 18 on May 1, 2027, not in college yet, and free for the whole eight weeks.",
+      "cost": "No fee listed",
+      "free": true,
+      "deadline": "2027-01-29",
+      "deadlineConfirmed": true,
+      "deadlineNote": "The first survey is open January 18 to 29, 2027 (closes 6 pm Arizona time). The full application is due February 12.",
+      "runs": "June 7 to July 30, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "health",
+        "medicine",
+        "hospital",
+        "nursing",
+        "community"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "volunteer-nationwide-childrens-2027",
+      "category": "volunteer",
+      "title": "Summer Teen Volunteer Program",
+      "org": "Nationwide Children's Hospital",
+      "summary": "Volunteer one shift a week at a children's hospital in Columbus, Ohio.",
+      "url": "https://www.nationwidechildrens.org/giving/get-involved/volunteering/teen-volunteers",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Columbus, OH",
+          "zip": "43205"
+        }
+      ],
+      "localMiles": 35,
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "High school students who will be 15 by June 1, 2027. You can miss no more than two shifts.",
+      "cost": "No fee listed",
+      "free": true,
+      "deadline": "2027-02-02",
+      "deadlineConfirmed": true,
+      "deadlineNote": "The application is only open for 24 hours: February 1 at 5 pm to February 2, 2027 at 5 pm.",
+      "runs": "May 30 to August 14, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "health",
+        "medicine",
+        "hospital",
+        "children",
+        "community"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "volunteer-choa-volunteen-2027",
+      "category": "volunteer",
+      "title": "VolunTEEN Summer Program",
+      "org": "Children's Healthcare of Atlanta",
+      "summary": "Spend the summer helping patients and families at a children's hospital in Atlanta.",
+      "url": "https://www.choa.org/donors-and-volunteers/volunteer/teen-volunteers",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Atlanta, GA",
+          "zip": "30329"
+        }
+      ],
+      "localMiles": 35,
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Ages 15 to 18, and at least 15 by June 7, 2027. There's a virtual interview and a required training day in June.",
+      "cost": "No fee listed",
+      "free": true,
+      "deadline": "2027-02-05",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications are open for one week: February 1 at 10 am to February 5, 2027 at 4 pm.",
+      "runs": "June 7 to July 31, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "health",
+        "medicine",
+        "hospital",
+        "children",
+        "community"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "volunteer-maryland-zoo-2027",
+      "category": "volunteer",
+      "title": "Teen Volunteer Program",
+      "org": "The Maryland Zoo in Baltimore",
+      "summary": "Learn about animals at a one-week boot camp, then help at the zoo all year.",
+      "url": "https://www.marylandzoo.org/volunteer/teen-volunteering/",
+      "applyUrl": "https://www.marylandzoo.org/volunteer/",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Baltimore, MD",
+          "zip": "21217"
+        }
+      ],
+      "localMiles": 35,
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "High school students ages 14 to 17. You go to a group interview and then work four shifts a month for at least a year.",
+      "cost": "No fee listed",
+      "free": true,
+      "deadline": "2027-04-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications open January 28 and close April 1, 2027.",
+      "runs": "Starts with boot camp in June 2027, then year-round",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "animals",
+        "zoo",
+        "wildlife",
+        "science",
+        "environment"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "volunteer-oakland-zoo-teen-2027",
+      "category": "volunteer",
+      "title": "Teen Assistants",
+      "org": "Oakland Zoo",
+      "summary": "Help run summer camp at the zoo and work with younger kids.",
+      "url": "https://oaklandzoo.org/programs-and-events/teen-assistants-t-a",
+      "applyUrl": "https://www.volgistics.com/appform/242012073",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Oakland, CA",
+          "zip": "94605"
+        }
+      ],
+      "localMiles": 30,
+      "grades": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "eligibility": "Students going into grades 9 to 12 in fall 2027 who are at least 13. You sign up for three or more one-week sessions.",
+      "cost": "No fee listed",
+      "free": true,
+      "deadline": "2027-04-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications open February 1 and close April 1, 2027 at 5 pm. Applying early helps.",
+      "runs": "June 7 to August 6, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "animals",
+        "zoo",
+        "kids",
+        "camp",
+        "environment"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "volunteer-georgia-aquarium-teen-2027",
+      "category": "volunteer",
+      "title": "Teen Volunteer Program (Summer)",
+      "org": "Georgia Aquarium",
+      "summary": "Volunteer 80 hours over the summer at the aquarium in downtown Atlanta.",
+      "url": "https://www.georgiaaquarium.org/booking/teen-volunteer-program/",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Atlanta, GA",
+          "zip": "30313"
+        }
+      ],
+      "localMiles": 35,
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "High school or homeschool students ages 15 to 17. You and a parent must go to an online info session on March 13, 17 or 21 first.",
+      "cost": "$45 fee if you're accepted",
+      "free": false,
+      "deadline": "2027-04-02",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due April 2, 2027, but you must go to a March info session before that.",
+      "runs": "May to August 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "animals",
+        "ocean",
+        "marine biology",
+        "science",
+        "environment"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "internship-fermilab-valor-2027",
+      "category": "internship",
+      "title": "VALOR Internship for JROTC Students",
+      "org": "Fermilab",
+      "summary": "A paid six-week summer job at a national physics lab for Illinois JROTC students.",
+      "url": "https://internships.fnal.gov/valor-jrotc/",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Batavia, IL",
+          "zip": "60510"
+        }
+      ],
+      "localMiles": 60,
+      "grades": [
+        11,
+        12
+      ],
+      "eligibility": "Juniors, seniors and recent graduates in an Illinois high school JROTC program who can work in the U.S. There's no housing or ride help.",
+      "cost": "Free",
+      "free": true,
+      "award": "$18 an hour",
+      "deadline": "2027-02-05",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 5, 2027. Offers go out March 15.",
+      "runs": "June 28 to August 6, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "physics",
+        "science",
+        "engineering",
+        "jrotc",
+        "stem"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "internship-ornl-ngsi-2027",
+      "category": "internship",
+      "title": "Next Generation STEM Internship",
+      "org": "Oak Ridge National Laboratory",
+      "summary": "Get paid to work on real science with a mentor at a national lab in Tennessee.",
+      "url": "https://www.ornl.gov/next-generation-stem-internship/",
+      "applyUrl": "https://zintellect.com/Opportunity/Details/ORNL-NGSI-Summer-2027",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Oak Ridge, TN",
+          "zip": "37830"
+        }
+      ],
+      "localMiles": 50,
+      "grades": [
+        11,
+        12
+      ],
+      "eligibility": "Juniors and seniors at least 16 with a 3.0 GPA who go to school in Anderson, Blount, Campbell, Knox, Loudon, McMinn, Monroe, Morgan, Roane or Sevier County, Tennessee. U.S. citizens or permanent residents.",
+      "cost": "Free",
+      "free": true,
+      "award": "$500 a week",
+      "deadline": "2027-02-26",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 26, 2027, including your recommendations.",
+      "runs": "June 7 to July 23, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "stem",
+        "science",
+        "engineering",
+        "research",
+        "computer science"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "internship-fermilab-prism-2027",
+      "category": "internship",
+      "title": "PRISM Summer Program",
+      "org": "Fermilab",
+      "summary": "Four paid weeks learning how scientists and engineers work at a national physics lab.",
+      "url": "https://internships.fnal.gov/fermilab-program-for-research-innovation-and-stem-mentorship-prism/",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Batavia, IL",
+          "zip": "60510"
+        }
+      ],
+      "localMiles": 60,
+      "grades": [
+        11,
+        12
+      ],
+      "eligibility": "Illinois high school students who will be seniors in 2027-28 or who graduate in 2027. U.S. citizens with health insurance. Housing isn't included.",
+      "cost": "Free",
+      "free": true,
+      "award": "$500 a week",
+      "deadline": "2027-03-01",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications open January 12 and close March 1, 2027.",
+      "runs": "July 12 to August 6, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "physics",
+        "science",
+        "engineering",
+        "research",
+        "stem"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "camp-llnl-biotech-2027",
+      "category": "camp",
+      "title": "Biotech Summer Experience",
+      "org": "Lawrence Livermore National Laboratory",
+      "summary": "Two free weeks of hands-on biotech lab work at a national lab in Livermore, California.",
+      "url": "https://st.llnl.gov/sci-ed/summer-workshops/biotech-summer-experience",
+      "applyUrl": "https://education-llnl.submittable.com/submit",
+      "format": "in-person",
+      "reach": "local",
+      "places": [
+        {
+          "label": "Livermore, CA",
+          "zip": "94550"
+        }
+      ],
+      "localMiles": 60,
+      "grades": [
+        10,
+        11
+      ],
+      "eligibility": "Northern California students going into grade 11 or 12 who are at least 16, with a 3.3 GPA (3.5 in science) and biology and chemistry done. Citizens of a few countries can't enter the lab, so check the page.",
+      "cost": "Free (bring your own laptop, lunch and ride)",
+      "free": true,
+      "deadline": "2027-02-19",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Applications open January 19 and close February 19, 2027. Recommendation letters are due February 26.",
+      "runs": "July 12 to 23, 2027",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "biology",
+        "biotech",
+        "science",
+        "medicine",
+        "stem"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-um-writing-2027",
+      "category": "competition",
+      "title": "UM Writing Competition",
+      "org": "University of Mississippi Pre-College Programs",
+      "summary": "Write an essay, poem or short story about the beauty of ordinary things. Winners are published in a magazine.",
+      "url": "https://outreach.olemiss.edu/pre-college/writing-competition/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students in grades 7 to 12 anywhere in the country. Up to 1,500 words for grades 7 and 8, or 3,000 words for grades 9 to 12.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "Scholarships to the university's summer programs",
+      "deadline": "2027-01-29",
+      "deadlineConfirmed": true,
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "writing",
+        "poetry",
+        "essay",
+        "creative writing"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-spj-jea-essay-2027",
+      "category": "competition",
+      "title": "High School Essay Contest",
+      "org": "Society of Professional Journalists and Journalism Education Association",
+      "summary": "Write an essay about journalism for a chance at scholarship money.",
+      "url": "https://jea.org/awards/spj-jea-high-school-essay-contest/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students in grades 9 to 12 at public, private or home schools in the United States.",
+      "cost": "$10 per essay",
+      "free": false,
+      "award": "$1,000, $500 and $300",
+      "deadline": "2027-02-21",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 21, 2027 at 11:59 pm Central.",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "journalism",
+        "writing",
+        "essay",
+        "media",
+        "news"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-sejong-sijo-2027",
+      "category": "competition",
+      "title": "Sejong Writing Competition: Sijo",
+      "org": "Sejong Cultural Society",
+      "summary": "Write one sijo, a short Korean style of poem, in English on any topic you like.",
+      "url": "https://sejongculturalsociety.org/writing/current/index.php",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Anyone living in the U.S. or Canada. People 18 and younger are judged in their own group. One poem each.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "Prize amounts aren't listed on the page",
+      "deadline": "2027-02-28",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due February 28, 2027 at 11:59 pm Central.",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "poetry",
+        "writing",
+        "korean",
+        "culture"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-blank-young-playwrights-2027",
+      "category": "competition",
+      "title": "Young Playwrights Festival",
+      "org": "The Blank Theatre",
+      "summary": "Send in a play you wrote. Winners work with a mentor and see professional actors perform it.",
+      "url": "https://www.theblank.com/ypfsubmissions",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "eligibility": "Writers who are 19 or younger on March 15, 2027 and live or go to school in the U.S.",
+      "cost": "Free to enter",
+      "free": true,
+      "award": "Your play performed by professionals in July 2027",
+      "deadline": "2027-03-15",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Plays are accepted January 5 to March 15, 2027.",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "theater",
+        "playwriting",
+        "writing",
+        "drama"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-ntid-digital-arts-2027",
+      "category": "competition",
+      "title": "Digital Arts, Film and Animation Competition",
+      "org": "RIT's National Technical Institute for the Deaf",
+      "summary": "An art, film and animation contest for deaf and hard-of-hearing students.",
+      "url": "https://www.rit.edu/ntid/digital-arts-film-and-animation-competition",
+      "applyUrl": "https://apps.ntid.rit.edu/Apply/index.php?program=digitalartsfilmandanimationcompetition",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Deaf or hard-of-hearing students in grades 6 to 12. You need a parent's permission and a teacher's recommendation.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "$500, $300 and $150 in middle school and high school",
+      "deadline": "2027-03-19",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Registration opens January 11 and entries are due March 19, 2027.",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "art",
+        "film",
+        "animation",
+        "photography",
+        "design",
+        "deaf"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-princeton-play-2027",
+      "category": "competition",
+      "title": "Ten-Minute Play Contest",
+      "org": "Princeton University, Lewis Center for the Arts",
+      "summary": "A contest just for 11th graders. Write a play of up to 10 pages.",
+      "url": "https://arts.princeton.edu/about/opportunities/high-school-contests/ten-minute-play-contest/",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        11
+      ],
+      "eligibility": "Students in 11th grade in the U.S. or the same level in another country, including home school. One play each.",
+      "cost": "Free to enter",
+      "free": true,
+      "award": "$500, $250 and $100",
+      "deadline": "2027-03-31",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due March 31, 2027 at noon Eastern, or as soon as 250 plays come in. It has closed early before, so send yours soon after it opens in January.",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "theater",
+        "playwriting",
+        "writing",
+        "drama"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-wha-world-historian-2027",
+      "category": "competition",
+      "title": "World Historian Student Essay Competition",
+      "org": "World History Association",
+      "summary": "Write an essay about world history.",
+      "url": "https://www.thewha.org/prizes-awarded-by-the-wha",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students in grades 7 to 12, including home school. You don't have to be a member.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "$250 and a one-year membership",
+      "deadline": "2027-03-31",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Due March 31, 2027 at 11:59 pm Pacific.",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "history",
+        "writing",
+        "essay",
+        "world history"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-vfw-patriotic-art-2027",
+      "category": "competition",
+      "title": "Young American Creative Patriotic Art Contest",
+      "org": "VFW Auxiliary",
+      "summary": "Draw or paint a patriotic picture. State winners go on to the national contest, and there's a 3-D contest too.",
+      "url": "https://www.vfwauxiliary.org/scholarships/young-american-creative-patriotic-art-contest",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "eligibility": "Students in grades 9 to 12 under age 20 who are U.S. citizens or permanent residents. You turn it in to a local VFW Auxiliary. No digital art or photos.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "$37,000 in national awards",
+      "deadline": "2027-03-31",
+      "deadlineConfirmed": false,
+      "deadlineNote": "The official page says entries are due March 31 every year but doesn't give the year.",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "art",
+        "drawing",
+        "painting",
+        "patriotic",
+        "veterans"
+      ],
+      "lastVerified": "2027-01-02"
+    },
+    {
+      "id": "competition-create-real-impact-2027",
+      "category": "competition",
+      "title": "Create Real Impact Contest",
+      "org": "Impact Teen Drivers",
+      "summary": "Make a 30-second video or a graphic design that helps stop risky driving.",
+      "url": "https://www.createrealimpact.com",
+      "format": "remote",
+      "reach": "national",
+      "grades": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "outOnly": "college",
+      "eligibility": "Ages 14 to 22 and enrolled full-time in school in the U.S. One entry each, and it can't be mostly made by AI.",
+      "cost": "No entry fee listed",
+      "free": true,
+      "award": "$1,000, $500 and $250 for video and for design",
+      "deadline": "2027-04-14",
+      "deadlineConfirmed": true,
+      "deadlineNote": "Closes April 14, 2027 at 5 pm Eastern.",
+      "goals": [
+        "resume",
+        "dream-college"
+      ],
+      "tags": [
+        "driving",
+        "safety",
+        "video",
+        "film",
+        "design",
+        "art"
+      ],
+      "lastVerified": "2027-01-02"
     }
   ]
 }
